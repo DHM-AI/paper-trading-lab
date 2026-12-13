@@ -195,3 +195,28 @@ Reset branch 'data'
 branch 'data' set up to track 'origin/data'.
 Your branch is up to date with 'origin/data'.
 HEAD is now at ba1e776 paper checkpoint memecoin 2026-12-13T19:01:56Z run 49124764706
+wrote /tmp/paper-data-wt/data/SUMMARY.md and /tmp/paper-data-wt/data/summary.json
+[data e2b8a8f] paper checkpoint corki 2026-12-13T19:09:29Z run 49124764711
+ 5 files changed, 55 insertions(+), 33 deletions(-)
+To https://github.com/DHM-AI/paper-trading-lab
+   ba1e776..e2b8a8f  HEAD -> data
+pushed origin data (corki)
+2026-12-13T19:09:31Z checkpoint hook 0
+2026-12-13T19:14:08Z [dec12] SELL Open AI / SOL pnl USD -0.52 (-6.6%) time stop 20m bal=20.15
+2026-12-13T19:14:48Z [dec12] BUY BJ / SOL USD 7.56 score=87.4 info={'decimals': 6, 'roundtrip_pct': -3.98, 'real_top10_pct': 9.1, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -31.58, 'impact_pct': 1.67, 'ages_s': {'1_authority': 3.4, '2_sell_sim': 1.2, '3_liquidity': 1.1, '4_holders': 1.1, '5_creator': 1.1, '6_impact_chase': 0.0}}
+2026-12-13T19:16:31Z heartbeat {'dec12': 12.57, 'nov5': 39.88} open {'dec12': 1, 'nov5': 0}
+2026-12-13T19:23:38Z heartbeat {'dec12': 12.57, 'nov5': 39.88} open {'dec12': 1, 'nov5': 0}
+2026-12-13T19:30:50Z heartbeat {'dec12': 12.57, 'nov5': 39.88} open {'dec12': 1, 'nov5': 0}
+2026-12-13T19:35:38Z [dec12] SELL BJ / SOL pnl USD -0.52 (-6.8%) time stop 20m bal=19.64
+2026-12-13T19:36:05Z [dec12] BUY Uncensored / SOL USD 7.36 score=68.4 info={'decimals': 6, 'roundtrip_pct': -3.33, 'real_top10_pct': 25.1, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -37.15, 'impact_pct': 2.32, 'ages_s': {'1_authority': 2.4, '2_sell_sim': 1.2, '3_liquidity': 0.8, '4_holders': 0.8, '5_creator': 0.8, '6_impact_chase': 0.0}}
+2026-12-13T19:38:08Z [dec12] SELL Uncensored / SOL pnl USD -2.02 (-27.5%) stop -14% hit (-27.2%) bal=17.61
+2026-12-13T19:38:08Z heartbeat {'dec12': 17.61, 'nov5': 39.88} open {'dec12': 0, 'nov5': 0}
+2026-12-13T19:38:35Z [dec12] BUY BASKET / SOL USD 6.60 score=71.8 info={'decimals': 6, 'roundtrip_pct': -4.28, 'real_top10_pct': 16.1, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -91.76, 'impact_pct': 1.89, 'ages_s': {'1_authority': 2.4, '2_sell_sim': 1.2, '3_liquidity': 0.8, '4_holders': 0.8, '5_creator': 0.8, '6_impact_chase': 0.0}}
+2026-12-13T19:40:27Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
+From https://github.com/DHM-AI/paper-trading-lab
+ * branch            data       -> FETCH_HEAD
+   e2b8a8f..e3ec50f  data       -> origin/data
+Reset branch 'data'
+branch 'data' set up to track 'origin/data'.
+Your branch is up to date with 'origin/data'.
+HEAD is now at e3ec50f paper checkpoint memecoin 2026-12-13T19:32:10Z run 49124764706
