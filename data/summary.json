@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:35:54Z",
+  "generated_at": "2026-12-13T18:01:15Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-13T14:59:04",
     "last_run_ended": null,
-    "seen": 599,
-    "open_trades": 1,
+    "seen": 656,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 9,
-        "wins": 4,
-        "losses": 5,
-        "mean_net_pct": -4.7422,
-        "equity_usd": 99.1121,
-        "net_pct": -0.8879,
+        "trades": 12,
+        "wins": 5,
+        "losses": 7,
+        "mean_net_pct": -3.4525,
+        "equity_usd": 99.1129,
+        "net_pct": -0.8871,
         "late_exits": 0
       },
       "B": {
@@ -148,30 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "NoV",
-        "logged_at": "2026-12-13T16:01:38",
-        "net": 0.3301,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 316
-      },
-      {
-        "symbol": "MiaoMiao",
-        "logged_at": "2026-12-13T16:16:13",
-        "net": 0.1558,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
-      {
-        "symbol": "Humans",
-        "logged_at": "2026-12-13T16:39:26",
-        "net": -0.9487,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
       {
         "symbol": "HUMANS",
         "logged_at": "2026-12-13T16:40:06",
@@ -211,6 +187,30 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 305
+      },
+      {
+        "symbol": "Housecoin",
+        "logged_at": "2026-12-13T17:33:00",
+        "net": -0.4731,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 315
+      },
+      {
+        "symbol": "Crocothy",
+        "logged_at": "2026-12-13T17:41:48",
+        "net": -0.4171,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "SERBS",
+        "logged_at": "2026-12-13T17:57:27",
+        "net": 0.9027,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 307
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49124764706"

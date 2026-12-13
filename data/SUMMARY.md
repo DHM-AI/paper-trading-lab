@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-13T17:35:54Z UTC.
+Generated 2026-12-13T18:01:15Z UTC.
 
 ## Corki
 
@@ -38,24 +38,24 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-13T14:59:04, ended n/a. Seen mints 599. Open holds 1.
+Last run started 2026-12-13T14:59:04, ended n/a. Seen mints 656. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49124764706
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 9 | 4 | 5 | -4.74% | $99.11 | -0.89% | 0 |
+| A | 12 | 5 | 7 | -3.45% | $99.11 | -0.89% | 0 |
 | B | 0 | 0 | 0 | n/a | $100.00 | +0.00% | 0 |
 
 Recent exits:
 
+- 2026-12-13T17:57:27 SERBS arm A net +90.27%
+- 2026-12-13T17:41:48 Crocothy arm A net -41.71%
+- 2026-12-13T17:33:00 Housecoin arm A net -47.31%
 - 2026-12-13T17:14:31 UNKNOWN arm A net +41.27%
 - 2026-12-13T17:13:51 juan arm A net -49.63%
 - 2026-12-13T16:50:18 ORDILINK arm A net -8.46%
 - 2026-12-13T16:42:49 HUMANS arm A net -1.10%
 - 2026-12-13T16:40:06 HUMANS arm A net -35.34%
-- 2026-12-13T16:39:26 Humans arm A net -94.87%
-- 2026-12-13T16:16:13 MiaoMiao arm A net +15.58%
-- 2026-12-13T16:01:38 NoV arm A net +33.01%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.
