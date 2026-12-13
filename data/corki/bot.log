@@ -220,3 +220,24 @@ Reset branch 'data'
 branch 'data' set up to track 'origin/data'.
 Your branch is up to date with 'origin/data'.
 HEAD is now at e3ec50f paper checkpoint memecoin 2026-12-13T19:32:10Z run 49124764706
+wrote /tmp/paper-data-wt/data/SUMMARY.md and /tmp/paper-data-wt/data/summary.json
+[data 01427e7] paper checkpoint corki 2026-12-13T19:40:32Z run 49124764711
+ 5 files changed, 76 insertions(+), 51 deletions(-)
+To https://github.com/DHM-AI/paper-trading-lab
+   e3ec50f..01427e7  HEAD -> data
+pushed origin data (corki)
+2026-12-13T19:40:34Z checkpoint hook 0
+2026-12-13T19:45:16Z heartbeat {'dec12': 10.98, 'nov5': 39.88} open {'dec12': 1, 'nov5': 0}
+2026-12-13T19:52:33Z heartbeat {'dec12': 10.98, 'nov5': 39.88} open {'dec12': 1, 'nov5': 0}
+2026-12-13T19:57:21Z [dec12] SELL BASKET / SOL pnl USD -1.13 (-17.1%) stop -14% hit (-16.7%) bal=16.48
+2026-12-13T19:57:54Z [dec12] BUY CYLO / SOL USD 6.18 score=87.6 info={'decimals': 6, 'roundtrip_pct': -4.44, 'real_top10_pct': 8.1, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -92.77, 'impact_pct': 0.1, 'ages_s': {'1_authority': 3.6, '2_sell_sim': 1.2, '3_liquidity': 0.7, '4_holders': 0.7, '5_creator': 0.7, '6_impact_chase': 0.0}}
+2026-12-13T19:59:41Z heartbeat {'dec12': 10.28, 'nov5': 39.88} open {'dec12': 1, 'nov5': 0}
+2026-12-13T20:06:54Z heartbeat {'dec12': 10.28, 'nov5': 39.88} open {'dec12': 1, 'nov5': 0}
+2026-12-13T20:11:43Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
+From https://github.com/DHM-AI/paper-trading-lab
+ * branch            data       -> FETCH_HEAD
+   01427e7..ab51551  data       -> origin/data
+Reset branch 'data'
+branch 'data' set up to track 'origin/data'.
+Your branch is up to date with 'origin/data'.
+HEAD is now at ab51551 paper checkpoint memecoin 2026-12-13T20:02:20Z run 49124764706
