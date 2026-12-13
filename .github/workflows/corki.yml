@@ -5,6 +5,10 @@ on:
     # Every 6 hours. The job itself stops around 5h50m so the next run can start
     # without overlapping and without hitting the 6-hour job limit.
     - cron: "0 */6 * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/corki.yml"
   workflow_dispatch:
     inputs:
       minutes:

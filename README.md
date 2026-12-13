@@ -48,7 +48,7 @@ Exits more than 90 seconds late are flagged `late_exit`. That happens when a job
 | [Corki paper](.github/workflows/corki.yml) | minute 0, every 6 hours | 350 min | `corki-paper` |
 | [Memecoin graduation paper](.github/workflows/memecoin.yml) | minute 0, every 6 hours | 345 min scan, then up to 5 min to finish holds | `memecoin-paper` |
 
-Each workflow also has a `workflow_dispatch` button. The minutes field is capped so a manual run cannot exceed the job limit. `cancel-in-progress` is false: a new cron waits for the current one instead of killing it, and a second waiting run replaces the older waiting run so they cannot pile up.
+Each workflow also has a `workflow_dispatch` button. The minutes field is capped so a manual run cannot exceed the job limit. `cancel-in-progress` is false: a new cron waits for the current one instead of killing it, and a second waiting run replaces the older waiting run so they cannot pile up. Pushing a change to that workflow file on `main` starts one full run as well, which is how the first cycle begins if nothing has dispatched it yet.
 
 Both jobs request `contents: write` and push with the built-in `GITHUB_TOKEN`. Checkpoints during the run, and a final commit if the process is killed, go to `data` only.
 
