@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-13T19:40:32Z UTC.
+Generated 2026-12-13T20:02:20Z UTC.
 
 ## Corki
 
@@ -38,17 +38,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-13T14:59:04, ended n/a. Seen mints 795. Open holds 0.
+Last run started 2026-12-13T14:59:04, ended n/a. Seen mints 819. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49124764706
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 16 | 7 | 9 | +0.52% | $100.08 | +0.08% | 0 |
+| A | 17 | 8 | 9 | +2.85% | $100.89 | +0.89% | 0 |
 | B | 1 | 1 | 0 | +75.06% | $101.50 | +1.50% | 0 |
 
 Recent exits:
 
+- 2026-12-13T19:51:50 Charizard arm A net +40.26%
 - 2026-12-13T18:57:44 SWARM arm B net +75.06%
 - 2026-12-13T18:55:00 Banter arm A net -26.40%
 - 2026-12-13T18:42:49 TOKEN arm A net -42.37%
@@ -56,6 +57,5 @@ Recent exits:
 - 2026-12-13T17:57:27 SERBS arm A net +90.27%
 - 2026-12-13T17:41:48 Crocothy arm A net -41.71%
 - 2026-12-13T17:33:00 Housecoin arm A net -47.31%
-- 2026-12-13T17:14:31 UNKNOWN arm A net +41.27%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.
