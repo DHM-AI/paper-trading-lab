@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:01:53Z",
+  "generated_at": "2026-12-13T16:30:15Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -81,18 +81,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-13T14:59:04",
     "last_run_ended": null,
-    "seen": 415,
-    "open_trades": 1,
+    "seen": 484,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 1,
-        "wins": 1,
+        "trades": 3,
+        "wins": 3,
         "losses": 0,
-        "mean_net_pct": 56.86,
-        "equity_usd": 101.1372,
-        "net_pct": 1.1372,
+        "mean_net_pct": 35.15,
+        "equity_usd": 102.1221,
+        "net_pct": 2.1221,
         "late_exits": 0
       },
       "B": {
@@ -112,6 +112,22 @@
         "symbol": "JEMO",
         "logged_at": "2026-12-13T15:45:08",
         "net": 0.5686,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "NoV",
+        "logged_at": "2026-12-13T16:01:38",
+        "net": 0.3301,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 316
+      },
+      {
+        "symbol": "MiaoMiao",
+        "logged_at": "2026-12-13T16:16:13",
+        "net": 0.1558,
         "armB": false,
         "late_exit": false,
         "hold_s": 305
