@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-13T16:32:57Z UTC.
+Generated 2026-12-13T17:00:36Z UTC.
 
 ## Corki
 
@@ -32,17 +32,21 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-13T14:59:04, ended n/a. Seen mints 484. Open holds 0.
+Last run started 2026-12-13T14:59:04, ended n/a. Seen mints 546. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49124764706
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 3 | 3 | 0 | +35.15% | $102.12 | +2.12% | 0 |
+| A | 7 | 3 | 4 | -4.90% | $99.29 | -0.71% | 0 |
 | B | 0 | 0 | 0 | n/a | $100.00 | +0.00% | 0 |
 
 Recent exits:
 
+- 2026-12-13T16:50:18 ORDILINK arm A net -8.46%
+- 2026-12-13T16:42:49 HUMANS arm A net -1.10%
+- 2026-12-13T16:40:06 HUMANS arm A net -35.34%
+- 2026-12-13T16:39:26 Humans arm A net -94.87%
 - 2026-12-13T16:16:13 MiaoMiao arm A net +15.58%
 - 2026-12-13T16:01:38 NoV arm A net +33.01%
 - 2026-12-13T15:45:08 JEMO arm A net +56.86%

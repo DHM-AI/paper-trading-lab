@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:32:57Z",
+  "generated_at": "2026-12-13T17:00:36Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -97,18 +97,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-13T14:59:04",
     "last_run_ended": null,
-    "seen": 484,
+    "seen": 546,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 3,
+        "trades": 7,
         "wins": 3,
-        "losses": 0,
-        "mean_net_pct": 35.15,
-        "equity_usd": 102.1221,
-        "net_pct": 2.1221,
+        "losses": 4,
+        "mean_net_pct": -4.9029,
+        "equity_usd": 99.2862,
+        "net_pct": -0.7138,
         "late_exits": 0
       },
       "B": {
@@ -144,6 +144,38 @@
         "symbol": "MiaoMiao",
         "logged_at": "2026-12-13T16:16:13",
         "net": 0.1558,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "Humans",
+        "logged_at": "2026-12-13T16:39:26",
+        "net": -0.9487,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "HUMANS",
+        "logged_at": "2026-12-13T16:40:06",
+        "net": -0.3534,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "HUMANS",
+        "logged_at": "2026-12-13T16:42:49",
+        "net": -0.011,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "ORDILINK",
+        "logged_at": "2026-12-13T16:50:18",
+        "net": -0.0846,
         "armB": false,
         "late_exit": false,
         "hold_s": 305
