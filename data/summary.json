@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-13T17:00:36Z",
+  "generated_at": "2026-12-13T17:04:28Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 66.665,
-    "net_pct": -16.6688,
-    "closed_trades": 6,
+    "equity_usd": 63.3267,
+    "net_pct": -20.8416,
+    "closed_trades": 8,
     "wins": 0,
-    "losses": 6,
+    "losses": 8,
     "open_trades": 0,
-    "realized_pnl_usd": -13.335,
-    "fees_usd": 0.2798,
+    "realized_pnl_usd": -16.6733,
+    "fees_usd": 0.3728,
     "last_run_started": "2026-12-13T14:59:06Z",
     "last_run_ended": null,
     "books": {
       "dec12": {
         "desc": "Dec 12 post: fresh memecoins, ring score > 65, spot, one position at a time, -14% stop",
         "start_usd": 40.0,
-        "equity_usd": 26.665,
-        "net_pct": -33.3375,
-        "closed_trades": 6,
+        "equity_usd": 23.3267,
+        "net_pct": -41.6833,
+        "closed_trades": 8,
         "wins": 0,
-        "losses": 6,
+        "losses": 8,
         "open_trades": 0,
-        "realized_pnl_usd": -13.335,
-        "fees_usd": 0.2798,
-        "equity_ts": "2026-12-13T16:32:56Z"
+        "realized_pnl_usd": -16.6733,
+        "fees_usd": 0.3728,
+        "equity_ts": "2026-12-13T17:04:26Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
@@ -38,11 +38,27 @@
         "open_trades": 0,
         "realized_pnl_usd": 0.0,
         "fees_usd": 0.0,
-        "equity_ts": "2026-12-13T16:32:56Z"
+        "equity_ts": "2026-12-13T17:04:26Z"
       }
     },
     "open_positions": [],
     "recent_closes": [
+      {
+        "book": "dec12",
+        "name": "MiaoMiao / SOL",
+        "exit_ts": "2026-12-13T17:04:26Z",
+        "pnl_usd": -2.6344957448203754,
+        "pnl_pct": -27.060806760578593,
+        "exit_reason": "stop -14% hit (-26.8%)"
+      },
+      {
+        "book": "dec12",
+        "name": "$QZRX / SOL",
+        "exit_ts": "2026-12-13T16:54:59Z",
+        "pnl_usd": -0.703743760570994,
+        "pnl_pct": -7.03788078668244,
+        "exit_reason": "time stop 20m"
+      },
       {
         "book": "dec12",
         "name": "JEMO / SOL",

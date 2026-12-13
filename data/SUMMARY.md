@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-13T17:00:36Z UTC.
+Generated 2026-12-13T17:04:28Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $66.67 from $80.00 (-16.67%). Closed 6 (wins 0, losses 6), open 0. Realized PnL $-13.34. Fees $0.28.
+Combined equity $63.33 from $80.00 (-20.84%). Closed 8 (wins 0, losses 8), open 0. Realized PnL $-16.67. Fees $0.37.
 
 Last run started 2026-12-13T14:59:06Z, ended n/a.
 
@@ -16,11 +16,13 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/491
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dec12 | $40.00 | $26.66 | -33.34% | 6 | 0 | 6 | 0 |
+| dec12 | $40.00 | $23.33 | -41.68% | 8 | 0 | 8 | 0 |
 | nov5 | $40.00 | $40.00 | +0.00% | 0 | 0 | 0 | 0 |
 
 Recent closes:
 
+- 2026-12-13T17:04:26Z dec12 MiaoMiao / SOL pnl $-2.63 (-27.06%) stop -14% hit (-26.8%)
+- 2026-12-13T16:54:59Z dec12 $QZRX / SOL pnl $-0.70 (-7.04%) time stop 20m
 - 2026-12-13T16:32:56Z dec12 JEMO / SOL pnl $-1.83 (-17.13%) stop -14% hit (-16.9%)
 - 2026-12-13T16:30:31Z dec12 MI / SOL pnl $-0.78 (-7.10%) time stop 20m
 - 2026-12-13T16:08:56Z dec12 MM / SOL pnl $-0.83 (-7.38%) time stop 20m
