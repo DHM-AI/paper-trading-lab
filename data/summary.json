@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-13T17:30:56Z",
+  "generated_at": "2026-12-13T17:35:54Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 63.3267,
-    "net_pct": -20.8416,
-    "closed_trades": 8,
+    "equity_usd": 61.9619,
+    "net_pct": -22.5476,
+    "closed_trades": 9,
     "wins": 0,
-    "losses": 8,
-    "open_trades": 0,
-    "realized_pnl_usd": -16.6733,
-    "fees_usd": 0.3728,
+    "losses": 9,
+    "open_trades": 1,
+    "realized_pnl_usd": -17.2419,
+    "fees_usd": 0.4194,
     "last_run_started": "2026-12-13T14:59:06Z",
     "last_run_ended": null,
     "books": {
       "dec12": {
         "desc": "Dec 12 post: fresh memecoins, ring score > 65, spot, one position at a time, -14% stop",
         "start_usd": 40.0,
-        "equity_usd": 23.3267,
-        "net_pct": -41.6833,
-        "closed_trades": 8,
+        "equity_usd": 21.9619,
+        "net_pct": -45.0953,
+        "closed_trades": 9,
         "wins": 0,
-        "losses": 8,
-        "open_trades": 0,
-        "realized_pnl_usd": -16.6733,
-        "fees_usd": 0.3728,
-        "equity_ts": "2026-12-13T17:04:26Z"
+        "losses": 9,
+        "open_trades": 1,
+        "realized_pnl_usd": -17.2419,
+        "fees_usd": 0.4194,
+        "equity_ts": "2026-12-13T17:35:45Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
@@ -38,11 +38,27 @@
         "open_trades": 0,
         "realized_pnl_usd": 0.0,
         "fees_usd": 0.0,
-        "equity_ts": "2026-12-13T17:04:26Z"
+        "equity_ts": "2026-12-13T17:35:45Z"
       }
     },
-    "open_positions": [],
+    "open_positions": [
+      {
+        "book": "dec12",
+        "name": "uma / SOL",
+        "mint": "28nmdUS2PxJc9EETycPTxLw8MJ2ZTLSx543kdmo5pump",
+        "entry_ts": "2026-12-13T17:26:46Z",
+        "size_usd": 8.534286349827363
+      }
+    ],
     "recent_closes": [
+      {
+        "book": "dec12",
+        "name": "POD / SOL",
+        "exit_ts": "2026-12-13T17:26:08Z",
+        "pnl_usd": -0.5686510071104558,
+        "pnl_pct": -6.500703353632412,
+        "exit_reason": "time stop 20m"
+      },
       {
         "book": "dec12",
         "name": "MiaoMiao / SOL",
@@ -98,14 +114,6 @@
         "pnl_usd": -1.4371445747882787,
         "pnl_pct": -11.831833290455798,
         "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "FARMINK / SOL",
-        "exit_ts": "2026-12-13T15:04:02Z",
-        "pnl_usd": -7.609537434404575,
-        "pnl_pct": -50.730249562697175,
-        "exit_reason": "stop -14% hit (-50.6%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49124764711"
