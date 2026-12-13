@@ -296,8 +296,10 @@ class Desk:
         hook = os.environ.get("CHECKPOINT_HOOK", "").strip()
         if not hook: return
         try:
-            r = subprocess.run(hook, shell=True, timeout=180)
+            r = subprocess.run(hook, shell=True, timeout=180, capture_output=True, text=True)
             log("checkpoint hook", r.returncode)
+            if r.returncode != 0:
+                log("checkpoint hook output", (r.stderr or r.stdout or "")[-400:])
         except Exception as e:
             log("checkpoint hook failed", str(e)[:200])
 

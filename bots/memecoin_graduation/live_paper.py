@@ -83,8 +83,10 @@ def checkpoint(seen):
     if not hook:
         return
     try:
-        r = subprocess.run(hook, shell=True, timeout=180)
+        r = subprocess.run(hook, shell=True, timeout=180, capture_output=True, text=True)
         print(dt.datetime.now().isoformat(timespec="seconds"), "checkpoint", r.returncode, flush=True)
+        if r.returncode != 0:
+            print((r.stderr or r.stdout or "")[-400:], flush=True)
     except Exception as e:
         print("checkpoint failed", e, flush=True)
 
