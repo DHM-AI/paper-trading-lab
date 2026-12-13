@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:04:28Z",
+  "generated_at": "2026-12-13T17:30:56Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-13T14:59:04",
     "last_run_ended": null,
-    "seen": 546,
-    "open_trades": 0,
+    "seen": 599,
+    "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 7,
-        "wins": 3,
-        "losses": 4,
-        "mean_net_pct": -4.9029,
-        "equity_usd": 99.2862,
-        "net_pct": -0.7138,
+        "trades": 9,
+        "wins": 4,
+        "losses": 5,
+        "mean_net_pct": -4.7422,
+        "equity_usd": 99.1121,
+        "net_pct": -0.8879,
         "late_exits": 0
       },
       "B": {
@@ -140,14 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "JEMO",
-        "logged_at": "2026-12-13T15:45:08",
-        "net": 0.5686,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
       {
         "symbol": "NoV",
         "logged_at": "2026-12-13T16:01:38",
@@ -192,6 +184,22 @@
         "symbol": "ORDILINK",
         "logged_at": "2026-12-13T16:50:18",
         "net": -0.0846,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "juan",
+        "logged_at": "2026-12-13T17:13:51",
+        "net": -0.4963,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "UNKNOWN",
+        "logged_at": "2026-12-13T17:14:31",
+        "net": 0.4127,
         "armB": false,
         "late_exit": false,
         "hold_s": 305
