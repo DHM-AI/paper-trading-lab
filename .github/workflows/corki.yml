@@ -1,0 +1,82 @@
+name: Corki paper
+
+on:
+  schedule:
+    # Every 6 hours. The job itself stops around 5h50m so the next run can start
+    # without overlapping and without hitting the 6-hour job limit.
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Minutes to run (capped at 350, about 5h50m)"
+        required: false
+        default: "350"
+      flatten_at_end:
+        description: "Sell paper positions when this process exits. Leave false so the next run resumes them."
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: corki-paper
+  cancel-in-progress: false
+
+jobs:
+  paper:
+    name: corki
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install -r bots/corki/requirements.txt
+
+      - name: Restore paper state
+        run: bash scripts/sync_data_branch.sh restore
+
+      - name: Run paper desk
+        env:
+          CHECKPOINT_HOOK: bash ${{ github.workspace }}/scripts/sync_data_branch.sh commit corki
+          CHECKPOINT_SEC: "1800"
+          PYTHONUNBUFFERED: "1"
+          MINUTES: ${{ github.event.inputs.minutes || '350' }}
+          MINUTES_CAP: "350"
+          FLATTEN: ${{ github.event.inputs.flatten_at_end || 'false' }}
+        run: |
+          set -euo pipefail
+          mkdir -p bots/corki/data
+          touch bots/corki/data/bot.log
+          M=$(python3 -c 'import os,sys
+          m=float(os.environ["MINUTES"]); cap=float(os.environ["MINUTES_CAP"])
+          if m != m or m <= 0: sys.exit("minutes must be a positive number")
+          print(min(m, cap))')
+          echo "running corki for ${M} minutes (flatten=${FLATTEN})"
+          if [ "$FLATTEN" = "true" ]; then
+            python3 -u bots/corki/bot.py --minutes "$M" --config bots/corki/config.json --flatten-at-end 2>&1 | tee -a bots/corki/data/bot.log
+          else
+            python3 -u bots/corki/bot.py --minutes "$M" --config bots/corki/config.json 2>&1 | tee -a bots/corki/data/bot.log
+          fi
+
+      - name: Publish state
+        if: always()
+        run: |
+          set -euo pipefail
+          bash scripts/sync_data_branch.sh commit corki
+          git fetch origin data
+          git log -1 --format='%H %s' origin/data

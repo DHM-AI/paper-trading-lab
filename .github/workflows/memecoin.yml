@@ -1,0 +1,66 @@
+name: Memecoin graduation paper
+
+on:
+  schedule:
+    # Every 6 hours. Scanning stops around 5h45m so in-flight 5-minute holds
+    # can exit and the job stays under the 6-hour limit.
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Minutes to scan for graduations (capped at 345). Open holds can add up to 5 minutes."
+        required: false
+        default: "345"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: memecoin-paper
+  cancel-in-progress: false
+
+jobs:
+  paper:
+    name: memecoin
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore paper state
+        run: bash scripts/sync_data_branch.sh restore
+
+      - name: Run paper forward test
+        env:
+          CHECKPOINT_HOOK: bash ${{ github.workspace }}/scripts/sync_data_branch.sh commit memecoin
+          CHECKPOINT_SEC: "1800"
+          PYTHONUNBUFFERED: "1"
+          MINUTES: ${{ github.event.inputs.minutes || '345' }}
+          MINUTES_CAP: "345"
+        run: |
+          set -euo pipefail
+          mkdir -p bots/memecoin_graduation/data
+          touch bots/memecoin_graduation/data/bot.log
+          M=$(python3 -c 'import os,sys
+          m=float(os.environ["MINUTES"]); cap=float(os.environ["MINUTES_CAP"])
+          if m != m or m <= 0: sys.exit("minutes must be a positive number")
+          print(min(m, cap))')
+          echo "running memecoin scan for ${M} minutes"
+          python3 -u bots/memecoin_graduation/live_paper.py --minutes "$M" 2>&1 | tee -a bots/memecoin_graduation/data/bot.log
+
+      - name: Publish state
+        if: always()
+        run: |
+          set -euo pipefail
+          bash scripts/sync_data_branch.sh commit memecoin
+          git fetch origin data
+          git log -1 --format='%H %s' origin/data
