@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-13T15:59:55Z",
+  "generated_at": "2026-12-13T16:01:53Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 70.075,
-    "net_pct": -12.4062,
-    "closed_trades": 2,
+    "equity_usd": 69.3325,
+    "net_pct": -13.3344,
+    "closed_trades": 3,
     "wins": 0,
-    "losses": 2,
+    "losses": 3,
     "open_trades": 1,
-    "realized_pnl_usd": -9.0467,
-    "fees_usd": 0.0933,
+    "realized_pnl_usd": -9.8916,
+    "fees_usd": 0.14,
     "last_run_started": "2026-12-13T14:59:06Z",
     "last_run_ended": null,
     "books": {
       "dec12": {
         "desc": "Dec 12 post: fresh memecoins, ring score > 65, spot, one position at a time, -14% stop",
         "start_usd": 40.0,
-        "equity_usd": 30.075,
-        "net_pct": -24.8125,
-        "closed_trades": 2,
+        "equity_usd": 29.3325,
+        "net_pct": -26.6687,
+        "closed_trades": 3,
         "wins": 0,
-        "losses": 2,
+        "losses": 3,
         "open_trades": 1,
-        "realized_pnl_usd": -9.0467,
-        "fees_usd": 0.0933,
-        "equity_ts": "2026-12-13T15:30:27Z"
+        "realized_pnl_usd": -9.8916,
+        "fees_usd": 0.14,
+        "equity_ts": "2026-12-13T16:01:47Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
@@ -38,19 +38,27 @@
         "open_trades": 0,
         "realized_pnl_usd": 0.0,
         "fees_usd": 0.0,
-        "equity_ts": "2026-12-13T15:30:27Z"
+        "equity_ts": "2026-12-13T16:01:47Z"
       }
     },
     "open_positions": [
       {
         "book": "dec12",
-        "name": "FARMIINK / SOL",
-        "mint": "56rhSU6yvJhXePxqW97DCi4dLdGyDZ1kdhrP21v7pump",
-        "entry_ts": "2026-12-13T15:26:11Z",
-        "size_usd": 11.607494246552681
+        "name": "MM / SOL",
+        "mint": "DiMah4i8u7EiYJXYLDiVrqtCTrTK2UDgCRsK1JMxpump",
+        "entry_ts": "2026-12-13T15:47:44Z",
+        "size_usd": 11.290633225419107
       }
     ],
     "recent_closes": [
+      {
+        "book": "dec12",
+        "name": "FARMIINK / SOL",
+        "exit_ts": "2026-12-13T15:47:17Z",
+        "pnl_usd": -0.8449627230228556,
+        "pnl_pct": -7.2794584694608115,
+        "exit_reason": "time stop 20m"
+      },
       {
         "book": "dec12",
         "name": "CANDLE / SOL",

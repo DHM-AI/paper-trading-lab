@@ -35,3 +35,24 @@ Reset branch 'data'
 branch 'data' set up to track 'origin/data'.
 Your branch is up to date with 'origin/data'.
 HEAD is now at a035fee paper checkpoint memecoin 2026-12-13T15:29:30Z run 49124764706
+wrote /tmp/paper-data-wt/data/SUMMARY.md and /tmp/paper-data-wt/data/summary.json
+[data 3b228b7] paper checkpoint corki 2026-12-13T15:30:33Z run 49124764711
+ 5 files changed, 85 insertions(+), 23 deletions(-)
+To https://github.com/DHM-AI/paper-trading-lab
+   a035fee..3b228b7  HEAD -> data
+pushed origin data (corki)
+2026-12-13T15:30:35Z checkpoint hook 0
+2026-12-13T15:35:22Z heartbeat {'dec12': 19.32, 'nov5': 40.0} open {'dec12': 1, 'nov5': 0}
+2026-12-13T15:42:29Z heartbeat {'dec12': 19.32, 'nov5': 40.0} open {'dec12': 1, 'nov5': 0}
+2026-12-13T15:47:17Z [dec12] SELL FARMIINK / SOL pnl USD -0.84 (-7.3%) time stop 20m bal=30.11
+2026-12-13T15:47:44Z [dec12] BUY MM / SOL USD 11.29 score=72.6 info={'decimals': 6, 'roundtrip_pct': -4.73, 'real_top10_pct': 6.6, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -86.64, 'impact_pct': 1.82, 'ages_s': {'1_authority': 3.5, '2_sell_sim': 1.2, '3_liquidity': 1.1, '4_holders': 1.1, '5_creator': 1.1, '6_impact_chase': 0.0}}
+2026-12-13T15:49:46Z heartbeat {'dec12': 18.79, 'nov5': 40.0} open {'dec12': 1, 'nov5': 0}
+2026-12-13T15:56:59Z heartbeat {'dec12': 18.79, 'nov5': 40.0} open {'dec12': 1, 'nov5': 0}
+2026-12-13T16:01:47Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
+From https://github.com/DHM-AI/paper-trading-lab
+ * branch            data       -> FETCH_HEAD
+   3b228b7..4635858  data       -> origin/data
+Reset branch 'data'
+branch 'data' set up to track 'origin/data'.
+Your branch is up to date with 'origin/data'.
+HEAD is now at 4635858 paper checkpoint memecoin 2026-12-13T15:59:55Z run 49124764706
