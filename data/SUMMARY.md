@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-13T15:29:30Z UTC.
+Generated 2026-12-13T15:30:33Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $80.00 from $80.00 (+0.00%). Closed 0 (wins 0, losses 0), open 0. Realized PnL $0.00. Fees $0.00.
+Combined equity $70.08 from $80.00 (-12.41%). Closed 2 (wins 0, losses 2), open 1. Realized PnL $-9.05. Fees $0.09.
 
 Last run started 2026-12-13T14:59:06Z, ended n/a.
 
@@ -16,8 +16,17 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/491
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dec12 | $40.00 | $40.00 | +0.00% | 0 | 0 | 0 | 0 |
+| dec12 | $40.00 | $30.07 | -24.81% | 2 | 0 | 2 | 1 |
 | nov5 | $40.00 | $40.00 | +0.00% | 0 | 0 | 0 | 0 |
+
+Open paper positions:
+
+- 2026-12-13T15:26:11Z dec12 FARMIINK / SOL size $11.61
+
+Recent closes:
+
+- 2026-12-13T15:25:41Z dec12 CANDLE / SOL pnl $-1.44 (-11.83%) time stop 20m
+- 2026-12-13T15:04:02Z dec12 FARMINK / SOL pnl $-7.61 (-50.73%) stop -14% hit (-50.6%)
 
 ## Memecoin graduation
 

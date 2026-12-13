@@ -7,3 +7,31 @@ Preparing worktree (detached HEAD 51c2828)
 HEAD is now at 51c2828 paper checkpoint memecoin 2026-12-13T14:59:09Z run 49124764706
 Switched to a new branch 'data'
 branch 'data' set up to track 'origin/data'.
+wrote /tmp/paper-data-wt/data/SUMMARY.md and /tmp/paper-data-wt/data/summary.json
+[data 3673b78] paper checkpoint corki 2026-12-13T14:59:15Z run 49124764711
+ 5 files changed, 19 insertions(+), 7 deletions(-)
+ create mode 100644 data/corki/bot.log
+ create mode 100644 data/corki/checkpoint.json
+ create mode 100644 data/corki/paper.db
+To https://github.com/DHM-AI/paper-trading-lab
+   51c2828..3673b78  HEAD -> data
+pushed origin data (corki)
+2026-12-13T14:59:16Z checkpoint hook 0
+2026-12-13T15:00:00Z pools err 429
+2026-12-13T15:01:47Z [dec12] BUY FARMINK / SOL USD 15.00 score=75.8 info={'decimals': 6, 'roundtrip_pct': -4.84, 'real_top10_pct': 29.3, 'insider_pct': 0, 'dev_pct': 29.28, 'creator_history': 'none -> half size', 'chase_pct': 1.36, 'impact_pct': 1.72, 'ages_s': {'1_authority': 3.2, '2_sell_sim': 1.2, '3_liquidity': 1.1, '4_holders': 1.1, '5_creator': 1.1, '6_impact_chase': 0.0}}
+2026-12-13T15:04:02Z [dec12] SELL FARMINK / SOL pnl USD -7.61 (-50.7%) stop -14% hit (-50.6%) bal=32.39
+2026-12-13T15:04:29Z [dec12] BUY CANDLE / SOL USD 12.15 score=69.9 info={'decimals': 6, 'roundtrip_pct': -4.96, 'real_top10_pct': 5.9, 'insider_pct': 0, 'dev_pct': 0.1, 'creator_history': 'none -> half size', 'chase_pct': -5.88, 'impact_pct': 0.71, 'ages_s': {'1_authority': 2.4, '2_sell_sim': 1.2, '3_liquidity': 0.8, '4_holders': 0.8, '5_creator': 0.8, '6_impact_chase': 0.0}}
+2026-12-13T15:06:34Z heartbeat {'dec12': 20.22, 'nov5': 40.0} open {'dec12': 1, 'nov5': 0}
+2026-12-13T15:13:45Z heartbeat {'dec12': 20.22, 'nov5': 40.0} open {'dec12': 1, 'nov5': 0}
+2026-12-13T15:20:52Z heartbeat {'dec12': 20.22, 'nov5': 40.0} open {'dec12': 1, 'nov5': 0}
+2026-12-13T15:25:41Z [dec12] SELL CANDLE / SOL pnl USD -1.44 (-11.8%) time stop 20m bal=30.95
+2026-12-13T15:26:11Z [dec12] BUY FARMIINK / SOL USD 11.61 score=87.5 info={'decimals': 6, 'roundtrip_pct': -4.86, 'real_top10_pct': 5.6, 'insider_pct': 0, 'dev_pct': 2.25, 'creator_history': 'none -> half size', 'chase_pct': -46.44, 'impact_pct': 1.72, 'ages_s': {'1_authority': 3.8, '2_sell_sim': 1.8, '3_liquidity': 0.0, '4_holders': 0.0, '5_creator': 0.0, '6_impact_chase': 0.0}}
+2026-12-13T15:28:03Z heartbeat {'dec12': 19.32, 'nov5': 40.0} open {'dec12': 1, 'nov5': 0}
+2026-12-13T15:30:27Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
+From https://github.com/DHM-AI/paper-trading-lab
+ * branch            data       -> FETCH_HEAD
+   3673b78..a035fee  data       -> origin/data
+Reset branch 'data'
+branch 'data' set up to track 'origin/data'.
+Your branch is up to date with 'origin/data'.
+HEAD is now at a035fee paper checkpoint memecoin 2026-12-13T15:29:30Z run 49124764706

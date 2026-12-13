@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-13T15:29:30Z",
+  "generated_at": "2026-12-13T15:30:33Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 80.0,
-    "net_pct": 0.0,
-    "closed_trades": 0,
+    "equity_usd": 70.075,
+    "net_pct": -12.4062,
+    "closed_trades": 2,
     "wins": 0,
-    "losses": 0,
-    "open_trades": 0,
-    "realized_pnl_usd": 0.0,
-    "fees_usd": 0.0,
+    "losses": 2,
+    "open_trades": 1,
+    "realized_pnl_usd": -9.0467,
+    "fees_usd": 0.0933,
     "last_run_started": "2026-12-13T14:59:06Z",
     "last_run_ended": null,
     "books": {
       "dec12": {
         "desc": "Dec 12 post: fresh memecoins, ring score > 65, spot, one position at a time, -14% stop",
         "start_usd": 40.0,
-        "equity_usd": 40.0,
-        "net_pct": 0.0,
-        "closed_trades": 0,
+        "equity_usd": 30.075,
+        "net_pct": -24.8125,
+        "closed_trades": 2,
         "wins": 0,
-        "losses": 0,
-        "open_trades": 0,
-        "realized_pnl_usd": 0.0,
-        "fees_usd": 0.0,
-        "equity_ts": "2026-12-13T14:59:06Z"
+        "losses": 2,
+        "open_trades": 1,
+        "realized_pnl_usd": -9.0467,
+        "fees_usd": 0.0933,
+        "equity_ts": "2026-12-13T15:30:27Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
@@ -38,11 +38,36 @@
         "open_trades": 0,
         "realized_pnl_usd": 0.0,
         "fees_usd": 0.0,
-        "equity_ts": "2026-12-13T14:59:06Z"
+        "equity_ts": "2026-12-13T15:30:27Z"
       }
     },
-    "open_positions": [],
-    "recent_closes": [],
+    "open_positions": [
+      {
+        "book": "dec12",
+        "name": "FARMIINK / SOL",
+        "mint": "56rhSU6yvJhXePxqW97DCi4dLdGyDZ1kdhrP21v7pump",
+        "entry_ts": "2026-12-13T15:26:11Z",
+        "size_usd": 11.607494246552681
+      }
+    ],
+    "recent_closes": [
+      {
+        "book": "dec12",
+        "name": "CANDLE / SOL",
+        "exit_ts": "2026-12-13T15:25:41Z",
+        "pnl_usd": -1.4371445747882787,
+        "pnl_pct": -11.831833290455798,
+        "exit_reason": "time stop 20m"
+      },
+      {
+        "book": "dec12",
+        "name": "FARMINK / SOL",
+        "exit_ts": "2026-12-13T15:04:02Z",
+        "pnl_usd": -7.609537434404575,
+        "pnl_pct": -50.730249562697175,
+        "exit_reason": "stop -14% hit (-50.6%)"
+      }
+    ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49124764711"
   },
   "memecoin_graduation": {
