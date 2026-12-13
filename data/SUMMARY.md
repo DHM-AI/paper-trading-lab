@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-13T16:30:15Z UTC.
+Generated 2026-12-13T16:32:57Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $69.33 from $80.00 (-13.33%). Closed 3 (wins 0, losses 3), open 1. Realized PnL $-9.89. Fees $0.14.
+Combined equity $66.67 from $80.00 (-16.67%). Closed 6 (wins 0, losses 6), open 0. Realized PnL $-13.34. Fees $0.28.
 
 Last run started 2026-12-13T14:59:06Z, ended n/a.
 
@@ -16,15 +16,14 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/491
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dec12 | $40.00 | $29.33 | -26.67% | 3 | 0 | 3 | 1 |
+| dec12 | $40.00 | $26.66 | -33.34% | 6 | 0 | 6 | 0 |
 | nov5 | $40.00 | $40.00 | +0.00% | 0 | 0 | 0 | 0 |
-
-Open paper positions:
-
-- 2026-12-13T15:47:44Z dec12 MM / SOL size $11.29
 
 Recent closes:
 
+- 2026-12-13T16:32:56Z dec12 JEMO / SOL pnl $-1.83 (-17.13%) stop -14% hit (-16.9%)
+- 2026-12-13T16:30:31Z dec12 MI / SOL pnl $-0.78 (-7.10%) time stop 20m
+- 2026-12-13T16:08:56Z dec12 MM / SOL pnl $-0.83 (-7.38%) time stop 20m
 - 2026-12-13T15:47:17Z dec12 FARMIINK / SOL pnl $-0.84 (-7.28%) time stop 20m
 - 2026-12-13T15:25:41Z dec12 CANDLE / SOL pnl $-1.44 (-11.83%) time stop 20m
 - 2026-12-13T15:04:02Z dec12 FARMINK / SOL pnl $-7.61 (-50.73%) stop -14% hit (-50.6%)
