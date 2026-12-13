@@ -150,3 +150,26 @@ Reset branch 'data'
 branch 'data' set up to track 'origin/data'.
 Your branch is up to date with 'origin/data'.
 HEAD is now at d8dc7e1 paper checkpoint memecoin 2026-12-13T18:01:15Z run 49124764706
+wrote /tmp/paper-data-wt/data/SUMMARY.md and /tmp/paper-data-wt/data/summary.json
+[data 4e00105] paper checkpoint corki 2026-12-13T18:07:03Z run 49124764711
+ 5 files changed, 72 insertions(+), 49 deletions(-)
+To https://github.com/DHM-AI/paper-trading-lab
+   d8dc7e1..4e00105  HEAD -> data
+pushed origin data (corki)
+2026-12-13T18:07:05Z checkpoint hook 0
+2026-12-13T18:09:18Z [dec12] SELL GRINCHGUY / SOL pnl USD -0.74 (-8.8%) time stop 20m bal=21.76
+2026-12-13T18:09:45Z [dec12] BUY shrincs / SOL USD 8.16 score=69.8 info={'decimals': 6, 'roundtrip_pct': -4.2, 'real_top10_pct': 2.8, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -14.8, 'impact_pct': 0.03, 'ages_s': {'1_authority': 2.4, '2_sell_sim': 1.2, '3_liquidity': 0.7, '4_holders': 0.7, '5_creator': 0.7, '6_impact_chase': 0.0}}
+2026-12-13T18:11:37Z heartbeat {'dec12': 13.58, 'nov5': 39.88} open {'dec12': 1, 'nov5': 0}
+2026-12-13T18:18:54Z heartbeat {'dec12': 13.58, 'nov5': 39.88} open {'dec12': 1, 'nov5': 0}
+2026-12-13T18:26:07Z heartbeat {'dec12': 13.58, 'nov5': 39.88} open {'dec12': 1, 'nov5': 0}
+2026-12-13T18:30:55Z [dec12] SELL shrincs / SOL pnl USD -0.56 (-6.8%) time stop 20m bal=21.21
+2026-12-13T18:31:29Z [dec12] BUY PRESENT / SOL USD 7.95 score=86.6 info={'decimals': 6, 'roundtrip_pct': -4.21, 'real_top10_pct': 0.0, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -64.94, 'impact_pct': 1.8, 'ages_s': {'1_authority': 3.6, '2_sell_sim': 2.2, '3_liquidity': 0.0, '4_holders': 0.0, '5_creator': 0.0, '6_impact_chase': 0.0}}
+2026-12-13T18:33:21Z heartbeat {'dec12': 13.23, 'nov5': 39.88} open {'dec12': 1, 'nov5': 0}
+2026-12-13T18:38:09Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
+From https://github.com/DHM-AI/paper-trading-lab
+ * branch            data       -> FETCH_HEAD
+   4e00105..6beef57  data       -> origin/data
+Reset branch 'data'
+branch 'data' set up to track 'origin/data'.
+Your branch is up to date with 'origin/data'.
+HEAD is now at 6beef57 paper checkpoint memecoin 2026-12-13T18:31:35Z run 49124764706

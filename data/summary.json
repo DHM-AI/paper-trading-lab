@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-13T18:31:35Z",
+  "generated_at": "2026-12-13T18:38:14Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 61.6414,
-    "net_pct": -22.9482,
-    "closed_trades": 11,
+    "equity_usd": 60.5562,
+    "net_pct": -24.3047,
+    "closed_trades": 13,
     "wins": 0,
-    "losses": 11,
+    "losses": 13,
     "open_trades": 1,
-    "realized_pnl_usd": -17.6164,
-    "fees_usd": 0.5128,
+    "realized_pnl_usd": -18.9165,
+    "fees_usd": 0.6063,
     "last_run_started": "2026-12-13T14:59:06Z",
     "last_run_ended": null,
     "books": {
       "dec12": {
         "desc": "Dec 12 post: fresh memecoins, ring score > 65, spot, one position at a time, -14% stop",
         "start_usd": 40.0,
-        "equity_usd": 21.7648,
-        "net_pct": -45.588,
-        "closed_trades": 10,
+        "equity_usd": 20.6796,
+        "net_pct": -48.301,
+        "closed_trades": 12,
         "wins": 0,
-        "losses": 10,
+        "losses": 12,
         "open_trades": 1,
-        "realized_pnl_usd": -17.493,
-        "fees_usd": 0.4661,
-        "equity_ts": "2026-12-13T18:06:57Z"
+        "realized_pnl_usd": -18.7931,
+        "fees_usd": 0.5596,
+        "equity_ts": "2026-12-13T18:38:09Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
@@ -38,19 +38,35 @@
         "open_trades": 0,
         "realized_pnl_usd": -0.1234,
         "fees_usd": 0.0467,
-        "equity_ts": "2026-12-13T18:06:57Z"
+        "equity_ts": "2026-12-13T18:38:09Z"
       }
     },
     "open_positions": [
       {
         "book": "dec12",
-        "name": "GRINCHGUY / SOL",
-        "mint": "eFdkewb3C6bZnFudgDickteD4fPaeYhUmK9GHRzpump",
-        "entry_ts": "2026-12-13T17:48:22Z",
-        "size_usd": 8.440120418951928
+        "name": "PRESENT / SOL",
+        "mint": "26wgQTPRFMU5SGcfQGPrNzCsPSzesPQmvchVXEUTpump",
+        "entry_ts": "2026-12-13T18:31:29Z",
+        "size_usd": 7.952583957279578
       }
     ],
     "recent_closes": [
+      {
+        "book": "dec12",
+        "name": "shrincs / SOL",
+        "exit_ts": "2026-12-13T18:30:55Z",
+        "pnl_usd": -0.5573144580893837,
+        "pnl_pct": -6.828514469049029,
+        "exit_reason": "time stop 20m"
+      },
+      {
+        "book": "dec12",
+        "name": "GRINCHGUY / SOL",
+        "exit_ts": "2026-12-13T18:09:18Z",
+        "pnl_usd": -0.7427827730368822,
+        "pnl_pct": -8.800618192235687,
+        "exit_reason": "time stop 20m"
+      },
       {
         "book": "nov5",
         "name": "BEAT / SOL",
@@ -98,22 +114,6 @@
         "pnl_usd": -1.830382885454202,
         "pnl_pct": -17.129172111853975,
         "exit_reason": "stop -14% hit (-16.9%)"
-      },
-      {
-        "book": "dec12",
-        "name": "MI / SOL",
-        "exit_ts": "2026-12-13T16:30:31Z",
-        "pnl_usd": -0.7792153462474463,
-        "pnl_pct": -7.097991455504364,
-        "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "MM / SOL",
-        "exit_ts": "2026-12-13T16:08:56Z",
-        "pnl_usd": -0.8337695907078464,
-        "pnl_pct": -7.384613192737,
-        "exit_reason": "time stop 20m"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49124764711"
