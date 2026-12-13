@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-13T19:01:56Z UTC.
+Generated 2026-12-13T19:09:29Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $60.56 from $80.00 (-24.30%). Closed 13 (wins 0, losses 13), open 1. Realized PnL $-18.92. Fees $0.61.
+Combined equity $60.03 from $80.00 (-24.96%). Closed 14 (wins 0, losses 14), open 1. Realized PnL $-19.46. Fees $0.65.
 
 Last run started 2026-12-13T14:59:06Z, ended n/a.
 
@@ -16,15 +16,16 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/491
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dec12 | $40.00 | $20.68 | -48.30% | 12 | 0 | 12 | 1 |
+| dec12 | $40.00 | $20.15 | -49.62% | 13 | 0 | 13 | 1 |
 | nov5 | $40.00 | $39.88 | -0.31% | 1 | 0 | 1 | 0 |
 
 Open paper positions:
 
-- 2026-12-13T18:31:29Z dec12 PRESENT / SOL size $7.95
+- 2026-12-13T18:53:18Z dec12 Open AI / SOL size $7.75
 
 Recent closes:
 
+- 2026-12-13T18:52:35Z dec12 PRESENT / SOL pnl $-0.54 (-6.78%) time stop 20m
 - 2026-12-13T18:30:55Z dec12 shrincs / SOL pnl $-0.56 (-6.83%) time stop 20m
 - 2026-12-13T18:09:18Z dec12 GRINCHGUY / SOL pnl $-0.74 (-8.80%) time stop 20m
 - 2026-12-13T17:52:34Z nov5 BEAT / SOL pnl $-0.12 (-7.71%) stop -6% hit (-6.3%)
@@ -32,7 +33,6 @@ Recent closes:
 - 2026-12-13T17:26:08Z dec12 POD / SOL pnl $-0.57 (-6.50%) time stop 20m
 - 2026-12-13T17:04:26Z dec12 MiaoMiao / SOL pnl $-2.63 (-27.06%) stop -14% hit (-26.8%)
 - 2026-12-13T16:54:59Z dec12 $QZRX / SOL pnl $-0.70 (-7.04%) time stop 20m
-- 2026-12-13T16:32:56Z dec12 JEMO / SOL pnl $-1.83 (-17.13%) stop -14% hit (-16.9%)
 
 ## Memecoin graduation
 
