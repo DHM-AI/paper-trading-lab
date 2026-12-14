@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-14T18:28:52Z UTC.
+Generated 2026-12-14T18:45:43Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $44.11 from $80.00 (-44.87%). Closed 71 (wins 5, losses 66), open 1. Realized PnL $-35.75. Fees $3.31.
+Combined equity $43.97 from $80.00 (-45.04%). Closed 72 (wins 5, losses 67), open 1. Realized PnL $-35.89. Fees $3.36.
 
 Last run started 2026-12-14T16:07:31Z, ended n/a.
 
@@ -16,15 +16,16 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/493
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dec12 | $40.00 | $4.55 | -88.63% | 66 | 4 | 62 | 1 |
+| dec12 | $40.00 | $4.41 | -88.97% | 67 | 4 | 63 | 1 |
 | nov5 | $40.00 | $39.56 | -1.10% | 5 | 1 | 4 | 0 |
 
 Open paper positions:
 
-- 2026-12-14T18:08:51Z dec12 ORDILINK / SOL size $1.76
+- 2026-12-14T18:29:24Z dec12 NUMEROLOGY / SOL size $1.71
 
 Recent closes:
 
+- 2026-12-14T18:28:53Z dec12 ORDILINK / SOL pnl $-0.14 (-7.93%) time stop 20m
 - 2026-12-14T18:08:34Z dec12 TIDE / SOL pnl $-0.34 (-18.17%) stop -14% hit (-17.0%)
 - 2026-12-14T18:06:09Z dec12 STEVE / SOL pnl $-0.17 (-8.68%) time stop 20m
 - 2026-12-14T17:44:28Z dec12 GREEN / SOL pnl $-0.37 (-17.86%) stop -14% hit (-16.8%)
@@ -32,7 +33,6 @@ Recent closes:
 - 2026-12-14T17:17:35Z dec12 DIMENSION9 / SOL pnl $-0.17 (-7.79%) time stop 20m
 - 2026-12-14T16:55:58Z dec12 POE2 / SOL pnl $-0.20 (-8.88%) time stop 20m
 - 2026-12-14T16:34:21Z dec12 DIMENSION9 / SOL pnl $-0.24 (-10.19%) time stop 20m
-- 2026-12-14T16:10:13Z dec12 TREZUR / SOL pnl $-0.48 (-18.94%) stop -14% hit (-18.0%)
 
 ## Memecoin graduation
 
