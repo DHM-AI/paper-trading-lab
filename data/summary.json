@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-14T08:28:16Z",
+  "generated_at": "2026-12-14T08:34:55Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 53.522,
-    "net_pct": -33.0975,
-    "closed_trades": 37,
+    "equity_usd": 52.7775,
+    "net_pct": -34.0281,
+    "closed_trades": 39,
     "wins": 3,
-    "losses": 34,
-    "open_trades": 1,
-    "realized_pnl_usd": -26.5587,
-    "fees_usd": 1.7306,
+    "losses": 36,
+    "open_trades": 0,
+    "realized_pnl_usd": -27.2225,
+    "fees_usd": 1.824,
     "last_run_started": "2026-12-14T04:26:22Z",
     "last_run_ended": null,
     "books": {
       "dec12": {
         "desc": "Dec 12 post: fresh memecoins, ring score > 65, spot, one position at a time, -14% stop",
         "start_usd": 40.0,
-        "equity_usd": 13.5962,
-        "net_pct": -66.0095,
-        "closed_trades": 33,
+        "equity_usd": 12.8517,
+        "net_pct": -67.8708,
+        "closed_trades": 35,
         "wins": 2,
-        "losses": 31,
-        "open_trades": 1,
-        "realized_pnl_usd": -26.4845,
-        "fees_usd": 1.5434,
-        "equity_ts": "2026-12-14T08:03:43Z"
+        "losses": 33,
+        "open_trades": 0,
+        "realized_pnl_usd": -27.1483,
+        "fees_usd": 1.6368,
+        "equity_ts": "2026-12-14T08:34:55Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
@@ -38,19 +38,27 @@
         "open_trades": 0,
         "realized_pnl_usd": -0.0742,
         "fees_usd": 0.1872,
-        "equity_ts": "2026-12-14T08:03:43Z"
+        "equity_ts": "2026-12-14T08:34:55Z"
       }
     },
-    "open_positions": [
+    "open_positions": [],
+    "recent_closes": [
+      {
+        "book": "dec12",
+        "name": "BROK / SOL",
+        "exit_ts": "2026-12-14T08:34:55Z",
+        "pnl_usd": -0.3729457519261851,
+        "pnl_pct": -7.520228466520374,
+        "exit_reason": "time stop 20m"
+      },
       {
         "book": "dec12",
         "name": "himster / SOL",
-        "mint": "FFENmguD1GcYTQgNokBKx2yWDukdAbBmdKyHgvPmpump",
-        "entry_ts": "2026-12-14T07:52:04Z",
-        "size_usd": 5.068305154275189
-      }
-    ],
-    "recent_closes": [
+        "exit_ts": "2026-12-14T08:13:16Z",
+        "pnl_usd": -0.290855527142683,
+        "pnl_pct": -5.73871379660994,
+        "exit_reason": "time stop 20m"
+      },
       {
         "book": "dec12",
         "name": "SPCX6900 / SOL",
@@ -97,22 +105,6 @@
         "exit_ts": "2026-12-14T06:16:10Z",
         "pnl_usd": -0.0037043710995514276,
         "pnl_pct": -0.08710859658243088,
-        "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "Todge / SOL",
-        "exit_ts": "2026-12-14T05:55:04Z",
-        "pnl_usd": -0.3026845332534861,
-        "pnl_pct": -6.932612430033629,
-        "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "Claude AI / SOL",
-        "exit_ts": "2026-12-14T05:33:29Z",
-        "pnl_usd": -0.41268996322076457,
-        "pnl_pct": -9.128582136637005,
         "exit_reason": "time stop 20m"
       }
     ],
