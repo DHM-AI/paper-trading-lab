@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-14T22:29:32Z UTC.
+Generated 2026-12-14T22:44:08Z UTC.
 
 ## Corki
 
@@ -34,24 +34,24 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-14T21:43:18, ended 2026-12-14T21:42:55. Seen mints 1318. Open holds 0.
+Last run started 2026-12-14T21:43:18, ended 2026-12-14T21:42:55. Seen mints 1331. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49400197703
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 81 | 35 | 46 | +3.35% | $104.69 | +4.69% | 0 |
+| A | 84 | 36 | 48 | +2.58% | $103.55 | +3.55% | 0 |
 | B | 8 | 6 | 2 | +30.65% | $104.96 | +4.96% | 0 |
 
 Recent exits:
 
+- 2026-12-14T22:41:15 Hamsey arm A net -47.98%
+- 2026-12-14T22:36:25 HamX arm A net -31.78%
+- 2026-12-14T22:21:17 HamX arm A net +25.27%
 - 2026-12-14T22:09:11 HAMX arm A net +125.42%
 - 2026-12-14T21:59:34 Rise arm A net -33.84%
 - 2026-12-14T21:57:31 CLAVICULAR arm A net -50.00%
 - 2026-12-14T21:33:12 PQC arm A net -38.57%
 - 2026-12-14T21:24:45 entropy arm A net +9.64%
-- 2026-12-14T21:11:01 Phantom arm A net -64.44%
-- 2026-12-14T20:51:30 DCAT arm A net +4.34%
-- 2026-12-14T20:36:26 ANN arm A net -92.99%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.

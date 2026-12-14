@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:29:32Z",
+  "generated_at": "2026-12-14T22:44:08Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T21:43:18",
     "last_run_ended": "2026-12-14T21:42:55",
-    "seen": 1318,
+    "seen": 1331,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 81,
-        "wins": 35,
-        "losses": 46,
-        "mean_net_pct": 3.35,
-        "equity_usd": 104.6892,
-        "net_pct": 4.6892,
+        "trades": 84,
+        "wins": 36,
+        "losses": 48,
+        "mean_net_pct": 2.5817,
+        "equity_usd": 103.5463,
+        "net_pct": 3.5463,
         "late_exits": 0
       },
       "B": {
@@ -140,30 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "ANN",
-        "logged_at": "2026-12-14T20:36:26",
-        "net": -0.9299,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 301
-      },
-      {
-        "symbol": "DCAT",
-        "logged_at": "2026-12-14T20:51:30",
-        "net": 0.0434,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 301
-      },
-      {
-        "symbol": "Phantom",
-        "logged_at": "2026-12-14T21:11:01",
-        "net": -0.6444,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 301
-      },
       {
         "symbol": "entropy",
         "logged_at": "2026-12-14T21:24:45",
@@ -203,6 +179,30 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 309
+      },
+      {
+        "symbol": "HamX",
+        "logged_at": "2026-12-14T22:21:17",
+        "net": 0.2527,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "HamX",
+        "logged_at": "2026-12-14T22:36:25",
+        "net": -0.3178,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "Hamsey",
+        "logged_at": "2026-12-14T22:41:15",
+        "net": -0.4798,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 311
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49400197703"
