@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:55:04Z",
+  "generated_at": "2026-12-14T14:14:17Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T10:11:55",
     "last_run_ended": "2026-12-14T10:11:34",
-    "seen": 1136,
-    "open_trades": 0,
+    "seen": 1148,
+    "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 37,
-        "wins": 15,
+        "trades": 38,
+        "wins": 16,
         "losses": 22,
-        "mean_net_pct": -3.9973,
-        "equity_usd": 96.952,
-        "net_pct": -3.048,
+        "mean_net_pct": -3.4384,
+        "equity_usd": 97.2862,
+        "net_pct": -2.7138,
         "late_exits": 0
       },
       "B": {
@@ -148,14 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "RUNNER",
-        "logged_at": "2026-12-14T11:07:18",
-        "net": -0.088,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 307
-      },
       {
         "symbol": "ACT:C",
         "logged_at": "2026-12-14T12:02:51",
@@ -211,6 +203,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 305
+      },
+      {
+        "symbol": "SEALED",
+        "logged_at": "2026-12-14T14:14:14",
+        "net": 0.1724,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 308
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49262321996"
