@@ -668,3 +668,15 @@ pushed origin data (corki)
 2026-12-14T21:58:10Z restored nov5 balance USD 39.56 open 0 entered 13
 2026-12-14T21:58:10Z PAPER run 5 for 350.0 min; books=['dec12', 'nov5']; resumed=True; flatten=False
 2026-12-14T21:58:10Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
+2026-12-14T21:58:16Z checkpoint hook 0
+2026-12-14T21:59:00Z pools err 429
+2026-12-14T22:03:07Z [dec12] SELL LOOP / SOL pnl USD -0.13 (-9.9%) time stop 20m bal=3.24
+2026-12-14T22:03:46Z [dec12] BUY SI / SOL USD 1.22 score=75.6 info={'decimals': 6, 'roundtrip_pct': -2.78, 'real_top10_pct': 10.8, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': 9.46, 'impact_pct': 1.23, 'ages_s': {'1_authority': 3.4, '2_sell_sim': 1.2, '3_liquidity': 1.0, '4_holders': 1.0, '5_creator': 1.0, '6_impact_chase': 0.0}}
+2026-12-14T22:05:29Z heartbeat {'dec12': 2.01, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-14T22:07:53Z [dec12] SELL SI / SOL pnl USD -0.33 (-27.3%) stop -14% hit (-25.4%) bal=2.91
+2026-12-14T22:08:44Z [dec12] BUY homo / SOL USD 1.09 score=70.4 info={'decimals': 6, 'roundtrip_pct': -2.72, 'real_top10_pct': 0.0, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -5.18, 'impact_pct': 0.76, 'ages_s': {'1_authority': 3.5, '2_sell_sim': 1.2, '3_liquidity': 1.0, '4_holders': 1.0, '5_creator': 1.0, '6_impact_chase': 0.0}}
+2026-12-14T22:12:45Z heartbeat {'dec12': 1.8, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-14T22:19:57Z heartbeat {'dec12': 1.8, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-14T22:27:04Z heartbeat {'dec12': 1.8, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-14T22:29:28Z [dec12] SELL homo / SOL pnl USD -0.11 (-10.2%) time stop 20m bal=2.80
+2026-12-14T22:29:28Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
