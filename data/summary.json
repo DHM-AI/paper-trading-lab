@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-14T05:56:42Z",
+  "generated_at": "2026-12-14T05:59:55Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 51.5826,
-    "net_pct": -35.5217,
-    "closed_trades": 29,
+    "equity_usd": 50.9766,
+    "net_pct": -36.2792,
+    "closed_trades": 31,
     "wins": 2,
-    "losses": 27,
+    "losses": 29,
     "open_trades": 1,
-    "realized_pnl_usd": -28.0186,
-    "fees_usd": 1.3554,
+    "realized_pnl_usd": -28.734,
+    "fees_usd": 1.449,
     "last_run_started": "2026-12-14T04:26:22Z",
     "last_run_ended": null,
     "books": {
       "dec12": {
         "desc": "Dec 12 post: fresh memecoins, ring score > 65, spot, one position at a time, -14% stop",
         "start_usd": 40.0,
-        "equity_usd": 11.6568,
-        "net_pct": -70.858,
-        "closed_trades": 25,
+        "equity_usd": 11.0508,
+        "net_pct": -72.373,
+        "closed_trades": 27,
         "wins": 1,
-        "losses": 24,
+        "losses": 26,
         "open_trades": 1,
-        "realized_pnl_usd": -27.9444,
-        "fees_usd": 1.1682,
-        "equity_ts": "2026-12-14T05:28:45Z"
+        "realized_pnl_usd": -28.6598,
+        "fees_usd": 1.2618,
+        "equity_ts": "2026-12-14T05:59:53Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
@@ -38,19 +38,35 @@
         "open_trades": 0,
         "realized_pnl_usd": -0.0742,
         "fees_usd": 0.1872,
-        "equity_ts": "2026-12-14T05:28:45Z"
+        "equity_ts": "2026-12-14T05:59:53Z"
       }
     },
     "open_positions": [
       {
         "book": "dec12",
-        "name": "Claude AI / SOL",
-        "mint": "7QEVsYgf2QvYXFao1ZrpRCZF8tW5eNnTRjzJzrEZFgDi",
-        "entry_ts": "2026-12-14T05:12:18Z",
-        "size_usd": 4.520855013885
+        "name": "WICK / SOL",
+        "mint": "FCVDFZJrDRe9KGH93dNXyj9uFUHBCLssdt2MaVweaTMS",
+        "entry_ts": "2026-12-14T05:55:31Z",
+        "size_usd": 4.252589577707156
       }
     ],
     "recent_closes": [
+      {
+        "book": "dec12",
+        "name": "Todge / SOL",
+        "exit_ts": "2026-12-14T05:55:04Z",
+        "pnl_usd": -0.3026845332534861,
+        "pnl_pct": -6.932612430033629,
+        "exit_reason": "time stop 20m"
+      },
+      {
+        "book": "dec12",
+        "name": "Claude AI / SOL",
+        "exit_ts": "2026-12-14T05:33:29Z",
+        "pnl_usd": -0.41268996322076457,
+        "pnl_pct": -9.128582136637005,
+        "exit_reason": "time stop 20m"
+      },
       {
         "book": "nov5",
         "name": "Snowloop / SOL",
@@ -98,22 +114,6 @@
         "pnl_usd": -0.1911374053272886,
         "pnl_pct": -11.98304815912504,
         "exit_reason": "stop -6% hit (-10.5%)"
-      },
-      {
-        "book": "dec12",
-        "name": "scroll / SOL",
-        "exit_ts": "2026-12-14T04:38:13Z",
-        "pnl_usd": -0.8500225462353052,
-        "pnl_pct": -16.864385933791844,
-        "exit_reason": "stop -14% hit (-16.4%)"
-      },
-      {
-        "book": "dec12",
-        "name": "E/DEC / SOL",
-        "exit_ts": "2026-12-14T04:31:02Z",
-        "pnl_usd": -1.4621161057427063,
-        "pnl_pct": -26.162314149903924,
-        "exit_reason": "stop -14% hit (-25.7%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49212279216"
