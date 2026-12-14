@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-14T12:52:48Z UTC.
+Generated 2026-12-14T13:13:41Z UTC.
 
 ## Corki
 
@@ -38,24 +38,24 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-14T10:11:55, ended 2026-12-14T10:11:34. Seen mints 1115. Open holds 1.
+Last run started 2026-12-14T10:11:55, ended 2026-12-14T10:11:34. Seen mints 1127. Open holds 2.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49262321996
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 32 | 13 | 19 | -2.76% | $98.12 | -1.88% | 0 |
+| A | 34 | 14 | 20 | -3.52% | $97.50 | -2.50% | 0 |
 | B | 3 | 3 | 0 | +35.26% | $102.13 | +2.13% | 0 |
 
 Recent exits:
 
+- 2026-12-14T13:00:23 MONO arm A net +1.80%
+- 2026-12-14T12:44:05 SOLCAT arm A net -33.27%
 - 2026-12-14T12:19:32 Inscribe arm A net +65.61%
 - 2026-12-14T12:02:51 ACT:C arm A net -16.33%
 - 2026-12-14T11:07:18 RUNNER arm A net -8.80%
 - 2026-12-14T10:56:05 Neo arm A net -46.61%
 - 2026-12-14T10:09:31 CHROME arm A net -17.65%
 - 2026-12-14T09:09:29 JEPA arm A net -52.01%
-- 2026-12-14T08:09:09 GCAT arm A net -8.72%
-- 2026-12-14T07:01:28 RUNE arm A net +18.49%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.
