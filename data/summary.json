@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:26:27Z",
+  "generated_at": "2026-12-14T14:44:38Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T10:11:55",
     "last_run_ended": "2026-12-14T10:11:34",
-    "seen": 1148,
-    "open_trades": 1,
+    "seen": 1156,
+    "open_trades": 2,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 38,
-        "wins": 16,
-        "losses": 22,
-        "mean_net_pct": -3.4384,
-        "equity_usd": 97.2862,
-        "net_pct": -2.7138,
+        "trades": 41,
+        "wins": 18,
+        "losses": 23,
+        "mean_net_pct": -1.1034,
+        "equity_usd": 98.9448,
+        "net_pct": -1.0552,
         "late_exits": 0
       },
       "B": {
@@ -148,30 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "ACT:C",
-        "logged_at": "2026-12-14T12:02:51",
-        "net": -0.1633,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
-      {
-        "symbol": "Inscribe",
-        "logged_at": "2026-12-14T12:19:32",
-        "net": 0.6561,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
-      {
-        "symbol": "SOLCAT",
-        "logged_at": "2026-12-14T12:44:05",
-        "net": -0.3327,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
       {
         "symbol": "MONO",
         "logged_at": "2026-12-14T13:00:23",
@@ -211,6 +187,30 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 308
+      },
+      {
+        "symbol": "HUMANS",
+        "logged_at": "2026-12-14T14:15:20",
+        "net": 0.7519,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 312
+      },
+      {
+        "symbol": "q-proof",
+        "logged_at": "2026-12-14T14:29:54",
+        "net": -0.358,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "SOLANA",
+        "logged_at": "2026-12-14T14:31:56",
+        "net": 0.4603,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49262321996"

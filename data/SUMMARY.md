@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-14T14:26:27Z UTC.
+Generated 2026-12-14T14:44:38Z UTC.
 
 ## Corki
 
@@ -38,24 +38,24 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-14T10:11:55, ended 2026-12-14T10:11:34. Seen mints 1148. Open holds 1.
+Last run started 2026-12-14T10:11:55, ended 2026-12-14T10:11:34. Seen mints 1156. Open holds 2.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49262321996
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 38 | 16 | 22 | -3.44% | $97.29 | -2.71% | 0 |
+| A | 41 | 18 | 23 | -1.10% | $98.94 | -1.06% | 0 |
 | B | 3 | 3 | 0 | +35.26% | $102.13 | +2.13% | 0 |
 
 Recent exits:
 
+- 2026-12-14T14:31:56 SOLANA arm A net +46.03%
+- 2026-12-14T14:29:54 q-proof arm A net -35.80%
+- 2026-12-14T14:15:20 HUMANS arm A net +75.19%
 - 2026-12-14T14:14:14 SEALED arm A net +17.24%
 - 2026-12-14T13:40:49 MOLTBUNKER arm A net -34.60%
 - 2026-12-14T13:15:24 PORSCHE arm A net -9.86%
 - 2026-12-14T13:15:04 XTC arm A net +16.31%
 - 2026-12-14T13:00:23 MONO arm A net +1.80%
-- 2026-12-14T12:44:05 SOLCAT arm A net -33.27%
-- 2026-12-14T12:19:32 Inscribe arm A net +65.61%
-- 2026-12-14T12:02:51 ACT:C arm A net -16.33%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.
