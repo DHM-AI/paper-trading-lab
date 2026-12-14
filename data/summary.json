@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:21:07Z",
+  "generated_at": "2026-12-14T21:30:10Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T15:57:38",
     "last_run_ended": "2026-12-14T15:57:10",
-    "seen": 1284,
-    "open_trades": 0,
+    "seen": 1299,
+    "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 75,
-        "wins": 33,
-        "losses": 42,
-        "mean_net_pct": 4.3085,
-        "equity_usd": 105.832,
-        "net_pct": 5.832,
+        "trades": 77,
+        "wins": 34,
+        "losses": 43,
+        "mean_net_pct": 3.4849,
+        "equity_usd": 104.6694,
+        "net_pct": 4.6694,
         "late_exits": 0
       },
       "B": {
@@ -140,22 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "HUMAN",
-        "logged_at": "2026-12-14T19:27:54",
-        "net": -0.5003,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 301
-      },
-      {
-        "symbol": "ALON",
-        "logged_at": "2026-12-14T19:41:05",
-        "net": -0.1601,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 301
-      },
       {
         "symbol": "crack",
         "logged_at": "2026-12-14T19:45:06",
@@ -200,6 +184,22 @@
         "symbol": "DCAT",
         "logged_at": "2026-12-14T20:51:30",
         "net": 0.0434,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "Phantom",
+        "logged_at": "2026-12-14T21:11:01",
+        "net": -0.6444,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "entropy",
+        "logged_at": "2026-12-14T21:24:45",
+        "net": 0.0964,
         "armB": false,
         "late_exit": false,
         "hold_s": 301
