@@ -502,3 +502,21 @@ ENTRY BDOG age_s=18 armB=True
 heartbeat open=1 seen=1160
 EXIT BDOG net=0.6241 hold_s=305
 heartbeat open=0 seen=1162
+2026-12-14T15:14:56 checkpoint 0
+heartbeat open=0 seen=1163
+ENTRY BDOG age_s=25 armB=False
+ENTRY BDOG age_s=29 armB=False
+heartbeat open=2 seen=1167
+EXIT BDOG net=0.1462 hold_s=305
+EXIT BDOG net=-0.3646 hold_s=306
+heartbeat open=0 seen=1171
+ENTRY STEVE age_s=8 armB=False
+heartbeat open=1 seen=1174
+EXIT STEVE net=1.1510 hold_s=305
+ENTRY STEVE age_s=38 armB=False
+heartbeat open=1 seen=1176
+ENTRY STEVE age_s=24 armB=False
+ENTRY Steve age_s=350 armB=False
+EXIT STEVE net=-0.5100 hold_s=305
+heartbeat open=2 seen=1180
+EXIT STEVE net=-0.6718 hold_s=306

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:30:03Z",
+  "generated_at": "2026-12-14T15:45:16Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T10:11:55",
     "last_run_ended": "2026-12-14T10:11:34",
-    "seen": 1162,
-    "open_trades": 0,
+    "seen": 1180,
+    "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 45,
-        "wins": 19,
-        "losses": 26,
-        "mean_net_pct": -3.0424,
-        "equity_usd": 97.1166,
-        "net_pct": -2.8834,
+        "trades": 50,
+        "wins": 21,
+        "losses": 29,
+        "mean_net_pct": -3.2366,
+        "equity_usd": 96.5918,
+        "net_pct": -3.4082,
         "late_exits": 0
       },
       "B": {
@@ -148,46 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "SEALED",
-        "logged_at": "2026-12-14T14:14:14",
-        "net": 0.1724,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 308
-      },
-      {
-        "symbol": "HUMANS",
-        "logged_at": "2026-12-14T14:15:20",
-        "net": 0.7519,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 312
-      },
-      {
-        "symbol": "q-proof",
-        "logged_at": "2026-12-14T14:29:54",
-        "net": -0.358,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
-      {
-        "symbol": "SOLANA",
-        "logged_at": "2026-12-14T14:31:56",
-        "net": 0.4603,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
-      {
-        "symbol": "NIXY",
-        "logged_at": "2026-12-14T14:45:20",
-        "net": -0.3891,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 316
-      },
       {
         "symbol": "NIXY",
         "logged_at": "2026-12-14T14:45:20",
@@ -211,6 +171,46 @@
         "armB": true,
         "late_exit": false,
         "hold_s": 305
+      },
+      {
+        "symbol": "BDOG",
+        "logged_at": "2026-12-14T15:24:45",
+        "net": 0.1462,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "BDOG",
+        "logged_at": "2026-12-14T15:28:10",
+        "net": -0.3646,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 306
+      },
+      {
+        "symbol": "STEVE",
+        "logged_at": "2026-12-14T15:37:59",
+        "net": 1.151,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "STEVE",
+        "logged_at": "2026-12-14T15:43:45",
+        "net": -0.51,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "STEVE",
+        "logged_at": "2026-12-14T15:44:26",
+        "net": -0.6718,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 306
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49262321996"
