@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-14T14:14:17Z",
+  "generated_at": "2026-12-14T14:26:27Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 50.6186,
-    "net_pct": -36.7267,
-    "closed_trades": 55,
+    "equity_usd": 50.1311,
+    "net_pct": -37.3361,
+    "closed_trades": 56,
     "wins": 5,
-    "losses": 50,
+    "losses": 51,
     "open_trades": 1,
-    "realized_pnl_usd": -29.0941,
-    "fees_usd": 2.566,
+    "realized_pnl_usd": -29.395,
+    "fees_usd": 2.6126,
     "last_run_started": "2026-12-14T10:16:53Z",
     "last_run_ended": null,
     "books": {
       "dec12": {
         "desc": "Dec 12 post: fresh memecoins, ring score > 65, spot, one position at a time, -14% stop",
         "start_usd": 40.0,
-        "equity_usd": 11.0603,
-        "net_pct": -72.3492,
-        "closed_trades": 50,
+        "equity_usd": 10.5728,
+        "net_pct": -73.568,
+        "closed_trades": 51,
         "wins": 4,
-        "losses": 46,
+        "losses": 47,
         "open_trades": 1,
-        "realized_pnl_usd": -28.6524,
-        "fees_usd": 2.3326,
-        "equity_ts": "2026-12-14T13:55:03Z"
+        "realized_pnl_usd": -28.9533,
+        "fees_usd": 2.3792,
+        "equity_ts": "2026-12-14T14:26:22Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
@@ -38,19 +38,27 @@
         "open_trades": 0,
         "realized_pnl_usd": -0.4417,
         "fees_usd": 0.2334,
-        "equity_ts": "2026-12-14T13:55:03Z"
+        "equity_ts": "2026-12-14T14:26:22Z"
       }
     },
     "open_positions": [
       {
         "book": "dec12",
-        "name": "Anthropic / SOL",
-        "mint": "AVMndMwRB7aDXzB2KYgLa9K8ycpr51zSRyyfRQFcpump",
-        "entry_ts": "2026-12-14T13:46:23Z",
-        "size_usd": 4.255336464975008
+        "name": "rocketcat / SOL",
+        "mint": "2bUciohYVHsbn9dYfPMgkKhzjXNcpBq2kArJvY2vpump",
+        "entry_ts": "2026-12-14T14:07:35Z",
+        "size_usd": 4.142519842068441
       }
     ],
     "recent_closes": [
+      {
+        "book": "dec12",
+        "name": "Anthropic / SOL",
+        "exit_ts": "2026-12-14T14:07:08Z",
+        "pnl_usd": -0.30084432775084485,
+        "pnl_pct": -7.069812933173353,
+        "exit_reason": "time stop 20m"
+      },
       {
         "book": "dec12",
         "name": "Slopios / SOL",
@@ -105,14 +113,6 @@
         "exit_ts": "2026-12-14T11:57:25Z",
         "pnl_usd": 1.5785125072513568,
         "pnl_pct": 36.556385878900066,
-        "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "FIGHT / SOL",
-        "exit_ts": "2026-12-14T11:35:50Z",
-        "pnl_usd": -0.31123237805327136,
-        "pnl_pct": -7.018062895308411,
         "exit_reason": "time stop 20m"
       }
     ],
