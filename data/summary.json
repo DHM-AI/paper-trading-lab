@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-14T20:59:57Z",
+  "generated_at": "2026-12-14T21:21:07Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 43.1724,
-    "net_pct": -46.0345,
-    "closed_trades": 78,
+    "equity_usd": 43.0473,
+    "net_pct": -46.1909,
+    "closed_trades": 80,
     "wins": 5,
-    "losses": 73,
-    "open_trades": 1,
-    "realized_pnl_usd": -36.7038,
-    "fees_usd": 3.632,
+    "losses": 75,
+    "open_trades": 0,
+    "realized_pnl_usd": -36.9527,
+    "fees_usd": 3.7235,
     "last_run_started": "2026-12-14T16:07:31Z",
     "last_run_ended": null,
     "books": {
       "dec12": {
         "desc": "Dec 12 post: fresh memecoins, ring score > 65, spot, one position at a time, -14% stop",
         "start_usd": 40.0,
-        "equity_usd": 3.6141,
-        "net_pct": -90.9647,
-        "closed_trades": 73,
+        "equity_usd": 3.489,
+        "net_pct": -91.2775,
+        "closed_trades": 75,
         "wins": 4,
-        "losses": 69,
-        "open_trades": 1,
-        "realized_pnl_usd": -36.2621,
-        "fees_usd": 3.3986,
-        "equity_ts": "2026-12-14T20:50:14Z"
+        "losses": 71,
+        "open_trades": 0,
+        "realized_pnl_usd": -36.511,
+        "fees_usd": 3.4901,
+        "equity_ts": "2026-12-14T21:21:05Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
@@ -38,19 +38,27 @@
         "open_trades": 0,
         "realized_pnl_usd": -0.4417,
         "fees_usd": 0.2334,
-        "equity_ts": "2026-12-14T20:50:14Z"
+        "equity_ts": "2026-12-14T21:21:05Z"
       }
     },
-    "open_positions": [
+    "open_positions": [],
+    "recent_closes": [
+      {
+        "book": "dec12",
+        "name": "ORDILINK / SOL",
+        "exit_ts": "2026-12-14T21:21:05Z",
+        "pnl_usd": -0.12166966353444428,
+        "pnl_pct": -8.98582969161001,
+        "exit_reason": "time stop 20m"
+      },
       {
         "book": "dec12",
         "name": "#FUCKAI / SOL",
-        "mint": "4f8CcxR1YCf4hh9ZyFKwcGC6LSn2T7DmbUp2j1PsKXQL",
-        "entry_ts": "2026-12-14T20:38:51Z",
-        "size_usd": 1.4017075759265412
-      }
-    ],
-    "recent_closes": [
+        "exit_ts": "2026-12-14T20:59:49Z",
+        "pnl_usd": -0.12717481218860427,
+        "pnl_pct": -9.072849028766973,
+        "exit_reason": "time stop 20m"
+      },
       {
         "book": "dec12",
         "name": "SHOR / SOL",
@@ -98,22 +106,6 @@
         "pnl_usd": -0.14093210070429663,
         "pnl_pct": -8.259627909931195,
         "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "ORDILINK / SOL",
-        "exit_ts": "2026-12-14T18:28:53Z",
-        "pnl_usd": -0.13948938168315966,
-        "pnl_pct": -7.9319094601311715,
-        "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "TIDE / SOL",
-        "exit_ts": "2026-12-14T18:08:34Z",
-        "pnl_usd": -0.3429561025564827,
-        "pnl_pct": -18.17280892251215,
-        "exit_reason": "stop -14% hit (-17.0%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49330558755"
