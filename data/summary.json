@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-14T10:42:10Z",
+  "generated_at": "2026-12-14T10:47:45Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 53.0471,
-    "net_pct": -33.6911,
-    "closed_trades": 44,
+    "equity_usd": 52.0724,
+    "net_pct": -34.9095,
+    "closed_trades": 45,
     "wins": 4,
-    "losses": 40,
+    "losses": 41,
     "open_trades": 1,
-    "realized_pnl_usd": -26.9297,
-    "fees_usd": 2.0561,
+    "realized_pnl_usd": -27.2812,
+    "fees_usd": 2.1026,
     "last_run_started": "2026-12-14T10:16:53Z",
     "last_run_ended": null,
     "books": {
       "dec12": {
         "desc": "Dec 12 post: fresh memecoins, ring score > 65, spot, one position at a time, -14% stop",
         "start_usd": 40.0,
-        "equity_usd": 13.1213,
-        "net_pct": -67.1968,
-        "closed_trades": 40,
+        "equity_usd": 12.1466,
+        "net_pct": -69.6335,
+        "closed_trades": 41,
         "wins": 3,
-        "losses": 37,
+        "losses": 38,
         "open_trades": 1,
-        "realized_pnl_usd": -26.8555,
-        "fees_usd": 1.8689,
-        "equity_ts": "2026-12-14T10:16:53Z"
+        "realized_pnl_usd": -27.207,
+        "fees_usd": 1.9154,
+        "equity_ts": "2026-12-14T10:47:40Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
@@ -38,19 +38,27 @@
         "open_trades": 0,
         "realized_pnl_usd": -0.0742,
         "fees_usd": 0.1872,
-        "equity_ts": "2026-12-14T10:16:53Z"
+        "equity_ts": "2026-12-14T10:47:40Z"
       }
     },
     "open_positions": [
       {
         "book": "dec12",
-        "name": "\u3082\u3078\u3046\u3055 / SOL",
-        "mint": "9d8TVzuNFA5jiNjqFeR6xmEhXzrnW7i4W6shdJXApump",
-        "entry_ts": "2026-12-14T10:08:58Z",
-        "size_usd": 4.929199547643692
+        "name": "POPVAX / SOL",
+        "mint": "4yJ6WD9ZuDKiwmrrG8kP45ix6cytXA7cLmgU5jFF9qx4",
+        "entry_ts": "2026-12-14T10:31:30Z",
+        "size_usd": 4.7973748841663
       }
     ],
     "recent_closes": [
+      {
+        "book": "dec12",
+        "name": "\u3082\u3078\u3046\u3055 / SOL",
+        "exit_ts": "2026-12-14T10:30:53Z",
+        "pnl_usd": -0.35153243593970945,
+        "pnl_pct": -7.131633291408393,
+        "exit_reason": "time stop 20m"
+      },
       {
         "book": "dec12",
         "name": "Banana / SOL",
@@ -106,14 +114,6 @@
         "pnl_usd": -0.290855527142683,
         "pnl_pct": -5.73871379660994,
         "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "SPCX6900 / SOL",
-        "exit_ts": "2026-12-14T07:51:37Z",
-        "pnl_usd": 3.339048891101364,
-        "pnl_pct": 43.748785409252,
-        "exit_reason": "trailing stop (peak 81.6%, now 44.1%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49263211692"

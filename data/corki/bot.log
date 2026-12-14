@@ -427,3 +427,12 @@ pushed origin data (corki)
 2026-12-14T10:16:53Z restored nov5 balance USD 39.93 open 0 entered 9
 2026-12-14T10:16:53Z PAPER run 3 for 350.0 min; books=['dec12', 'nov5']; resumed=True; flatten=False
 2026-12-14T10:16:53Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
+2026-12-14T10:17:03Z checkpoint hook 0
+2026-12-14T10:17:45Z pools err 429
+2026-12-14T10:23:42Z heartbeat {'dec12': 8.19, 'nov5': 39.93} open {'dec12': 1, 'nov5': 0}
+2026-12-14T10:30:53Z [dec12] SELL もへうさ / SOL pnl USD -0.35 (-7.1%) time stop 20m bal=12.79
+2026-12-14T10:30:53Z heartbeat {'dec12': 12.79, 'nov5': 39.93} open {'dec12': 0, 'nov5': 0}
+2026-12-14T10:31:30Z [dec12] BUY POPVAX / SOL USD 4.80 score=68.3 info={'decimals': 6, 'roundtrip_pct': -3.48, 'real_top10_pct': 5.3, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -3.32, 'impact_pct': 1.43, 'ages_s': {'1_authority': 3.4, '2_sell_sim': 1.2, '3_liquidity': 1.1, '4_holders': 1.1, '5_creator': 1.1, '6_impact_chase': 0.0}}
+2026-12-14T10:38:11Z heartbeat {'dec12': 7.97, 'nov5': 39.93} open {'dec12': 1, 'nov5': 0}
+2026-12-14T10:45:17Z heartbeat {'dec12': 7.97, 'nov5': 39.93} open {'dec12': 1, 'nov5': 0}
+2026-12-14T10:47:41Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
