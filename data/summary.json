@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-14T16:02:23Z",
+  "generated_at": "2026-12-14T16:07:06Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 46.3501,
-    "net_pct": -42.0624,
-    "closed_trades": 62,
+    "equity_usd": 46.35,
+    "net_pct": -42.0625,
+    "closed_trades": 63,
     "wins": 5,
-    "losses": 57,
-    "open_trades": 1,
-    "realized_pnl_usd": -33.4426,
-    "fees_usd": 2.893,
+    "losses": 58,
+    "open_trades": 0,
+    "realized_pnl_usd": -33.65,
+    "fees_usd": 2.9397,
     "last_run_started": "2026-12-14T10:16:53Z",
-    "last_run_ended": null,
+    "last_run_ended": "2026-12-14T16:07:06Z",
     "books": {
       "dec12": {
         "desc": "Dec 12 post: fresh memecoins, ring score > 65, spot, one position at a time, -14% stop",
         "start_usd": 40.0,
-        "equity_usd": 6.7918,
-        "net_pct": -83.0205,
-        "closed_trades": 57,
+        "equity_usd": 6.7917,
+        "net_pct": -83.0207,
+        "closed_trades": 58,
         "wins": 4,
-        "losses": 53,
-        "open_trades": 1,
-        "realized_pnl_usd": -33.0009,
-        "fees_usd": 2.6596,
-        "equity_ts": "2026-12-14T16:02:15Z"
+        "losses": 54,
+        "open_trades": 0,
+        "realized_pnl_usd": -33.2083,
+        "fees_usd": 2.7063,
+        "equity_ts": "2026-12-14T16:07:06Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
@@ -38,19 +38,19 @@
         "open_trades": 0,
         "realized_pnl_usd": -0.4417,
         "fees_usd": 0.2334,
-        "equity_ts": "2026-12-14T16:02:15Z"
+        "equity_ts": "2026-12-14T16:07:06Z"
       }
     },
-    "open_positions": [
+    "open_positions": [],
+    "recent_closes": [
       {
         "book": "dec12",
         "name": "N&amp;S / SOL",
-        "mint": "2NWcWLdmjhgGyR6QgRHvEtdjAiGn1iqFGVPu2Ddhpump",
-        "entry_ts": "2026-12-14T15:45:04Z",
-        "size_usd": 2.6246575980080924
-      }
-    ],
-    "recent_closes": [
+        "exit_ts": "2026-12-14T16:07:05Z",
+        "pnl_usd": -0.20738389150358832,
+        "pnl_pct": -7.9013693695122855,
+        "exit_reason": "time stop 20m"
+      },
       {
         "book": "dec12",
         "name": "Vague / SOL",
@@ -105,14 +105,6 @@
         "exit_ts": "2026-12-14T14:07:08Z",
         "pnl_usd": -0.30084432775084485,
         "pnl_pct": -7.069812933173353,
-        "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "Slopios / SOL",
-        "exit_ts": "2026-12-14T13:45:33Z",
-        "pnl_usd": -0.4444437394634394,
-        "pnl_pct": -10.050733859823179,
         "exit_reason": "time stop 20m"
       }
     ],
