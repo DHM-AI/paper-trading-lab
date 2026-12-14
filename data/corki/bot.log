@@ -405,3 +405,14 @@ pushed origin data (corki)
 2026-12-14T09:27:44Z heartbeat {'dec12': 9.26, 'nov5': 39.93} open {'dec12': 1, 'nov5': 0}
 2026-12-14T09:34:52Z heartbeat {'dec12': 9.26, 'nov5': 39.93} open {'dec12': 1, 'nov5': 0}
 2026-12-14T09:37:16Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
+2026-12-14T09:37:24Z checkpoint hook 0
+2026-12-14T09:39:37Z [dec12] SELL SH / SOL pnl USD -0.39 (-7.1%) time stop 20m bal=14.46
+2026-12-14T09:40:04Z [dec12] BUY DAUNTLESS / SOL USD 5.42 score=74.3 info={'decimals': 6, 'roundtrip_pct': -1.01, 'real_top10_pct': 27.3, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -3.55, 'impact_pct': 0.0, 'ages_s': {'1_authority': 2.4, '2_sell_sim': 1.2, '3_liquidity': 0.9, '4_holders': 0.9, '5_creator': 0.9, '6_impact_chase': 0.0}}
+2026-12-14T09:42:07Z heartbeat {'dec12': 9.02, 'nov5': 39.93} open {'dec12': 1, 'nov5': 0}
+2026-12-14T09:46:55Z [dec12] SELL DAUNTLESS / SOL pnl USD -0.98 (-18.1%) stop -14% hit (-17.7%) bal=13.48
+2026-12-14T09:47:50Z [dec12] BUY Banana / SOL USD 5.05 score=71.3 info={'decimals': 6, 'roundtrip_pct': -3.52, 'real_top10_pct': 7.1, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -25.18, 'impact_pct': 1.41, 'ages_s': {'1_authority': 3.4, '2_sell_sim': 1.2, '3_liquidity': 1.0, '4_holders': 1.0, '5_creator': 1.0, '6_impact_chase': 0.0}}
+2026-12-14T09:49:17Z heartbeat {'dec12': 8.4, 'nov5': 39.93} open {'dec12': 1, 'nov5': 0}
+2026-12-14T09:56:29Z heartbeat {'dec12': 8.4, 'nov5': 39.93} open {'dec12': 1, 'nov5': 0}
+2026-12-14T10:03:41Z heartbeat {'dec12': 8.4, 'nov5': 39.93} open {'dec12': 1, 'nov5': 0}
+2026-12-14T10:08:30Z [dec12] SELL Banana / SOL pnl USD -0.33 (-6.6%) time stop 20m bal=13.14
+2026-12-14T10:08:30Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
