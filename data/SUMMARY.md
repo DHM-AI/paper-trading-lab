@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-14T19:29:21Z UTC.
+Generated 2026-12-14T19:47:53Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $43.69 from $80.00 (-45.38%). Closed 74 (wins 5, losses 69), open 1. Realized PnL $-36.17. Fees $3.45.
+Combined equity $43.56 from $80.00 (-45.55%). Closed 75 (wins 5, losses 70), open 1. Realized PnL $-36.31. Fees $3.49.
 
 Last run started 2026-12-14T16:07:31Z, ended n/a.
 
@@ -16,15 +16,16 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/493
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dec12 | $40.00 | $4.13 | -89.66% | 69 | 4 | 65 | 1 |
+| dec12 | $40.00 | $4.00 | -89.99% | 70 | 4 | 66 | 1 |
 | nov5 | $40.00 | $39.56 | -1.10% | 5 | 1 | 4 | 0 |
 
 Open paper positions:
 
-- 2026-12-14T19:12:33Z dec12 DORAL G20 / SOL size $1.60
+- 2026-12-14T19:34:15Z dec12 Akmal / SOL size $1.55
 
 Recent closes:
 
+- 2026-12-14T19:33:43Z dec12 DORAL G20 / SOL pnl $-0.13 (-8.33%) time stop 20m
 - 2026-12-14T19:12:10Z dec12 NOF / SOL pnl $-0.14 (-8.47%) time stop 20m
 - 2026-12-14T18:50:35Z dec12 NUMEROLOGY / SOL pnl $-0.14 (-8.26%) time stop 20m
 - 2026-12-14T18:28:53Z dec12 ORDILINK / SOL pnl $-0.14 (-7.93%) time stop 20m
@@ -32,7 +33,6 @@ Recent closes:
 - 2026-12-14T18:06:09Z dec12 STEVE / SOL pnl $-0.17 (-8.68%) time stop 20m
 - 2026-12-14T17:44:28Z dec12 GREEN / SOL pnl $-0.37 (-17.86%) stop -14% hit (-16.8%)
 - 2026-12-14T17:39:46Z dec12 Colossus / SOL pnl $-0.12 (-5.61%) time stop 20m
-- 2026-12-14T17:17:35Z dec12 DIMENSION9 / SOL pnl $-0.17 (-7.79%) time stop 20m
 
 ## Memecoin graduation
 
