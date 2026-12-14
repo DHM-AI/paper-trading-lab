@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-14T07:57:54Z UTC.
+Generated 2026-12-14T08:03:48Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $50.09 from $80.00 (-37.39%). Closed 35 (wins 2, losses 33), open 1. Realized PnL $-29.62. Fees $1.64.
+Combined equity $53.52 from $80.00 (-33.10%). Closed 37 (wins 3, losses 34), open 1. Realized PnL $-26.56. Fees $1.73.
 
 Last run started 2026-12-14T04:26:22Z, ended n/a.
 
@@ -16,23 +16,23 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/492
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dec12 | $40.00 | $10.16 | -74.59% | 31 | 1 | 30 | 1 |
+| dec12 | $40.00 | $13.60 | -66.01% | 33 | 2 | 31 | 1 |
 | nov5 | $40.00 | $39.93 | -0.19% | 4 | 1 | 3 | 0 |
 
 Open paper positions:
 
-- 2026-12-14T07:21:02Z dec12 METARUG / SOL size $3.92
+- 2026-12-14T07:52:04Z dec12 himster / SOL size $5.07
 
 Recent closes:
 
+- 2026-12-14T07:51:37Z dec12 SPCX6900 / SOL pnl $3.34 (+43.75%) trailing stop (peak 81.6%, now 44.1%)
+- 2026-12-14T07:42:01Z dec12 METARUG / SOL pnl $-0.28 (-7.08%) time stop 20m
 - 2026-12-14T07:20:33Z dec12 zazu / SOL pnl $-0.27 (-6.77%) time stop 20m
 - 2026-12-14T06:58:49Z dec12 BS / SOL pnl $-0.30 (-7.18%) time stop 20m
 - 2026-12-14T06:37:23Z dec12 TRUMP / SOL pnl $-0.31 (-7.36%) time stop 20m
 - 2026-12-14T06:16:10Z dec12 WICK / SOL pnl $-0.00 (-0.09%) time stop 20m
 - 2026-12-14T05:55:04Z dec12 Todge / SOL pnl $-0.30 (-6.93%) time stop 20m
 - 2026-12-14T05:33:29Z dec12 Claude AI / SOL pnl $-0.41 (-9.13%) time stop 20m
-- 2026-12-14T05:14:22Z nov5 Snowloop / SOL pnl $0.39 (+24.61%) trailing stop (peak 34.1%, now 26.1%)
-- 2026-12-14T05:11:51Z dec12 GLOOSH / SOL pnl $0.76 (+9.01%) trailing stop (peak 26.2%, now 9.3%)
 
 ## Memecoin graduation
 

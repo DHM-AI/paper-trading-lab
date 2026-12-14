@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-14T07:57:54Z",
+  "generated_at": "2026-12-14T08:03:48Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 50.0896,
-    "net_pct": -37.388,
-    "closed_trades": 35,
-    "wins": 2,
-    "losses": 33,
+    "equity_usd": 53.522,
+    "net_pct": -33.0975,
+    "closed_trades": 37,
+    "wins": 3,
+    "losses": 34,
     "open_trades": 1,
-    "realized_pnl_usd": -29.6201,
-    "fees_usd": 1.6369,
+    "realized_pnl_usd": -26.5587,
+    "fees_usd": 1.7306,
     "last_run_started": "2026-12-14T04:26:22Z",
     "last_run_ended": null,
     "books": {
       "dec12": {
         "desc": "Dec 12 post: fresh memecoins, ring score > 65, spot, one position at a time, -14% stop",
         "start_usd": 40.0,
-        "equity_usd": 10.1638,
-        "net_pct": -74.5905,
-        "closed_trades": 31,
-        "wins": 1,
-        "losses": 30,
+        "equity_usd": 13.5962,
+        "net_pct": -66.0095,
+        "closed_trades": 33,
+        "wins": 2,
+        "losses": 31,
         "open_trades": 1,
-        "realized_pnl_usd": -29.5459,
-        "fees_usd": 1.4497,
-        "equity_ts": "2026-12-14T07:32:31Z"
+        "realized_pnl_usd": -26.4845,
+        "fees_usd": 1.5434,
+        "equity_ts": "2026-12-14T08:03:43Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
@@ -38,19 +38,35 @@
         "open_trades": 0,
         "realized_pnl_usd": -0.0742,
         "fees_usd": 0.1872,
-        "equity_ts": "2026-12-14T07:32:31Z"
+        "equity_ts": "2026-12-14T08:03:43Z"
       }
     },
     "open_positions": [
       {
         "book": "dec12",
-        "name": "METARUG / SOL",
-        "mint": "Cog3wU9zPR4mKDeFJCyJfnDEL7y6LeJ4gUxTdn8Lpump",
-        "entry_ts": "2026-12-14T07:21:02Z",
-        "size_usd": 3.9202714357370123
+        "name": "himster / SOL",
+        "mint": "FFENmguD1GcYTQgNokBKx2yWDukdAbBmdKyHgvPmpump",
+        "entry_ts": "2026-12-14T07:52:04Z",
+        "size_usd": 5.068305154275189
       }
     ],
     "recent_closes": [
+      {
+        "book": "dec12",
+        "name": "SPCX6900 / SOL",
+        "exit_ts": "2026-12-14T07:51:37Z",
+        "pnl_usd": 3.339048891101364,
+        "pnl_pct": 43.748785409252,
+        "exit_reason": "trailing stop (peak 81.6%, now 44.1%)"
+      },
+      {
+        "book": "dec12",
+        "name": "METARUG / SOL",
+        "exit_ts": "2026-12-14T07:42:01Z",
+        "pnl_usd": -0.27762564166622483,
+        "pnl_pct": -7.081796406631499,
+        "exit_reason": "time stop 20m"
+      },
       {
         "book": "dec12",
         "name": "zazu / SOL",
@@ -98,22 +114,6 @@
         "pnl_usd": -0.41268996322076457,
         "pnl_pct": -9.128582136637005,
         "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "nov5",
-        "name": "Snowloop / SOL",
-        "exit_ts": "2026-12-14T05:14:22Z",
-        "pnl_usd": 0.3891892863649095,
-        "pnl_pct": 24.60941672787915,
-        "exit_reason": "trailing stop (peak 34.1%, now 26.1%)"
-      },
-      {
-        "book": "dec12",
-        "name": "GLOOSH / SOL",
-        "exit_ts": "2026-12-14T05:11:51Z",
-        "pnl_usd": 0.7629131097391961,
-        "pnl_pct": 9.00774355270403,
-        "exit_reason": "trailing stop (peak 26.2%, now 9.3%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49212279216"
