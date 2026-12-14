@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:13:25Z",
+  "generated_at": "2026-12-14T18:28:52Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T15:57:38",
     "last_run_ended": "2026-12-14T15:57:10",
-    "seen": 1215,
-    "open_trades": 0,
+    "seen": 1229,
+    "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 58,
+        "trades": 60,
         "wins": 25,
-        "losses": 33,
-        "mean_net_pct": 3.0597,
-        "equity_usd": 103.0553,
-        "net_pct": 3.0553,
+        "losses": 35,
+        "mean_net_pct": -0.0202,
+        "equity_usd": 99.4054,
+        "net_pct": -0.5946,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Steve",
-        "logged_at": "2026-12-14T15:45:58",
-        "net": 1.1339,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 316
-      },
-      {
-        "symbol": "Bobcoin",
-        "logged_at": "2026-12-14T16:19:53",
-        "net": 0.4221,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 301
-      },
       {
         "symbol": "Node\u00b2",
         "logged_at": "2026-12-14T16:23:13",
@@ -208,6 +192,22 @@
         "symbol": "OCAT",
         "logged_at": "2026-12-14T17:16:19",
         "net": 3.3354,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "monke",
+        "logged_at": "2026-12-14T18:19:24",
+        "net": -0.8128,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "cock",
+        "logged_at": "2026-12-14T18:27:07",
+        "net": -0.9739,
         "armB": false,
         "late_exit": false,
         "hold_s": 301
