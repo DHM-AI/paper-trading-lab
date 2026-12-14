@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:19:07Z",
+  "generated_at": "2026-12-14T20:29:43Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T15:57:38",
     "last_run_ended": "2026-12-14T15:57:10",
-    "seen": 1260,
-    "open_trades": 0,
+    "seen": 1274,
+    "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 71,
-        "wins": 30,
+        "trades": 72,
+        "wins": 31,
         "losses": 41,
-        "mean_net_pct": 2.8634,
-        "equity_usd": 103.3935,
-        "net_pct": 3.3935,
+        "mean_net_pct": 4.791,
+        "equity_usd": 106.3227,
+        "net_pct": 6.3227,
         "late_exits": 0
       },
       "B": {
@@ -148,14 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "NOAH",
-        "logged_at": "2026-12-14T18:57:41",
-        "net": -0.694,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 301
-      },
       {
         "symbol": "Skydive",
         "logged_at": "2026-12-14T19:06:29",
@@ -208,6 +200,14 @@
         "symbol": "Cooperinu",
         "logged_at": "2026-12-14T19:56:09",
         "net": 1.2566,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "Tama",
+        "logged_at": "2026-12-14T20:19:59",
+        "net": 1.4165,
         "armB": false,
         "late_exit": false,
         "hold_s": 301
