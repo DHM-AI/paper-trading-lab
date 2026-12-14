@@ -572,3 +572,13 @@ pushed origin data (corki)
 2026-12-14T17:03:03Z heartbeat {'dec12': 3.64, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
 2026-12-14T17:10:22Z heartbeat {'dec12': 3.64, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
 2026-12-14T17:10:22Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
+2026-12-14T17:10:27Z checkpoint hook 0
+2026-12-14T17:17:35Z [dec12] SELL DIMENSION9 / SOL pnl USD -0.17 (-7.8%) time stop 20m bal=5.70
+2026-12-14T17:17:35Z heartbeat {'dec12': 5.7, 'nov5': 39.56} open {'dec12': 0, 'nov5': 0}
+2026-12-14T17:17:57Z [dec12] BUY Colossus / SOL USD 2.14 score=82.5 info={'decimals': 6, 'roundtrip_pct': -3.23, 'real_top10_pct': 0.0, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -92.38, 'impact_pct': 0.0, 'ages_s': {'1_authority': 2.4, '2_sell_sim': 1.2, '3_liquidity': 0.9, '4_holders': 0.9, '5_creator': 0.9, '6_impact_chase': 0.0}}
+2026-12-14T17:24:44Z heartbeat {'dec12': 3.54, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-14T17:31:15Z heartbeat {'dec12': 3.54, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-14T17:37:22Z heartbeat {'dec12': 3.54, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-14T17:39:46Z [dec12] SELL Colossus / SOL pnl USD -0.12 (-5.6%) time stop 20m bal=5.58
+2026-12-14T17:40:15Z [dec12] BUY GREEN / SOL USD 2.09 score=73.7 info={'decimals': 6, 'roundtrip_pct': -2.71, 'real_top10_pct': 24.7, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -2.2, 'impact_pct': 1.38, 'ages_s': {'1_authority': 3.3, '2_sell_sim': 1.2, '3_liquidity': 1.1, '4_holders': 1.1, '5_creator': 1.1, '6_impact_chase': 0.0}}
+2026-12-14T17:42:03Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
