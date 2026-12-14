@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:58:12Z",
+  "generated_at": "2026-12-14T22:13:41Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T21:43:18",
     "last_run_ended": "2026-12-14T21:42:55",
-    "seen": 1303,
+    "seen": 1318,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 78,
-        "wins": 34,
-        "losses": 44,
-        "mean_net_pct": 2.9458,
-        "equity_usd": 103.862,
-        "net_pct": 3.862,
+        "trades": 81,
+        "wins": 35,
+        "losses": 46,
+        "mean_net_pct": 3.35,
+        "equity_usd": 104.6892,
+        "net_pct": 4.6892,
         "late_exits": 0
       },
       "B": {
@@ -148,30 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Cooperinu",
-        "logged_at": "2026-12-14T19:56:09",
-        "net": 1.2566,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 301
-      },
-      {
-        "symbol": "Tama",
-        "logged_at": "2026-12-14T20:19:59",
-        "net": 1.4165,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 301
-      },
-      {
-        "symbol": "DRKT",
-        "logged_at": "2026-12-14T20:30:45",
-        "net": 0.6684,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 304
-      },
       {
         "symbol": "ANN",
         "logged_at": "2026-12-14T20:36:26",
@@ -211,6 +187,30 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 307
+      },
+      {
+        "symbol": "CLAVICULAR",
+        "logged_at": "2026-12-14T21:57:31",
+        "net": -0.5,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "Rise",
+        "logged_at": "2026-12-14T21:59:34",
+        "net": -0.3384,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "HAMX",
+        "logged_at": "2026-12-14T22:09:11",
+        "net": 1.2542,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49400197703"
