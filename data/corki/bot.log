@@ -509,3 +509,14 @@ pushed origin data (corki)
 2026-12-14T14:19:05Z heartbeat {'dec12': 6.88, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
 2026-12-14T14:26:22Z heartbeat {'dec12': 6.88, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
 2026-12-14T14:26:22Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
+2026-12-14T14:26:31Z checkpoint hook 0
+2026-12-14T14:28:14Z [dec12] SELL rocketcat / SOL pnl USD -0.48 (-11.6%) time stop 20m bal=10.57
+2026-12-14T14:28:48Z new_pools err 429
+2026-12-14T14:28:59Z [dec12] BUY Rosa / SOL USD 3.96 score=72.8 info={'decimals': 6, 'roundtrip_pct': -3.1, 'real_top10_pct': 18.5, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -69.3, 'impact_pct': 0.0, 'ages_s': {'1_authority': 3.6, '2_sell_sim': 1.2, '3_liquidity': 1.1, '4_holders': 1.1, '5_creator': 1.1, '6_impact_chase': 0.0}}
+2026-12-14T14:32:32Z heartbeat {'dec12': 6.58, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-14T14:39:30Z heartbeat {'dec12': 6.58, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-14T14:46:44Z heartbeat {'dec12': 6.58, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-14T14:49:08Z [dec12] SELL Rosa / SOL pnl USD -0.65 (-16.4%) stop -14% hit (-15.8%) bal=9.92
+2026-12-14T14:49:54Z [dec12] BUY MetaMask / SOL USD 3.72 score=79.6 info={'decimals': 6, 'roundtrip_pct': -3.8, 'real_top10_pct': 0.4, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -96.95, 'impact_pct': 2.71, 'ages_s': {'1_authority': 3.6, '2_sell_sim': 1.2, '3_liquidity': 1.0, '4_holders': 1.0, '5_creator': 1.0, '6_impact_chase': 0.0}}
+2026-12-14T14:53:58Z heartbeat {'dec12': 6.18, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-14T14:58:42Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db

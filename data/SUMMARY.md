@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-14T14:44:38Z UTC.
+Generated 2026-12-14T14:58:49Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $50.13 from $80.00 (-37.34%). Closed 56 (wins 5, losses 51), open 1. Realized PnL $-29.39. Fees $2.61.
+Combined equity $49.20 from $80.00 (-38.50%). Closed 58 (wins 5, losses 53), open 1. Realized PnL $-30.52. Fees $2.71.
 
 Last run started 2026-12-14T10:16:53Z, ended n/a.
 
@@ -16,23 +16,23 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/492
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dec12 | $40.00 | $10.57 | -73.57% | 51 | 4 | 47 | 1 |
+| dec12 | $40.00 | $9.64 | -75.89% | 53 | 4 | 49 | 1 |
 | nov5 | $40.00 | $39.56 | -1.10% | 5 | 1 | 4 | 0 |
 
 Open paper positions:
 
-- 2026-12-14T14:07:35Z dec12 rocketcat / SOL size $4.14
+- 2026-12-14T14:49:54Z dec12 MetaMask / SOL size $3.72
 
 Recent closes:
 
+- 2026-12-14T14:49:08Z dec12 Rosa / SOL pnl $-0.65 (-16.42%) stop -14% hit (-15.8%)
+- 2026-12-14T14:28:14Z dec12 rocketcat / SOL pnl $-0.48 (-11.55%) time stop 20m
 - 2026-12-14T14:07:08Z dec12 Anthropic / SOL pnl $-0.30 (-7.07%) time stop 20m
 - 2026-12-14T13:45:33Z dec12 Slopios / SOL pnl $-0.44 (-10.05%) time stop 20m
 - 2026-12-14T13:23:55Z dec12 VEGA / SOL pnl $-0.30 (-6.66%) time stop 20m
 - 2026-12-14T13:04:48Z nov5 GLOOSH / SOL pnl $-0.37 (-11.51%) stop -6% hit (-10.8%)
 - 2026-12-14T13:02:22Z dec12 ACT:C / SOL pnl $-0.32 (-6.93%) time stop 20m
 - 2026-12-14T12:40:39Z dec12 tradecat / SOL pnl $-0.33 (-6.81%) time stop 20m
-- 2026-12-14T12:19:04Z dec12 Hotd0g / SOL pnl $-0.35 (-7.16%) time stop 20m
-- 2026-12-14T11:57:25Z dec12 Black / SOL pnl $1.58 (+36.56%) time stop 20m
 
 ## Memecoin graduation
 
