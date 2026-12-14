@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:10:22Z",
+  "generated_at": "2026-12-14T17:28:23Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T15:57:38",
     "last_run_ended": "2026-12-14T15:57:10",
-    "seen": 1205,
+    "seen": 1209,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 56,
-        "wins": 24,
-        "losses": 32,
-        "mean_net_pct": -1.1089,
-        "equity_usd": 98.4613,
-        "net_pct": -1.5387,
+        "trades": 58,
+        "wins": 25,
+        "losses": 33,
+        "mean_net_pct": 3.0597,
+        "equity_usd": 103.0553,
+        "net_pct": 3.0553,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "STEVE",
-        "logged_at": "2026-12-14T15:43:45",
-        "net": -0.51,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
-      {
-        "symbol": "STEVE",
-        "logged_at": "2026-12-14T15:44:26",
-        "net": -0.6718,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
       {
         "symbol": "Steve",
         "logged_at": "2026-12-14T15:45:58",
@@ -208,6 +192,22 @@
         "symbol": "ORDINAL",
         "logged_at": "2026-12-14T16:50:23",
         "net": -0.934,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "SANTA",
+        "logged_at": "2026-12-14T17:10:37",
+        "net": -0.9398,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "OCAT",
+        "logged_at": "2026-12-14T17:16:19",
+        "net": 3.3354,
         "armB": false,
         "late_exit": false,
         "hold_s": 301
