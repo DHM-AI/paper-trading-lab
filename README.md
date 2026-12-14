@@ -43,16 +43,16 @@ Exits more than 90 seconds late are flagged `late_exit`. That happens when a job
 
 ## How a run stays under six hours
 
-| Workflow | Cron (UTC) | Default length | Concurrency group |
+| Workflow | Backup cron (UTC) | Default length | Concurrency group |
 | --- | --- | --- | --- |
-| [Corki paper](.github/workflows/corki.yml) | minute 0, every 6 hours | 350 min | `corki-paper` |
-| [Memecoin graduation paper](.github/workflows/memecoin.yml) | minute 0, every 6 hours | 345 min scan, then up to 5 min to finish holds | `memecoin-paper` |
+| [Corki paper](.github/workflows/corki.yml) | minute 17, every 6 hours | 350 min | `corki-paper` |
+| [Memecoin graduation paper](.github/workflows/memecoin.yml) | minute 17, every 6 hours | 345 min scan, then up to 5 min to finish holds | `memecoin-paper` |
 
-Each workflow also has a `workflow_dispatch` button. The minutes field is capped so a manual run cannot exceed the job limit. `cancel-in-progress` is false: a new cron waits for the current one instead of killing it, and a second waiting run replaces the older waiting run so they cannot pile up. Pushing a change to that workflow file on `main` starts one full run as well, which is how the first cycle begins if nothing has dispatched it yet.
+The cron is only a backup. GitHub created no `schedule` runs for the first copy of these workflows. Each job asks GitHub to queue the next run when the paper step finishes a normal session, or any session that lasted at least 30 minutes. That request uses the job's `GITHUB_TOKEN` (`actions: write`). A commit made with that token, including every commit on the `data` branch, does not start `on.push` workflows, so the paper books cannot loop by saving state. The concurrency group holds the queued run until the current one exits.
 
-Both jobs request `contents: write` and push with the built-in `GITHUB_TOKEN`. Checkpoints during the run, and a final commit if the process is killed, go to `data` only.
+Pushing a change to a workflow file on `main` also starts that bot. The Actions button can start one too. The minutes field is capped so a manual run stays under the 6-hour job limit. `cancel-in-progress` is false.
 
-Scheduled workflows run from `main`. The cron starts once this file is on `main`.
+Both jobs request `contents: write` and push checkpoints to `data` with the built-in `GITHUB_TOKEN`.
 
 ## Run a short copy locally
 

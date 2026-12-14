@@ -4,7 +4,8 @@ on:
   schedule:
     # Every 6 hours. The job itself stops around 5h50m so the next run can start
     # without overlapping and without hitting the 6-hour job limit.
-    - cron: "0 */6 * * *"
+    # Minute 17, not 0. GitHub drops some schedules that fire at the top of the hour.
+    - cron: "17 */6 * * *"
   push:
     branches: [main]
     paths:
@@ -26,6 +27,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: corki-paper
@@ -55,6 +57,7 @@ jobs:
         run: bash scripts/sync_data_branch.sh restore
 
       - name: Run paper desk
+        id: paper
         env:
           CHECKPOINT_HOOK: bash ${{ github.workspace }}/scripts/sync_data_branch.sh commit corki
           CHECKPOINT_SEC: "1800"
@@ -84,3 +87,29 @@ jobs:
           bash scripts/sync_data_branch.sh commit corki
           git fetch origin data
           git log -1 --format='%H %s' origin/data
+
+      # A push made with GITHUB_TOKEN does not start on.push workflows, including
+      # a commit on the data branch. workflow_dispatch is the exception, so this
+      # job asks GitHub to queue the next run. The concurrency group holds that
+      # run until this one has finished.
+      - name: Queue the next run
+        if: always() && (steps.paper.outcome == 'success' || steps.paper.outcome == 'failure')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PAPER_OUTCOME: ${{ steps.paper.outcome }}
+        run: |
+          set -euo pipefail
+          elapsed=0
+          if started=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" --jq .run_started_at); then
+            elapsed=$(( $(date +%s) - $(date -d "$started" +%s) ))
+          fi
+          if [ "$PAPER_OUTCOME" != "success" ] && [ "$elapsed" -lt 1800 ]; then
+            echo "not chaining: outcome=${PAPER_OUTCOME} elapsed=${elapsed}s"
+            exit 0
+          fi
+          printf '%s\n' '{"ref":"main","inputs":{"minutes":"350","flatten_at_end":"false"}}' \
+            | gh api --method POST \
+              -H "Accept: application/vnd.github+json" \
+              "/repos/${GITHUB_REPOSITORY}/actions/workflows/corki.yml/dispatches" \
+              --input -
+          echo "queued next corki run"
