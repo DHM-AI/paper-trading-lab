@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-14T17:58:37Z UTC.
+Generated 2026-12-14T18:13:25Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $44.83 from $80.00 (-43.97%). Closed 68 (wins 5, losses 63), open 1. Realized PnL $-34.87. Fees $3.17.
+Combined equity $44.11 from $80.00 (-44.87%). Closed 71 (wins 5, losses 66), open 1. Realized PnL $-35.75. Fees $3.31.
 
 Last run started 2026-12-14T16:07:31Z, ended n/a.
 
@@ -16,23 +16,23 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/493
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dec12 | $40.00 | $5.27 | -86.83% | 63 | 4 | 59 | 1 |
+| dec12 | $40.00 | $4.55 | -88.63% | 66 | 4 | 62 | 1 |
 | nov5 | $40.00 | $39.56 | -1.10% | 5 | 1 | 4 | 0 |
 
 Open paper positions:
 
-- 2026-12-14T17:40:15Z dec12 GREEN / SOL size $2.09
+- 2026-12-14T18:08:51Z dec12 ORDILINK / SOL size $1.76
 
 Recent closes:
 
+- 2026-12-14T18:08:34Z dec12 TIDE / SOL pnl $-0.34 (-18.17%) stop -14% hit (-17.0%)
+- 2026-12-14T18:06:09Z dec12 STEVE / SOL pnl $-0.17 (-8.68%) time stop 20m
+- 2026-12-14T17:44:28Z dec12 GREEN / SOL pnl $-0.37 (-17.86%) stop -14% hit (-16.8%)
 - 2026-12-14T17:39:46Z dec12 Colossus / SOL pnl $-0.12 (-5.61%) time stop 20m
 - 2026-12-14T17:17:35Z dec12 DIMENSION9 / SOL pnl $-0.17 (-7.79%) time stop 20m
 - 2026-12-14T16:55:58Z dec12 POE2 / SOL pnl $-0.20 (-8.88%) time stop 20m
 - 2026-12-14T16:34:21Z dec12 DIMENSION9 / SOL pnl $-0.24 (-10.19%) time stop 20m
 - 2026-12-14T16:10:13Z dec12 TREZUR / SOL pnl $-0.48 (-18.94%) stop -14% hit (-18.0%)
-- 2026-12-14T16:07:05Z dec12 N&amp;S / SOL pnl $-0.21 (-7.90%) time stop 20m
-- 2026-12-14T15:44:18Z dec12 Vague / SOL pnl $-1.15 (-37.58%) stop -14% hit (-36.8%)
-- 2026-12-14T15:37:11Z dec12 NIXY / SOL pnl $-1.26 (-35.64%) stop -14% hit (-35.0%)
 
 ## Memecoin graduation
 
