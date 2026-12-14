@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-14T16:58:12Z",
+  "generated_at": "2026-12-14T17:10:22Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 45.4435,
-    "net_pct": -43.1956,
-    "closed_trades": 65,
+    "equity_usd": 45.2558,
+    "net_pct": -43.4303,
+    "closed_trades": 66,
     "wins": 5,
-    "losses": 60,
+    "losses": 61,
     "open_trades": 1,
-    "realized_pnl_usd": -34.3733,
-    "fees_usd": 3.033,
+    "realized_pnl_usd": -34.5754,
+    "fees_usd": 3.0793,
     "last_run_started": "2026-12-14T16:07:31Z",
     "last_run_ended": null,
     "books": {
       "dec12": {
         "desc": "Dec 12 post: fresh memecoins, ring score > 65, spot, one position at a time, -14% stop",
         "start_usd": 40.0,
-        "equity_usd": 5.8852,
-        "net_pct": -85.287,
-        "closed_trades": 60,
+        "equity_usd": 5.6975,
+        "net_pct": -85.7562,
+        "closed_trades": 61,
         "wins": 4,
-        "losses": 56,
+        "losses": 57,
         "open_trades": 1,
-        "realized_pnl_usd": -33.9316,
-        "fees_usd": 2.7996,
-        "equity_ts": "2026-12-14T16:39:10Z"
+        "realized_pnl_usd": -34.1337,
+        "fees_usd": 2.8459,
+        "equity_ts": "2026-12-14T17:10:22Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
@@ -38,19 +38,27 @@
         "open_trades": 0,
         "realized_pnl_usd": -0.4417,
         "fees_usd": 0.2334,
-        "equity_ts": "2026-12-14T16:39:10Z"
+        "equity_ts": "2026-12-14T17:10:22Z"
       }
     },
     "open_positions": [
       {
         "book": "dec12",
-        "name": "POE2 / SOL",
-        "mint": "6Kihyk7oMp37Y4J2KAQjJTCiMcLDApTyNzFiPXeipump",
-        "entry_ts": "2026-12-14T16:34:57Z",
-        "size_usd": 2.2756353172540202
+        "name": "DIMENSION9 / SOL",
+        "mint": "ARrTwwT6PtJ7dmC4CH2mpZA5Ms8o7y3YpcW9VrfFpump",
+        "entry_ts": "2026-12-14T16:56:20Z",
+        "size_usd": 2.1998727166540646
       }
     ],
     "recent_closes": [
+      {
+        "book": "dec12",
+        "name": "POE2 / SOL",
+        "exit_ts": "2026-12-14T16:55:58Z",
+        "pnl_usd": -0.20203360159988248,
+        "pnl_pct": -8.878118566188972,
+        "exit_reason": "time stop 20m"
+      },
       {
         "book": "dec12",
         "name": "DIMENSION9 / SOL",
@@ -106,14 +114,6 @@
         "pnl_usd": -0.25172138674587624,
         "pnl_pct": -6.768317249050685,
         "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "Rosa / SOL",
-        "exit_ts": "2026-12-14T14:49:08Z",
-        "pnl_usd": -0.6506223228246755,
-        "pnl_pct": -16.417018746519556,
-        "exit_reason": "stop -14% hit (-15.8%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49330558755"
