@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-14T08:58:34Z UTC.
+Generated 2026-12-14T09:06:05Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $52.78 from $80.00 (-34.03%). Closed 39 (wins 3, losses 36), open 0. Realized PnL $-27.22. Fees $1.82.
+Combined equity $53.05 from $80.00 (-33.68%). Closed 40 (wins 3, losses 37), open 1. Realized PnL $-27.56. Fees $1.87.
 
 Last run started 2026-12-14T04:26:22Z, ended n/a.
 
@@ -16,11 +16,16 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/492
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dec12 | $40.00 | $12.85 | -67.87% | 35 | 2 | 33 | 0 |
+| dec12 | $40.00 | $13.13 | -67.18% | 36 | 2 | 34 | 1 |
 | nov5 | $40.00 | $39.93 | -0.19% | 4 | 1 | 3 | 0 |
+
+Open paper positions:
+
+- 2026-12-14T08:57:04Z dec12 GCAT / SOL size $4.69
 
 Recent closes:
 
+- 2026-12-14T08:56:28Z dec12 NAVRE / SOL pnl $-0.33 (-6.91%) time stop 20m
 - 2026-12-14T08:34:55Z dec12 BROK / SOL pnl $-0.37 (-7.52%) time stop 20m
 - 2026-12-14T08:13:16Z dec12 himster / SOL pnl $-0.29 (-5.74%) time stop 20m
 - 2026-12-14T07:51:37Z dec12 SPCX6900 / SOL pnl $3.34 (+43.75%) trailing stop (peak 81.6%, now 44.1%)
@@ -28,7 +33,6 @@ Recent closes:
 - 2026-12-14T07:20:33Z dec12 zazu / SOL pnl $-0.27 (-6.77%) time stop 20m
 - 2026-12-14T06:58:49Z dec12 BS / SOL pnl $-0.30 (-7.18%) time stop 20m
 - 2026-12-14T06:37:23Z dec12 TRUMP / SOL pnl $-0.31 (-7.36%) time stop 20m
-- 2026-12-14T06:16:10Z dec12 WICK / SOL pnl $-0.00 (-0.09%) time stop 20m
 
 ## Memecoin graduation
 
