@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-14T11:42:47Z UTC.
+Generated 2026-12-14T11:50:21Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $51.43 from $80.00 (-35.71%). Closed 47 (wins 4, losses 43), open 1. Realized PnL $-28.25. Fees $2.20.
+Combined equity $53.61 from $80.00 (-32.99%). Closed 48 (wins 4, losses 44), open 1. Realized PnL $-28.56. Fees $2.24.
 
 Last run started 2026-12-14T10:16:53Z, ended n/a.
 
@@ -16,15 +16,16 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/492
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dec12 | $40.00 | $11.51 | -71.23% | 43 | 3 | 40 | 1 |
+| dec12 | $40.00 | $13.68 | -65.80% | 44 | 3 | 41 | 1 |
 | nov5 | $40.00 | $39.93 | -0.19% | 4 | 1 | 3 | 0 |
 
 Open paper positions:
 
-- 2026-12-14T11:14:48Z dec12 FIGHT / SOL size $4.43
+- 2026-12-14T11:36:17Z dec12 Black / SOL size $4.32
 
 Recent closes:
 
+- 2026-12-14T11:35:50Z dec12 FIGHT / SOL pnl $-0.31 (-7.02%) time stop 20m
 - 2026-12-14T11:14:04Z dec12 $OWL / SOL pnl $-0.32 (-7.01%) time stop 20m
 - 2026-12-14T10:52:32Z dec12 POPVAX / SOL pnl $-0.65 (-13.51%) time stop 20m
 - 2026-12-14T10:30:53Z dec12 もへうさ / SOL pnl $-0.35 (-7.13%) time stop 20m
@@ -32,7 +33,6 @@ Recent closes:
 - 2026-12-14T09:46:55Z dec12 DAUNTLESS / SOL pnl $-0.98 (-18.12%) stop -14% hit (-17.7%)
 - 2026-12-14T09:39:37Z dec12 SH / SOL pnl $-0.39 (-7.05%) time stop 20m
 - 2026-12-14T09:18:02Z dec12 GCAT / SOL pnl $2.34 (+49.75%) time stop 20m
-- 2026-12-14T08:56:28Z dec12 NAVRE / SOL pnl $-0.33 (-6.91%) time stop 20m
 
 ## Memecoin graduation
 
