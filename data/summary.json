@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:24:01Z",
+  "generated_at": "2026-12-14T13:43:59Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T10:11:55",
     "last_run_ended": "2026-12-14T10:11:34",
-    "seen": 1127,
-    "open_trades": 2,
+    "seen": 1136,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 34,
-        "wins": 14,
-        "losses": 20,
-        "mean_net_pct": -3.5221,
-        "equity_usd": 97.5024,
-        "net_pct": -2.4976,
+        "trades": 37,
+        "wins": 15,
+        "losses": 22,
+        "mean_net_pct": -3.9973,
+        "equity_usd": 96.952,
+        "net_pct": -3.048,
         "late_exits": 0
       },
       "B": {
@@ -140,30 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "JEPA",
-        "logged_at": "2026-12-14T09:09:29",
-        "net": -0.5201,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 307
-      },
-      {
-        "symbol": "CHROME",
-        "logged_at": "2026-12-14T10:09:31",
-        "net": -0.1765,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
-      {
-        "symbol": "Neo",
-        "logged_at": "2026-12-14T10:56:05",
-        "net": -0.4661,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
       {
         "symbol": "RUNNER",
         "logged_at": "2026-12-14T11:07:18",
@@ -200,6 +176,30 @@
         "symbol": "MONO",
         "logged_at": "2026-12-14T13:00:23",
         "net": 0.018,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "XTC",
+        "logged_at": "2026-12-14T13:15:04",
+        "net": 0.1631,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
+      },
+      {
+        "symbol": "PORSCHE",
+        "logged_at": "2026-12-14T13:15:24",
+        "net": -0.0986,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
+      },
+      {
+        "symbol": "MOLTBUNKER",
+        "logged_at": "2026-12-14T13:40:49",
+        "net": -0.346,
         "armB": false,
         "late_exit": false,
         "hold_s": 305
