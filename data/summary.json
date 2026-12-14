@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T16:39:17Z",
+  "generated_at": "2026-12-14T16:58:12Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T15:57:38",
     "last_run_ended": "2026-12-14T15:57:10",
-    "seen": 1198,
-    "open_trades": 1,
+    "seen": 1205,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 53,
-        "wins": 23,
-        "losses": 30,
-        "mean_net_pct": -0.8236,
-        "equity_usd": 98.8707,
-        "net_pct": -1.1293,
+        "trades": 56,
+        "wins": 24,
+        "losses": 32,
+        "mean_net_pct": -1.1089,
+        "equity_usd": 98.4613,
+        "net_pct": -1.5387,
         "late_exits": 0
       },
       "B": {
@@ -148,30 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "BDOG",
-        "logged_at": "2026-12-14T15:24:45",
-        "net": 0.1462,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
-      {
-        "symbol": "BDOG",
-        "logged_at": "2026-12-14T15:28:10",
-        "net": -0.3646,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
-      {
-        "symbol": "STEVE",
-        "logged_at": "2026-12-14T15:37:59",
-        "net": 1.151,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
       {
         "symbol": "STEVE",
         "logged_at": "2026-12-14T15:43:45",
@@ -208,6 +184,30 @@
         "symbol": "Node\u00b2",
         "logged_at": "2026-12-14T16:23:13",
         "net": -0.3742,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "GOLDITREE",
+        "logged_at": "2026-12-14T16:30:18",
+        "net": -0.3828,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 304
+      },
+      {
+        "symbol": "BRIT",
+        "logged_at": "2026-12-14T16:33:59",
+        "net": 1.1323,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "ORDINAL",
+        "logged_at": "2026-12-14T16:50:23",
+        "net": -0.934,
         "armB": false,
         "late_exit": false,
         "hold_s": 301

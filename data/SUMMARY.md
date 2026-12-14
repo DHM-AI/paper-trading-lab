@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-14T16:39:17Z UTC.
+Generated 2026-12-14T16:58:12Z UTC.
 
 ## Corki
 
@@ -38,24 +38,24 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-14T15:57:38, ended 2026-12-14T15:57:10. Seen mints 1198. Open holds 1.
+Last run started 2026-12-14T15:57:38, ended 2026-12-14T15:57:10. Seen mints 1205. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49328392817
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 53 | 23 | 30 | -0.82% | $98.87 | -1.13% | 0 |
+| A | 56 | 24 | 32 | -1.11% | $98.46 | -1.54% | 0 |
 | B | 5 | 5 | 0 | +42.08% | $104.27 | +4.27% | 0 |
 
 Recent exits:
 
+- 2026-12-14T16:50:23 ORDINAL arm A net -93.40%
+- 2026-12-14T16:33:59 BRIT arm A net +113.23%
+- 2026-12-14T16:30:18 GOLDITREE arm A net -38.28%
 - 2026-12-14T16:23:13 Node² arm A net -37.42%
 - 2026-12-14T16:19:53 Bobcoin arm B net +42.21%
 - 2026-12-14T15:45:58 Steve arm A net +113.39%
 - 2026-12-14T15:44:26 STEVE arm A net -67.18%
 - 2026-12-14T15:43:45 STEVE arm A net -51.00%
-- 2026-12-14T15:37:59 STEVE arm A net +115.10%
-- 2026-12-14T15:28:10 BDOG arm A net -36.46%
-- 2026-12-14T15:24:45 BDOG arm A net +14.62%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.
