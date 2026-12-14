@@ -480,3 +480,14 @@ pushed origin data (corki)
 2026-12-14T12:49:10Z trending_pools err 429
 2026-12-14T12:52:44Z heartbeat {'dec12': 7.74, 'nov5': 39.93} open {'dec12': 1, 'nov5': 0}
 2026-12-14T12:52:44Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
+2026-12-14T12:52:52Z checkpoint hook 0
+2026-12-14T12:59:58Z heartbeat {'dec12': 7.74, 'nov5': 39.93} open {'dec12': 1, 'nov5': 0}
+2026-12-14T13:02:22Z [dec12] SELL ACT:C / SOL pnl USD -0.32 (-6.9%) time stop 20m bal=12.09
+2026-12-14T13:02:49Z [dec12] BUY VEGA / SOL USD 4.54 score=80.1 info={'decimals': 6, 'roundtrip_pct': -3.48, 'real_top10_pct': 0.3, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -68.36, 'impact_pct': 0.8, 'ages_s': {'1_authority': 2.4, '2_sell_sim': 1.2, '3_liquidity': 0.8, '4_holders': 0.8, '5_creator': 0.8, '6_impact_chase': 0.0}}
+2026-12-14T13:03:34Z [nov5] BUY GLOOSH / SOL USD 3.19 score=73.1 info={'decimals': 6, 'roundtrip_pct': -1.08, 'real_top10_pct': 7.3, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_launches': 50, 'creator_dead_last10': 0, 'chase_pct': -11.72, 'impact_pct': 1.14, 'ages_s': {'1_authority': 2.4, '2_sell_sim': 1.2, '3_liquidity': 0.8, '4_holders': 0.8, '5_creator': 0.8, '6_impact_chase': 0.0}}
+2026-12-14T13:04:48Z [nov5] SELL GLOOSH / SOL pnl USD -0.37 (-11.5%) stop -6% hit (-10.8%) bal=39.56
+2026-12-14T13:07:02Z heartbeat {'dec12': 7.54, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-14T13:14:19Z heartbeat {'dec12': 7.54, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-14T13:21:26Z heartbeat {'dec12': 7.54, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-14T13:23:55Z [dec12] SELL VEGA / SOL pnl USD -0.30 (-6.7%) time stop 20m bal=11.79
+2026-12-14T13:23:56Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db

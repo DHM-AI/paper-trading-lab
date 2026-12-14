@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-14T13:13:41Z UTC.
+Generated 2026-12-14T13:24:01Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $52.03 from $80.00 (-34.97%). Closed 51 (wins 5, losses 46), open 1. Realized PnL $-27.66. Fees $2.38.
+Combined equity $51.35 from $80.00 (-35.81%). Closed 54 (wins 5, losses 49), open 0. Realized PnL $-28.65. Fees $2.52.
 
 Last run started 2026-12-14T10:16:53Z, ended n/a.
 
@@ -16,23 +16,19 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/492
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dec12 | $40.00 | $12.10 | -69.75% | 47 | 4 | 43 | 1 |
-| nov5 | $40.00 | $39.93 | -0.19% | 4 | 1 | 3 | 0 |
-
-Open paper positions:
-
-- 2026-12-14T12:41:16Z dec12 ACT:C / SOL size $4.66
+| dec12 | $40.00 | $11.79 | -70.52% | 49 | 4 | 45 | 0 |
+| nov5 | $40.00 | $39.56 | -1.10% | 5 | 1 | 4 | 0 |
 
 Recent closes:
 
+- 2026-12-14T13:23:55Z dec12 VEGA / SOL pnl $-0.30 (-6.66%) time stop 20m
+- 2026-12-14T13:04:48Z nov5 GLOOSH / SOL pnl $-0.37 (-11.51%) stop -6% hit (-10.8%)
+- 2026-12-14T13:02:22Z dec12 ACT:C / SOL pnl $-0.32 (-6.93%) time stop 20m
 - 2026-12-14T12:40:39Z dec12 tradecat / SOL pnl $-0.33 (-6.81%) time stop 20m
 - 2026-12-14T12:19:04Z dec12 Hotd0g / SOL pnl $-0.35 (-7.16%) time stop 20m
 - 2026-12-14T11:57:25Z dec12 Black / SOL pnl $1.58 (+36.56%) time stop 20m
 - 2026-12-14T11:35:50Z dec12 FIGHT / SOL pnl $-0.31 (-7.02%) time stop 20m
 - 2026-12-14T11:14:04Z dec12 $OWL / SOL pnl $-0.32 (-7.01%) time stop 20m
-- 2026-12-14T10:52:32Z dec12 POPVAX / SOL pnl $-0.65 (-13.51%) time stop 20m
-- 2026-12-14T10:30:53Z dec12 もへうさ / SOL pnl $-0.35 (-7.13%) time stop 20m
-- 2026-12-14T10:08:30Z dec12 Banana / SOL pnl $-0.33 (-6.61%) time stop 20m
 
 ## Memecoin graduation
 
