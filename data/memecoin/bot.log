@@ -595,3 +595,18 @@ heartbeat open=2 seen=1234
 EXIT Inscrybe net=-0.1705 hold_s=301
 EXIT NOAH net=-0.6940 hold_s=301
 heartbeat open=0 seen=1237
+2026-12-14T18:59:07 checkpoint 0
+ENTRY Skydive age_s=29 armB=False
+heartbeat open=1 seen=1239
+EXIT Skydive net=1.4644 hold_s=301
+heartbeat open=0 seen=1241
+heartbeat open=0 seen=1243
+ENTRY Skydive age_s=23 armB=True
+heartbeat open=1 seen=1246
+ENTRY PQC age_s=8 armB=False
+EXIT Skydive net=1.2017 hold_s=301
+ENTRY HUMAN age_s=12 armB=False
+heartbeat open=2 seen=1248
+EXIT PQC net=0.8163 hold_s=301
+EXIT HUMAN net=-0.5003 hold_s=301
+heartbeat open=0 seen=1248

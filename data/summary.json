@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:17:05Z",
+  "generated_at": "2026-12-14T19:29:21Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,65 +121,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T15:57:38",
     "last_run_ended": "2026-12-14T15:57:10",
-    "seen": 1237,
+    "seen": 1248,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 64,
-        "wins": 26,
-        "losses": 38,
-        "mean_net_pct": -1.6683,
-        "equity_usd": 97.3123,
-        "net_pct": -2.6877,
+        "trades": 68,
+        "wins": 29,
+        "losses": 39,
+        "mean_net_pct": 2.8153,
+        "equity_usd": 103.2012,
+        "net_pct": 3.2012,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 6,
-        "wins": 5,
+        "trades": 7,
+        "wins": 6,
         "losses": 1,
-        "mean_net_pct": 23.5017,
-        "equity_usd": 102.8262,
-        "net_pct": 2.8262,
+        "mean_net_pct": 37.3114,
+        "equity_usd": 105.2975,
+        "net_pct": 5.2975,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "SANTA",
-        "logged_at": "2026-12-14T17:10:37",
-        "net": -0.9398,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 301
-      },
-      {
-        "symbol": "OCAT",
-        "logged_at": "2026-12-14T17:16:19",
-        "net": 3.3354,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 301
-      },
-      {
-        "symbol": "monke",
-        "logged_at": "2026-12-14T18:19:24",
-        "net": -0.8128,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 301
-      },
-      {
-        "symbol": "cock",
-        "logged_at": "2026-12-14T18:27:07",
-        "net": -0.9739,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 301
-      },
       {
         "symbol": "ABTC",
         "logged_at": "2026-12-14T18:31:34",
@@ -209,6 +177,38 @@
         "logged_at": "2026-12-14T18:57:41",
         "net": -0.694,
         "armB": true,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "Skydive",
+        "logged_at": "2026-12-14T19:06:29",
+        "net": 1.4644,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "Skydive",
+        "logged_at": "2026-12-14T19:19:32",
+        "net": 1.2017,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "PQC",
+        "logged_at": "2026-12-14T19:24:34",
+        "net": 0.8163,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "HUMAN",
+        "logged_at": "2026-12-14T19:27:54",
+        "net": -0.5003,
+        "armB": false,
         "late_exit": false,
         "hold_s": 301
       }

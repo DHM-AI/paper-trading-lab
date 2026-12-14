@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-14T19:17:05Z UTC.
+Generated 2026-12-14T19:29:21Z UTC.
 
 ## Corki
 
@@ -38,24 +38,24 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-14T15:57:38, ended 2026-12-14T15:57:10. Seen mints 1237. Open holds 0.
+Last run started 2026-12-14T15:57:38, ended 2026-12-14T15:57:10. Seen mints 1248. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49328392817
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 64 | 26 | 38 | -1.67% | $97.31 | -2.69% | 0 |
-| B | 6 | 5 | 1 | +23.50% | $102.83 | +2.83% | 0 |
+| A | 68 | 29 | 39 | +2.82% | $103.20 | +3.20% | 0 |
+| B | 7 | 6 | 1 | +37.31% | $105.30 | +5.30% | 0 |
 
 Recent exits:
 
+- 2026-12-14T19:27:54 HUMAN arm A net -50.03%
+- 2026-12-14T19:24:34 PQC arm A net +81.63%
+- 2026-12-14T19:19:32 Skydive arm B net +120.17%
+- 2026-12-14T19:06:29 Skydive arm A net +146.44%
 - 2026-12-14T18:57:41 NOAH arm B net -69.40%
 - 2026-12-14T18:56:01 Inscrybe arm A net -17.05%
 - 2026-12-14T18:45:18 ZZZZ arm A net -48.96%
 - 2026-12-14T18:31:34 ABTC arm A net +29.85%
-- 2026-12-14T18:27:07 cock arm A net -97.39%
-- 2026-12-14T18:19:24 monke arm A net -81.28%
-- 2026-12-14T17:16:19 OCAT arm A net +333.54%
-- 2026-12-14T17:10:37 SANTA arm A net -93.98%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.
