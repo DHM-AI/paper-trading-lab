@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-14T21:43:24Z",
+  "generated_at": "2026-12-14T21:52:26Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 43.0473,
-    "net_pct": -46.1909,
-    "closed_trades": 80,
+    "equity_usd": 42.8111,
+    "net_pct": -46.4861,
+    "closed_trades": 81,
     "wins": 5,
-    "losses": 75,
-    "open_trades": 0,
-    "realized_pnl_usd": -36.9527,
-    "fees_usd": 3.7235,
+    "losses": 76,
+    "open_trades": 1,
+    "realized_pnl_usd": -37.0718,
+    "fees_usd": 3.7692,
     "last_run_started": "2026-12-14T16:07:31Z",
     "last_run_ended": null,
     "books": {
       "dec12": {
         "desc": "Dec 12 post: fresh memecoins, ring score > 65, spot, one position at a time, -14% stop",
         "start_usd": 40.0,
-        "equity_usd": 3.489,
-        "net_pct": -91.2775,
-        "closed_trades": 75,
+        "equity_usd": 3.2528,
+        "net_pct": -91.868,
+        "closed_trades": 76,
         "wins": 4,
-        "losses": 71,
-        "open_trades": 0,
-        "realized_pnl_usd": -36.511,
-        "fees_usd": 3.4901,
-        "equity_ts": "2026-12-14T21:21:05Z"
+        "losses": 72,
+        "open_trades": 1,
+        "realized_pnl_usd": -36.6301,
+        "fees_usd": 3.5358,
+        "equity_ts": "2026-12-14T21:52:21Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
@@ -38,11 +38,27 @@
         "open_trades": 0,
         "realized_pnl_usd": -0.4417,
         "fees_usd": 0.2334,
-        "equity_ts": "2026-12-14T21:21:05Z"
+        "equity_ts": "2026-12-14T21:52:21Z"
       }
     },
-    "open_positions": [],
+    "open_positions": [
+      {
+        "book": "dec12",
+        "name": "LOOP / SOL",
+        "mint": "Cmv6RzHhqxGpTSv62uiy4FHMjxkCVDJrRabG1RkPpump",
+        "entry_ts": "2026-12-14T21:43:07Z",
+        "size_usd": 1.2637145159660925
+      }
+    ],
     "recent_closes": [
+      {
+        "book": "dec12",
+        "name": "Id\u00e9fix / SOL",
+        "exit_ts": "2026-12-14T21:42:38Z",
+        "pnl_usd": -0.11913701750481484,
+        "pnl_pct": -9.105613446997166,
+        "exit_reason": "time stop 20m"
+      },
       {
         "book": "dec12",
         "name": "ORDILINK / SOL",
@@ -97,14 +113,6 @@
         "exit_ts": "2026-12-14T19:12:10Z",
         "pnl_usd": -0.1399640822397853,
         "pnl_pct": -8.465089446400786,
-        "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "NUMEROLOGY / SOL",
-        "exit_ts": "2026-12-14T18:50:35Z",
-        "pnl_usd": -0.14093210070429663,
-        "pnl_pct": -8.259627909931195,
         "exit_reason": "time stop 20m"
       }
     ],
