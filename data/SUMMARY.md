@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-14T16:27:56Z UTC.
+Generated 2026-12-14T16:39:17Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $46.35 from $80.00 (-42.06%). Closed 63 (wins 5, losses 58), open 0. Realized PnL $-33.65. Fees $2.94.
+Combined equity $45.44 from $80.00 (-43.20%). Closed 65 (wins 5, losses 60), open 1. Realized PnL $-34.37. Fees $3.03.
 
 Last run started 2026-12-14T16:07:31Z, ended n/a.
 
@@ -16,19 +16,23 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/493
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dec12 | $40.00 | $6.79 | -83.02% | 58 | 4 | 54 | 0 |
+| dec12 | $40.00 | $5.89 | -85.29% | 60 | 4 | 56 | 1 |
 | nov5 | $40.00 | $39.56 | -1.10% | 5 | 1 | 4 | 0 |
+
+Open paper positions:
+
+- 2026-12-14T16:34:57Z dec12 POE2 / SOL size $2.28
 
 Recent closes:
 
+- 2026-12-14T16:34:21Z dec12 DIMENSION9 / SOL pnl $-0.24 (-10.19%) time stop 20m
+- 2026-12-14T16:10:13Z dec12 TREZUR / SOL pnl $-0.48 (-18.94%) stop -14% hit (-18.0%)
 - 2026-12-14T16:07:05Z dec12 N&amp;S / SOL pnl $-0.21 (-7.90%) time stop 20m
 - 2026-12-14T15:44:18Z dec12 Vague / SOL pnl $-1.15 (-37.58%) stop -14% hit (-36.8%)
 - 2026-12-14T15:37:11Z dec12 NIXY / SOL pnl $-1.26 (-35.64%) stop -14% hit (-35.0%)
 - 2026-12-14T15:32:16Z dec12 AGENCY / SOL pnl $-0.26 (-7.22%) time stop 20m
 - 2026-12-14T15:10:46Z dec12 MetaMask / SOL pnl $-0.25 (-6.77%) time stop 20m
 - 2026-12-14T14:49:08Z dec12 Rosa / SOL pnl $-0.65 (-16.42%) stop -14% hit (-15.8%)
-- 2026-12-14T14:28:14Z dec12 rocketcat / SOL pnl $-0.48 (-11.55%) time stop 20m
-- 2026-12-14T14:07:08Z dec12 Anthropic / SOL pnl $-0.30 (-7.07%) time stop 20m
 
 ## Memecoin graduation
 
