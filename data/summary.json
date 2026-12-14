@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-14T13:43:59Z",
+  "generated_at": "2026-12-14T13:55:04Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 51.3503,
-    "net_pct": -35.8121,
-    "closed_trades": 54,
+    "equity_usd": 50.6186,
+    "net_pct": -36.7267,
+    "closed_trades": 55,
     "wins": 5,
-    "losses": 49,
-    "open_trades": 0,
-    "realized_pnl_usd": -28.6497,
-    "fees_usd": 2.5195,
+    "losses": 50,
+    "open_trades": 1,
+    "realized_pnl_usd": -29.0941,
+    "fees_usd": 2.566,
     "last_run_started": "2026-12-14T10:16:53Z",
     "last_run_ended": null,
     "books": {
       "dec12": {
         "desc": "Dec 12 post: fresh memecoins, ring score > 65, spot, one position at a time, -14% stop",
         "start_usd": 40.0,
-        "equity_usd": 11.792,
-        "net_pct": -70.52,
-        "closed_trades": 49,
+        "equity_usd": 11.0603,
+        "net_pct": -72.3492,
+        "closed_trades": 50,
         "wins": 4,
-        "losses": 45,
-        "open_trades": 0,
-        "realized_pnl_usd": -28.208,
-        "fees_usd": 2.2861,
-        "equity_ts": "2026-12-14T13:23:55Z"
+        "losses": 46,
+        "open_trades": 1,
+        "realized_pnl_usd": -28.6524,
+        "fees_usd": 2.3326,
+        "equity_ts": "2026-12-14T13:55:03Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
@@ -38,11 +38,27 @@
         "open_trades": 0,
         "realized_pnl_usd": -0.4417,
         "fees_usd": 0.2334,
-        "equity_ts": "2026-12-14T13:23:55Z"
+        "equity_ts": "2026-12-14T13:55:03Z"
       }
     },
-    "open_positions": [],
+    "open_positions": [
+      {
+        "book": "dec12",
+        "name": "Anthropic / SOL",
+        "mint": "AVMndMwRB7aDXzB2KYgLa9K8ycpr51zSRyyfRQFcpump",
+        "entry_ts": "2026-12-14T13:46:23Z",
+        "size_usd": 4.255336464975008
+      }
+    ],
     "recent_closes": [
+      {
+        "book": "dec12",
+        "name": "Slopios / SOL",
+        "exit_ts": "2026-12-14T13:45:33Z",
+        "pnl_usd": -0.4444437394634394,
+        "pnl_pct": -10.050733859823179,
+        "exit_reason": "time stop 20m"
+      },
       {
         "book": "dec12",
         "name": "VEGA / SOL",
@@ -97,14 +113,6 @@
         "exit_ts": "2026-12-14T11:35:50Z",
         "pnl_usd": -0.31123237805327136,
         "pnl_pct": -7.018062895308411,
-        "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "$OWL / SOL",
-        "exit_ts": "2026-12-14T11:14:04Z",
-        "pnl_usd": -0.31915231538111016,
-        "pnl_pct": -7.007536209578601,
         "exit_reason": "time stop 20m"
       }
     ],

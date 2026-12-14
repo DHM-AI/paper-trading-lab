@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-14T13:43:59Z UTC.
+Generated 2026-12-14T13:55:04Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $51.35 from $80.00 (-35.81%). Closed 54 (wins 5, losses 49), open 0. Realized PnL $-28.65. Fees $2.52.
+Combined equity $50.62 from $80.00 (-36.73%). Closed 55 (wins 5, losses 50), open 1. Realized PnL $-29.09. Fees $2.57.
 
 Last run started 2026-12-14T10:16:53Z, ended n/a.
 
@@ -16,11 +16,16 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/492
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dec12 | $40.00 | $11.79 | -70.52% | 49 | 4 | 45 | 0 |
+| dec12 | $40.00 | $11.06 | -72.35% | 50 | 4 | 46 | 1 |
 | nov5 | $40.00 | $39.56 | -1.10% | 5 | 1 | 4 | 0 |
+
+Open paper positions:
+
+- 2026-12-14T13:46:23Z dec12 Anthropic / SOL size $4.26
 
 Recent closes:
 
+- 2026-12-14T13:45:33Z dec12 Slopios / SOL pnl $-0.44 (-10.05%) time stop 20m
 - 2026-12-14T13:23:55Z dec12 VEGA / SOL pnl $-0.30 (-6.66%) time stop 20m
 - 2026-12-14T13:04:48Z nov5 GLOOSH / SOL pnl $-0.37 (-11.51%) stop -6% hit (-10.8%)
 - 2026-12-14T13:02:22Z dec12 ACT:C / SOL pnl $-0.32 (-6.93%) time stop 20m
@@ -28,7 +33,6 @@ Recent closes:
 - 2026-12-14T12:19:04Z dec12 Hotd0g / SOL pnl $-0.35 (-7.16%) time stop 20m
 - 2026-12-14T11:57:25Z dec12 Black / SOL pnl $1.58 (+36.56%) time stop 20m
 - 2026-12-14T11:35:50Z dec12 FIGHT / SOL pnl $-0.31 (-7.02%) time stop 20m
-- 2026-12-14T11:14:04Z dec12 $OWL / SOL pnl $-0.32 (-7.01%) time stop 20m
 
 ## Memecoin graduation
 
