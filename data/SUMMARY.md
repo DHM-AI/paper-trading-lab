@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-14T06:26:57Z UTC.
+Generated 2026-12-14T06:30:09Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $50.98 from $80.00 (-36.28%). Closed 31 (wins 2, losses 29), open 1. Realized PnL $-28.73. Fees $1.45.
+Combined equity $50.95 from $80.00 (-36.31%). Closed 32 (wins 2, losses 30), open 1. Realized PnL $-28.74. Fees $1.50.
 
 Last run started 2026-12-14T04:26:22Z, ended n/a.
 
@@ -16,15 +16,16 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/492
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dec12 | $40.00 | $11.05 | -72.37% | 27 | 1 | 26 | 1 |
+| dec12 | $40.00 | $11.03 | -72.43% | 28 | 1 | 27 | 1 |
 | nov5 | $40.00 | $39.93 | -0.19% | 4 | 1 | 3 | 0 |
 
 Open paper positions:
 
-- 2026-12-14T05:55:31Z dec12 WICK / SOL size $4.25
+- 2026-12-14T06:16:49Z dec12 TRUMP / SOL size $4.25
 
 Recent closes:
 
+- 2026-12-14T06:16:10Z dec12 WICK / SOL pnl $-0.00 (-0.09%) time stop 20m
 - 2026-12-14T05:55:04Z dec12 Todge / SOL pnl $-0.30 (-6.93%) time stop 20m
 - 2026-12-14T05:33:29Z dec12 Claude AI / SOL pnl $-0.41 (-9.13%) time stop 20m
 - 2026-12-14T05:14:22Z nov5 Snowloop / SOL pnl $0.39 (+24.61%) trailing stop (peak 34.1%, now 26.1%)
@@ -32,7 +33,6 @@ Recent closes:
 - 2026-12-14T05:04:41Z dec12 Claude AI / SOL pnl $-0.20 (-4.72%) time stop 20m
 - 2026-12-14T04:43:03Z dec12 E/DEC / SOL pnl $-1.09 (-23.19%) stop -14% hit (-22.7%)
 - 2026-12-14T04:38:16Z nov5 SI-01 / SOL pnl $-0.15 (-9.73%) stop -6% hit (-8.2%)
-- 2026-12-14T04:38:14Z nov5 WEIGHTS / SOL pnl $-0.19 (-11.98%) stop -6% hit (-10.5%)
 
 ## Memecoin graduation
 
