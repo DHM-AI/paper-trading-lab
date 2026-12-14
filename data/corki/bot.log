@@ -529,3 +529,16 @@ pushed origin data (corki)
 2026-12-14T15:22:40Z heartbeat {'dec12': 6.02, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
 2026-12-14T15:29:54Z heartbeat {'dec12': 6.02, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
 2026-12-14T15:29:54Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
+2026-12-14T15:30:08Z checkpoint hook 0
+2026-12-14T15:32:16Z [dec12] SELL AGENCY / SOL pnl USD -0.26 (-7.2%) time stop 20m bal=9.40
+2026-12-14T15:32:43Z [dec12] BUY NIXY / SOL USD 3.53 score=66.5 info={'decimals': 6, 'roundtrip_pct': -3.01, 'real_top10_pct': 28.7, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': 0.59, 'impact_pct': 0.65, 'ages_s': {'1_authority': 2.4, '2_sell_sim': 1.2, '3_liquidity': 0.8, '4_holders': 0.8, '5_creator': 0.8, '6_impact_chase': 0.0}}
+2026-12-14T15:37:11Z [dec12] SELL NIXY / SOL pnl USD -1.26 (-35.6%) stop -14% hit (-35.0%) bal=8.15
+2026-12-14T15:37:11Z heartbeat {'dec12': 8.15, 'nov5': 39.56} open {'dec12': 0, 'nov5': 0}
+2026-12-14T15:37:41Z [dec12] BUY Vague / SOL USD 3.06 score=69.9 info={'decimals': 6, 'roundtrip_pct': -2.78, 'real_top10_pct': 28.1, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -24.6, 'impact_pct': 2.66, 'ages_s': {'1_authority': 3.4, '2_sell_sim': 1.2, '3_liquidity': 1.1, '4_holders': 1.1, '5_creator': 1.1, '6_impact_chase': 0.0}}
+2026-12-14T15:44:18Z [dec12] SELL Vague / SOL pnl USD -1.15 (-37.6%) stop -14% hit (-36.8%) bal=7.00
+2026-12-14T15:44:18Z heartbeat {'dec12': 7.0, 'nov5': 39.56} open {'dec12': 0, 'nov5': 0}
+2026-12-14T15:45:04Z [dec12] BUY N&amp;S / SOL USD 2.62 score=77.6 info={'decimals': 6, 'roundtrip_pct': -3.05, 'real_top10_pct': 0.3, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -62.69, 'impact_pct': 0.38, 'ages_s': {'1_authority': 3.4, '2_sell_sim': 1.2, '3_liquidity': 1.1, '4_holders': 1.1, '5_creator': 1.1, '6_impact_chase': 0.0}}
+2026-12-14T15:51:30Z heartbeat {'dec12': 4.35, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-14T15:52:10Z pools err 429
+2026-12-14T15:57:32Z heartbeat {'dec12': 4.35, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-14T16:02:15Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
