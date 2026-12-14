@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-14T06:57:21Z",
+  "generated_at": "2026-12-14T07:01:24Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 50.9532,
-    "net_pct": -36.3085,
-    "closed_trades": 32,
+    "equity_usd": 50.3721,
+    "net_pct": -37.0349,
+    "closed_trades": 34,
     "wins": 2,
-    "losses": 30,
+    "losses": 32,
     "open_trades": 1,
-    "realized_pnl_usd": -28.7377,
-    "fees_usd": 1.4959,
+    "realized_pnl_usd": -29.3477,
+    "fees_usd": 1.59,
     "last_run_started": "2026-12-14T04:26:22Z",
     "last_run_ended": null,
     "books": {
       "dec12": {
         "desc": "Dec 12 post: fresh memecoins, ring score > 65, spot, one position at a time, -14% stop",
         "start_usd": 40.0,
-        "equity_usd": 11.0274,
-        "net_pct": -72.4315,
-        "closed_trades": 28,
+        "equity_usd": 10.4463,
+        "net_pct": -73.8842,
+        "closed_trades": 30,
         "wins": 1,
-        "losses": 27,
+        "losses": 29,
         "open_trades": 1,
-        "realized_pnl_usd": -28.6635,
-        "fees_usd": 1.3087,
-        "equity_ts": "2026-12-14T06:30:07Z"
+        "realized_pnl_usd": -29.2735,
+        "fees_usd": 1.4028,
+        "equity_ts": "2026-12-14T07:01:18Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
@@ -38,19 +38,35 @@
         "open_trades": 0,
         "realized_pnl_usd": -0.0742,
         "fees_usd": 0.1872,
-        "equity_ts": "2026-12-14T06:30:07Z"
+        "equity_ts": "2026-12-14T07:01:18Z"
       }
     },
     "open_positions": [
       {
         "book": "dec12",
-        "name": "TRUMP / SOL",
-        "mint": "Mfp6R9oiV4HEyrw7EueswsHxdi9VCjgPeB1uXkHpump",
-        "entry_ts": "2026-12-14T06:16:49Z",
-        "size_usd": 4.251200438544824
+        "name": "zazu / SOL",
+        "mint": "7X4sbvRx1m2hQqbaPXE51iF9XWaja41c5nfKqofKpump",
+        "entry_ts": "2026-12-14T06:59:16Z",
+        "size_usd": 4.022443581487172
       }
     ],
     "recent_closes": [
+      {
+        "book": "dec12",
+        "name": "BS / SOL",
+        "exit_ts": "2026-12-14T06:58:49Z",
+        "pnl_usd": -0.2969734183977834,
+        "pnl_pct": -7.184014698602802,
+        "exit_reason": "time stop 20m"
+      },
+      {
+        "book": "dec12",
+        "name": "TRUMP / SOL",
+        "exit_ts": "2026-12-14T06:37:23Z",
+        "pnl_usd": -0.3130448670892876,
+        "pnl_pct": -7.363681661560095,
+        "exit_reason": "time stop 20m"
+      },
       {
         "book": "dec12",
         "name": "WICK / SOL",
@@ -98,22 +114,6 @@
         "pnl_usd": -0.20345523258095732,
         "pnl_pct": -4.719380206742921,
         "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "E/DEC / SOL",
-        "exit_ts": "2026-12-14T04:43:03Z",
-        "pnl_usd": -1.0947310980778808,
-        "pnl_pct": -23.185682017258078,
-        "exit_reason": "stop -14% hit (-22.7%)"
-      },
-      {
-        "book": "nov5",
-        "name": "SI-01 / SOL",
-        "exit_ts": "2026-12-14T04:38:16Z",
-        "pnl_usd": -0.148864850955137,
-        "pnl_pct": -9.727660531042245,
-        "exit_reason": "stop -6% hit (-8.2%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49212279216"
