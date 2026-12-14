@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:58:49Z",
+  "generated_at": "2026-12-14T15:14:55Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,65 +121,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T10:11:55",
     "last_run_ended": "2026-12-14T10:11:34",
-    "seen": 1156,
-    "open_trades": 2,
+    "seen": 1162,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 41,
-        "wins": 18,
-        "losses": 23,
-        "mean_net_pct": -1.1034,
-        "equity_usd": 98.9448,
-        "net_pct": -1.0552,
+        "trades": 45,
+        "wins": 19,
+        "losses": 26,
+        "mean_net_pct": -3.0424,
+        "equity_usd": 97.1166,
+        "net_pct": -2.8834,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 3,
-        "wins": 3,
+        "trades": 4,
+        "wins": 4,
         "losses": 0,
-        "mean_net_pct": 35.2633,
-        "equity_usd": 102.1259,
-        "net_pct": 2.1259,
+        "mean_net_pct": 42.05,
+        "equity_usd": 103.4006,
+        "net_pct": 3.4006,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "MONO",
-        "logged_at": "2026-12-14T13:00:23",
-        "net": 0.018,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
-      {
-        "symbol": "XTC",
-        "logged_at": "2026-12-14T13:15:04",
-        "net": 0.1631,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
-      {
-        "symbol": "PORSCHE",
-        "logged_at": "2026-12-14T13:15:24",
-        "net": -0.0986,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
-      {
-        "symbol": "MOLTBUNKER",
-        "logged_at": "2026-12-14T13:40:49",
-        "net": -0.346,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
       {
         "symbol": "SEALED",
         "logged_at": "2026-12-14T14:14:14",
@@ -209,6 +177,38 @@
         "logged_at": "2026-12-14T14:31:56",
         "net": 0.4603,
         "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "NIXY",
+        "logged_at": "2026-12-14T14:45:20",
+        "net": -0.3891,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 316
+      },
+      {
+        "symbol": "NIXY",
+        "logged_at": "2026-12-14T14:45:20",
+        "net": -1.0,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 316
+      },
+      {
+        "symbol": "Vague",
+        "logged_at": "2026-12-14T14:57:14",
+        "net": -0.1517,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "BDOG",
+        "logged_at": "2026-12-14T15:09:26",
+        "net": 0.6241,
+        "armB": true,
         "late_exit": false,
         "hold_s": 305
       }

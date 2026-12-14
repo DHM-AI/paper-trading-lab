@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-14T14:58:49Z UTC.
+Generated 2026-12-14T15:14:55Z UTC.
 
 ## Corki
 
@@ -38,24 +38,24 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-14T10:11:55, ended 2026-12-14T10:11:34. Seen mints 1156. Open holds 2.
+Last run started 2026-12-14T10:11:55, ended 2026-12-14T10:11:34. Seen mints 1162. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49262321996
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 41 | 18 | 23 | -1.10% | $98.94 | -1.06% | 0 |
-| B | 3 | 3 | 0 | +35.26% | $102.13 | +2.13% | 0 |
+| A | 45 | 19 | 26 | -3.04% | $97.12 | -2.88% | 0 |
+| B | 4 | 4 | 0 | +42.05% | $103.40 | +3.40% | 0 |
 
 Recent exits:
 
+- 2026-12-14T15:09:26 BDOG arm B net +62.41%
+- 2026-12-14T14:57:14 Vague arm A net -15.17%
+- 2026-12-14T14:45:20 NIXY arm A net -100.00%
+- 2026-12-14T14:45:20 NIXY arm A net -38.91%
 - 2026-12-14T14:31:56 SOLANA arm A net +46.03%
 - 2026-12-14T14:29:54 q-proof arm A net -35.80%
 - 2026-12-14T14:15:20 HUMANS arm A net +75.19%
 - 2026-12-14T14:14:14 SEALED arm A net +17.24%
-- 2026-12-14T13:40:49 MOLTBUNKER arm A net -34.60%
-- 2026-12-14T13:15:24 PORSCHE arm A net -9.86%
-- 2026-12-14T13:15:04 XTC arm A net +16.31%
-- 2026-12-14T13:00:23 MONO arm A net +1.80%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.
