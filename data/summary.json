@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:47:45Z",
+  "generated_at": "2026-12-14T11:12:29Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T10:11:55",
     "last_run_ended": "2026-12-14T10:11:34",
-    "seen": 1079,
+    "seen": 1087,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 28,
+        "trades": 30,
         "wins": 12,
-        "losses": 16,
-        "mean_net_pct": -2.9339,
-        "equity_usd": 98.2539,
-        "net_pct": -1.7461,
+        "losses": 18,
+        "mean_net_pct": -4.5853,
+        "equity_usd": 97.1667,
+        "net_pct": -2.8333,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Network",
-        "logged_at": "2026-12-13T20:21:41",
-        "net": -0.3098,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
-      {
-        "symbol": "AMC",
-        "logged_at": "2026-12-14T05:35:52",
-        "net": 0.2004,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 307
-      },
       {
         "symbol": "kitchen",
         "logged_at": "2026-12-14T06:24:46",
@@ -211,6 +195,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 306
+      },
+      {
+        "symbol": "Neo",
+        "logged_at": "2026-12-14T10:56:05",
+        "net": -0.4661,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "RUNNER",
+        "logged_at": "2026-12-14T11:07:18",
+        "net": -0.088,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 307
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49262321996"
