@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-14T04:56:31Z UTC.
+Generated 2026-12-14T04:57:37Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $55.49 from $80.00 (-30.64%). Closed 20 (wins 0, losses 20), open 1. Realized PnL $-24.49. Fees $0.93.
+Combined equity $51.01 from $80.00 (-36.23%). Closed 26 (wins 0, losses 26), open 2. Realized PnL $-28.97. Fees $1.21.
 
 Last run started 2026-12-14T04:26:22Z, ended n/a.
 
@@ -16,23 +16,24 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/492
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dec12 | $40.00 | $15.61 | -60.97% | 19 | 0 | 19 | 1 |
-| nov5 | $40.00 | $39.88 | -0.31% | 1 | 0 | 1 | 0 |
+| dec12 | $40.00 | $11.29 | -71.78% | 23 | 0 | 23 | 1 |
+| nov5 | $40.00 | $39.72 | -0.69% | 3 | 0 | 3 | 1 |
 
 Open paper positions:
 
-- 2026-12-13T20:41:18Z dec12 APIX / SOL size $11.73
+- 2026-12-14T04:43:38Z dec12 Claude AI / SOL size $4.31
+- 2026-12-14T04:50:24Z nov5 Snowloop / SOL size $1.58
 
 Recent closes:
 
+- 2026-12-14T04:43:03Z dec12 E/DEC / SOL pnl $-1.09 (-23.19%) stop -14% hit (-22.7%)
+- 2026-12-14T04:38:16Z nov5 SI-01 / SOL pnl $-0.15 (-9.73%) stop -6% hit (-8.2%)
+- 2026-12-14T04:38:14Z nov5 WEIGHTS / SOL pnl $-0.19 (-11.98%) stop -6% hit (-10.5%)
+- 2026-12-14T04:38:13Z dec12 scroll / SOL pnl $-0.85 (-16.86%) stop -14% hit (-16.4%)
+- 2026-12-14T04:31:02Z dec12 E/DEC / SOL pnl $-1.46 (-26.16%) stop -14% hit (-25.7%)
+- 2026-12-14T04:27:25Z dec12 APIX / SOL pnl $-0.73 (-6.26%) time stop 20m
 - 2026-12-13T20:40:26Z dec12 dnb / SOL pnl $-0.41 (-6.78%) time stop 20m
 - 2026-12-13T20:18:53Z dec12 CYLO / SOL pnl $-0.44 (-7.11%) time stop 20m
-- 2026-12-13T19:57:21Z dec12 BASKET / SOL pnl $-1.13 (-17.08%) stop -14% hit (-16.7%)
-- 2026-12-13T19:38:08Z dec12 Uncensored / SOL pnl $-2.02 (-27.49%) stop -14% hit (-27.2%)
-- 2026-12-13T19:35:38Z dec12 BJ / SOL pnl $-0.52 (-6.82%) time stop 20m
-- 2026-12-13T19:14:08Z dec12 Open AI / SOL pnl $-0.52 (-6.65%) time stop 20m
-- 2026-12-13T18:52:35Z dec12 PRESENT / SOL pnl $-0.54 (-6.78%) time stop 20m
-- 2026-12-13T18:30:55Z dec12 shrincs / SOL pnl $-0.56 (-6.83%) time stop 20m
 
 ## Memecoin graduation
 

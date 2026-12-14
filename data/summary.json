@@ -1,56 +1,111 @@
 {
-  "generated_at": "2026-12-14T04:56:31Z",
+  "generated_at": "2026-12-14T04:57:37Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 55.49,
-    "net_pct": -30.6375,
-    "closed_trades": 20,
+    "equity_usd": 51.0126,
+    "net_pct": -36.2343,
+    "closed_trades": 26,
     "wins": 0,
-    "losses": 20,
-    "open_trades": 1,
-    "realized_pnl_usd": -24.4865,
-    "fees_usd": 0.9339,
+    "losses": 26,
+    "open_trades": 2,
+    "realized_pnl_usd": -28.9672,
+    "fees_usd": 1.2148,
     "last_run_started": "2026-12-14T04:26:22Z",
     "last_run_ended": null,
     "books": {
       "dec12": {
         "desc": "Dec 12 post: fresh memecoins, ring score > 65, spot, one position at a time, -14% stop",
         "start_usd": 40.0,
-        "equity_usd": 15.6134,
-        "net_pct": -60.9665,
-        "closed_trades": 19,
+        "equity_usd": 11.2885,
+        "net_pct": -71.7788,
+        "closed_trades": 23,
         "wins": 0,
-        "losses": 19,
+        "losses": 23,
         "open_trades": 1,
-        "realized_pnl_usd": -24.3631,
-        "fees_usd": 0.8872,
-        "equity_ts": "2026-12-14T04:26:22Z"
+        "realized_pnl_usd": -28.5038,
+        "fees_usd": 1.0745,
+        "equity_ts": "2026-12-14T04:57:34Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 39.8766,
-        "net_pct": -0.3085,
-        "closed_trades": 1,
+        "equity_usd": 39.7241,
+        "net_pct": -0.6898,
+        "closed_trades": 3,
         "wins": 0,
-        "losses": 1,
-        "open_trades": 0,
-        "realized_pnl_usd": -0.1234,
-        "fees_usd": 0.0467,
-        "equity_ts": "2026-12-14T04:26:22Z"
+        "losses": 3,
+        "open_trades": 1,
+        "realized_pnl_usd": -0.4634,
+        "fees_usd": 0.1403,
+        "equity_ts": "2026-12-14T04:57:34Z"
       }
     },
     "open_positions": [
       {
         "book": "dec12",
-        "name": "APIX / SOL",
-        "mint": "G6CwYYNFHSSJ3csoYJEFPiY3V19iiWTAvKznxmjDpump",
-        "entry_ts": "2026-12-13T20:41:18Z",
-        "size_usd": 11.727641603819361
+        "name": "Claude AI / SOL",
+        "mint": "7QEVsYgf2QvYXFao1ZrpRCZF8tW5eNnTRjzJzrEZFgDi",
+        "entry_ts": "2026-12-14T04:43:38Z",
+        "size_usd": 4.31105830995066
+      },
+      {
+        "book": "nov5",
+        "name": "Snowloop / SOL",
+        "mint": "6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump",
+        "entry_ts": "2026-12-14T04:50:24Z",
+        "size_usd": 1.58146489479375
       }
     ],
     "recent_closes": [
+      {
+        "book": "dec12",
+        "name": "E/DEC / SOL",
+        "exit_ts": "2026-12-14T04:43:03Z",
+        "pnl_usd": -1.0947310980778808,
+        "pnl_pct": -23.185682017258078,
+        "exit_reason": "stop -14% hit (-22.7%)"
+      },
+      {
+        "book": "nov5",
+        "name": "SI-01 / SOL",
+        "exit_ts": "2026-12-14T04:38:16Z",
+        "pnl_usd": -0.148864850955137,
+        "pnl_pct": -9.727660531042245,
+        "exit_reason": "stop -6% hit (-8.2%)"
+      },
+      {
+        "book": "nov5",
+        "name": "WEIGHTS / SOL",
+        "exit_ts": "2026-12-14T04:38:14Z",
+        "pnl_usd": -0.1911374053272886,
+        "pnl_pct": -11.98304815912504,
+        "exit_reason": "stop -6% hit (-10.5%)"
+      },
+      {
+        "book": "dec12",
+        "name": "scroll / SOL",
+        "exit_ts": "2026-12-14T04:38:13Z",
+        "pnl_usd": -0.8500225462353052,
+        "pnl_pct": -16.864385933791844,
+        "exit_reason": "stop -14% hit (-16.4%)"
+      },
+      {
+        "book": "dec12",
+        "name": "E/DEC / SOL",
+        "exit_ts": "2026-12-14T04:31:02Z",
+        "pnl_usd": -1.4621161057427063,
+        "pnl_pct": -26.162314149903924,
+        "exit_reason": "stop -14% hit (-25.7%)"
+      },
+      {
+        "book": "dec12",
+        "name": "APIX / SOL",
+        "exit_ts": "2026-12-14T04:27:25Z",
+        "pnl_usd": -0.7338302285015004,
+        "pnl_pct": -6.257270244876111,
+        "exit_reason": "time stop 20m"
+      },
       {
         "book": "dec12",
         "name": "dnb / SOL",
@@ -65,54 +120,6 @@
         "exit_ts": "2026-12-13T20:18:53Z",
         "pnl_usd": -0.4394737092067336,
         "pnl_pct": -7.109449550378352,
-        "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "BASKET / SOL",
-        "exit_ts": "2026-12-13T19:57:21Z",
-        "pnl_usd": -1.128187941561389,
-        "pnl_pct": -17.081815273227058,
-        "exit_reason": "stop -14% hit (-16.7%)"
-      },
-      {
-        "book": "dec12",
-        "name": "Uncensored / SOL",
-        "exit_ts": "2026-12-13T19:38:08Z",
-        "pnl_usd": -2.024143062150014,
-        "pnl_pct": -27.488246255902897,
-        "exit_reason": "stop -14% hit (-27.2%)"
-      },
-      {
-        "book": "dec12",
-        "name": "BJ / SOL",
-        "exit_ts": "2026-12-13T19:35:38Z",
-        "pnl_usd": -0.5156952861494157,
-        "pnl_pct": -6.8240260950497715,
-        "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "Open AI / SOL",
-        "exit_ts": "2026-12-13T19:14:08Z",
-        "pnl_usd": -0.5152780493576317,
-        "pnl_pct": -6.64850665486726,
-        "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "PRESENT / SOL",
-        "exit_ts": "2026-12-13T18:52:35Z",
-        "pnl_usd": -0.5394704896087992,
-        "pnl_pct": -6.783587479324662,
-        "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "shrincs / SOL",
-        "exit_ts": "2026-12-13T18:30:55Z",
-        "pnl_usd": -0.5573144580893837,
-        "pnl_pct": -6.828514469049029,
         "exit_reason": "time stop 20m"
       }
     ],
