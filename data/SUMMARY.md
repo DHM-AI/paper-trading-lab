@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-14T21:30:10Z UTC.
+Generated 2026-12-14T21:42:58Z UTC.
 
 ## Corki
 
@@ -34,17 +34,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-14T15:57:38, ended 2026-12-14T15:57:10. Seen mints 1299. Open holds 1.
+Last run started 2026-12-14T15:57:38, ended 2026-12-14T21:42:55. Seen mints 1303. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49328392817
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 77 | 34 | 43 | +3.48% | $104.67 | +4.67% | 0 |
+| A | 78 | 34 | 44 | +2.95% | $103.86 | +3.86% | 0 |
 | B | 8 | 6 | 2 | +30.65% | $104.96 | +4.96% | 0 |
 
 Recent exits:
 
+- 2026-12-14T21:33:12 PQC arm A net -38.57%
 - 2026-12-14T21:24:45 entropy arm A net +9.64%
 - 2026-12-14T21:11:01 Phantom arm A net -64.44%
 - 2026-12-14T20:51:30 DCAT arm A net +4.34%
@@ -52,6 +53,5 @@ Recent exits:
 - 2026-12-14T20:30:45 DRKT arm A net +66.84%
 - 2026-12-14T20:19:59 Tama arm A net +141.65%
 - 2026-12-14T19:56:09 Cooperinu arm A net +125.66%
-- 2026-12-14T19:45:06 crack arm A net -97.79%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.
