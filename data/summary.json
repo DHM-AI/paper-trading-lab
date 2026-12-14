@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:45:16Z",
+  "generated_at": "2026-12-14T15:57:14Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -120,19 +120,19 @@
   },
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T10:11:55",
-    "last_run_ended": "2026-12-14T10:11:34",
-    "seen": 1180,
-    "open_trades": 1,
+    "last_run_ended": "2026-12-14T15:57:10",
+    "seen": 1186,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 50,
-        "wins": 21,
+        "trades": 51,
+        "wins": 22,
         "losses": 29,
-        "mean_net_pct": -3.2366,
-        "equity_usd": 96.5918,
-        "net_pct": -3.4082,
+        "mean_net_pct": -0.9498,
+        "equity_usd": 98.7823,
+        "net_pct": -1.2177,
         "late_exits": 0
       },
       "B": {
@@ -148,14 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "NIXY",
-        "logged_at": "2026-12-14T14:45:20",
-        "net": -1.0,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 316
-      },
       {
         "symbol": "Vague",
         "logged_at": "2026-12-14T14:57:14",
@@ -211,6 +203,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 306
+      },
+      {
+        "symbol": "Steve",
+        "logged_at": "2026-12-14T15:45:58",
+        "net": 1.1339,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 316
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49262321996"
