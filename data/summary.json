@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:47:53Z",
+  "generated_at": "2026-12-14T19:59:32Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,57 +121,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T15:57:38",
     "last_run_ended": "2026-12-14T15:57:10",
-    "seen": 1248,
+    "seen": 1260,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 68,
-        "wins": 29,
-        "losses": 39,
-        "mean_net_pct": 2.8153,
-        "equity_usd": 103.2012,
-        "net_pct": 3.2012,
+        "trades": 71,
+        "wins": 30,
+        "losses": 41,
+        "mean_net_pct": 2.8634,
+        "equity_usd": 103.3935,
+        "net_pct": 3.3935,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 7,
+        "trades": 8,
         "wins": 6,
-        "losses": 1,
-        "mean_net_pct": 37.3114,
-        "equity_usd": 105.2975,
-        "net_pct": 5.2975,
+        "losses": 2,
+        "mean_net_pct": 30.6463,
+        "equity_usd": 104.9604,
+        "net_pct": 4.9604,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "ABTC",
-        "logged_at": "2026-12-14T18:31:34",
-        "net": 0.2985,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
-      {
-        "symbol": "ZZZZ",
-        "logged_at": "2026-12-14T18:45:18",
-        "net": -0.4896,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 301
-      },
-      {
-        "symbol": "Inscrybe",
-        "logged_at": "2026-12-14T18:56:01",
-        "net": -0.1705,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 301
-      },
       {
         "symbol": "NOAH",
         "logged_at": "2026-12-14T18:57:41",
@@ -208,6 +184,30 @@
         "symbol": "HUMAN",
         "logged_at": "2026-12-14T19:27:54",
         "net": -0.5003,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "ALON",
+        "logged_at": "2026-12-14T19:41:05",
+        "net": -0.1601,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "crack",
+        "logged_at": "2026-12-14T19:45:06",
+        "net": -0.9779,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "Cooperinu",
+        "logged_at": "2026-12-14T19:56:09",
+        "net": 1.2566,
         "armB": false,
         "late_exit": false,
         "hold_s": 301
