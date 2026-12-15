@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:36:44Z",
+  "generated_at": "2026-12-15T18:02:30Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-15T14:59:56",
     "last_run_ended": "2026-12-15T14:59:28",
-    "seen": 1557,
+    "seen": 1565,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 138,
+        "trades": 139,
         "wins": 65,
-        "losses": 73,
-        "mean_net_pct": 5.2835,
-        "equity_usd": 114.3542,
-        "net_pct": 14.3542,
+        "losses": 74,
+        "mean_net_pct": 5.1513,
+        "equity_usd": 114.0548,
+        "net_pct": 14.0548,
         "late_exits": 0
       },
       "B": {
@@ -140,14 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "BITCAT",
-        "logged_at": "2026-12-15T15:26:36",
-        "net": 0.0399,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 310
-      },
       {
         "symbol": "ORDISOL",
         "logged_at": "2026-12-15T15:30:54",
@@ -203,6 +195,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 308
+      },
+      {
+        "symbol": "EVE",
+        "logged_at": "2026-12-15T17:58:57",
+        "net": -0.1309,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 311
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49569912978"

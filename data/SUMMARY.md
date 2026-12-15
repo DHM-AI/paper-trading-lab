@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-15T17:36:44Z UTC.
+Generated 2026-12-15T18:02:30Z UTC.
 
 ## Corki
 
@@ -34,17 +34,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-15T14:59:56, ended 2026-12-15T14:59:28. Seen mints 1557. Open holds 0.
+Last run started 2026-12-15T14:59:56, ended 2026-12-15T14:59:28. Seen mints 1565. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49569912978
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 138 | 65 | 73 | +5.28% | $114.35 | +14.35% | 0 |
+| A | 139 | 65 | 74 | +5.15% | $114.05 | +14.05% | 0 |
 | B | 15 | 10 | 5 | +20.20% | $106.17 | +6.17% | 0 |
 
 Recent exits:
 
+- 2026-12-15T17:58:57 EVE arm A net -13.09%
 - 2026-12-15T17:15:06 SMALLFRY arm A net +52.63%
 - 2026-12-15T17:08:15 Solence arm A net -48.70%
 - 2026-12-15T16:40:58 EGG arm A net +20.64%
@@ -52,6 +53,5 @@ Recent exits:
 - 2026-12-15T16:15:28 HODL arm A net -84.22%
 - 2026-12-15T15:46:03 Up arm A net +29.31%
 - 2026-12-15T15:30:54 ORDISOL arm A net +3.47%
-- 2026-12-15T15:26:36 BITCAT arm B net +3.99%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.
