@@ -1004,3 +1004,22 @@ heartbeat open=0 seen=1532
 2026-12-15T14:59:32 checkpoint 0
 run complete
 PAPER graduation run 345.0 min; resumed_open=0 seen=1532
+2026-12-15T15:00:05 checkpoint 0
+heartbeat open=0 seen=1532
+ENTRY F2F age_s=14 armB=True
+heartbeat open=1 seen=1534
+ENTRY TOMMY age_s=81 armB=False
+ENTRY Looksmaxing age_s=157 armB=False
+EXIT F2F net=-0.1174 hold_s=310
+heartbeat open=2 seen=1537
+ENTRY PUMPC age_s=370 armB=False
+EXIT TOMMY net=-0.3697 hold_s=310
+EXIT Looksmaxing net=-0.1879 hold_s=310
+heartbeat open=1 seen=1538
+ENTRY Web4 age_s=99 armB=False
+EXIT PUMPC net=-0.0544 hold_s=310
+ENTRY BITCAT age_s=16 armB=True
+ENTRY ORDISOL age_s=76 armB=False
+heartbeat open=3 seen=1541
+EXIT Web4 net=0.4395 hold_s=310
+EXIT BITCAT net=0.0399 hold_s=310
