@@ -747,3 +747,14 @@ pushed origin data (corki)
 2026-12-15T02:00:27Z heartbeat {'dec12': 1.01, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
 2026-12-15T02:07:44Z heartbeat {'dec12': 1.01, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
 2026-12-15T02:07:44Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
+2026-12-15T02:07:59Z checkpoint hook 0
+2026-12-15T02:15:05Z [dec12] SELL Coal / SOL pnl USD -0.08 (-12.6%) time stop 20m bal=1.57
+2026-12-15T02:15:05Z heartbeat {'dec12': 1.57, 'nov5': 39.56} open {'dec12': 0, 'nov5': 0}
+2026-12-15T02:15:27Z [dec12] BUY Riley / SOL USD 0.59 score=79.4 info={'decimals': 6, 'roundtrip_pct': -2.59, 'real_top10_pct': 26.7, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -89.14, 'impact_pct': 2.22, 'ages_s': {'1_authority': 2.4, '2_sell_sim': 1.2, '3_liquidity': 0.8, '4_holders': 0.8, '5_creator': 0.8, '6_impact_chase': 0.0}}
+2026-12-15T02:17:30Z [dec12] SELL Riley / SOL pnl USD -0.11 (-18.7%) stop -14% hit (-14.9%) bal=1.46
+2026-12-15T02:18:03Z [dec12] BUY dimension9 / SOL USD 0.55 score=69.6 info={'decimals': 6, 'roundtrip_pct': -2.57, 'real_top10_pct': 18.7, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -67.64, 'impact_pct': 0.0, 'ages_s': {'1_authority': 3.1, '2_sell_sim': 1.2, '3_liquidity': 1.0, '4_holders': 1.0, '5_creator': 1.0, '6_impact_chase': 0.0}}
+2026-12-15T02:22:14Z heartbeat {'dec12': 0.89, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-15T02:29:31Z heartbeat {'dec12': 0.89, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-15T02:36:30Z heartbeat {'dec12': 0.89, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-15T02:38:54Z [dec12] SELL dimension9 / SOL pnl USD -0.07 (-12.2%) time stop 20m bal=1.40
+2026-12-15T02:38:54Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
