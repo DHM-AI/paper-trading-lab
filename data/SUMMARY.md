@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-15T02:38:56Z UTC.
+Generated 2026-12-15T02:47:18Z UTC.
 
 ## Corki
 
@@ -34,24 +34,24 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-14T21:43:18, ended 2026-12-14T21:42:55. Seen mints 1385. Open holds 0.
+Last run started 2026-12-14T21:43:18, ended 2026-12-14T21:42:55. Seen mints 1397. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49400197703
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 98 | 44 | 54 | +7.26% | $114.14 | +14.14% | 0 |
-| B | 9 | 7 | 2 | +35.66% | $106.55 | +6.55% | 0 |
+| A | 101 | 47 | 54 | +8.44% | $117.37 | +17.37% | 0 |
+| B | 10 | 8 | 2 | +32.99% | $106.74 | +6.74% | 0 |
 
 Recent exits:
 
+- 2026-12-15T02:44:04 meehm arm A net +102.60%
+- 2026-12-15T02:34:06 CSC arm B net +8.98%
+- 2026-12-15T02:28:36 LUCI arm A net +28.78%
 - 2026-12-15T01:56:49 X arm A net -43.44%
 - 2026-12-15T01:50:59 Luci arm A net -77.74%
 - 2026-12-15T01:50:18 X arm A net +178.83%
 - 2026-12-15T01:39:28 Riley arm A net +30.65%
 - 2026-12-15T01:18:29 SwingVerse arm A net +35.68%
-- 2026-12-15T01:02:36 BERD arm A net +100.52%
-- 2026-12-15T00:36:37 Crypto arm A net +54.21%
-- 2026-12-15T00:32:09 op arm A net -0.40%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.

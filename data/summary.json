@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:38:56Z",
+  "generated_at": "2026-12-15T02:47:18Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,57 +113,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T21:43:18",
     "last_run_ended": "2026-12-14T21:42:55",
-    "seen": 1385,
+    "seen": 1397,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 98,
-        "wins": 44,
+        "trades": 101,
+        "wins": 47,
         "losses": 54,
-        "mean_net_pct": 7.2638,
-        "equity_usd": 114.142,
-        "net_pct": 14.142,
+        "mean_net_pct": 8.4377,
+        "equity_usd": 117.3651,
+        "net_pct": 17.3651,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 9,
-        "wins": 7,
+        "trades": 10,
+        "wins": 8,
         "losses": 2,
-        "mean_net_pct": 35.6567,
-        "equity_usd": 106.5503,
-        "net_pct": 6.5503,
+        "mean_net_pct": 32.989,
+        "equity_usd": 106.7417,
+        "net_pct": 6.7417,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "op",
-        "logged_at": "2026-12-15T00:32:09",
-        "net": -0.004,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
-      {
-        "symbol": "Crypto",
-        "logged_at": "2026-12-15T00:36:37",
-        "net": 0.5421,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
-      {
-        "symbol": "BERD",
-        "logged_at": "2026-12-15T01:02:36",
-        "net": 1.0052,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
       {
         "symbol": "SwingVerse",
         "logged_at": "2026-12-15T01:18:29",
@@ -203,6 +179,30 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 309
+      },
+      {
+        "symbol": "LUCI",
+        "logged_at": "2026-12-15T02:28:36",
+        "net": 0.2878,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
+      },
+      {
+        "symbol": "CSC",
+        "logged_at": "2026-12-15T02:34:06",
+        "net": 0.0898,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "meehm",
+        "logged_at": "2026-12-15T02:44:04",
+        "net": 1.026,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49400197703"
