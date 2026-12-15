@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:11:12Z",
+  "generated_at": "2026-12-15T10:14:55Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-15T09:14:24",
     "last_run_ended": "2026-12-15T09:13:49",
-    "seen": 1491,
+    "seen": 1494,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 118,
-        "wins": 54,
+        "trades": 119,
+        "wins": 55,
         "losses": 64,
-        "mean_net_pct": 5.9008,
-        "equity_usd": 113.6912,
-        "net_pct": 13.6912,
+        "mean_net_pct": 5.9905,
+        "equity_usd": 114.0682,
+        "net_pct": 14.0682,
         "late_exits": 0
       },
       "B": {
@@ -140,14 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "claude",
-        "logged_at": "2026-12-15T06:29:58",
-        "net": 0.1698,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
       {
         "symbol": "DISNEY",
         "logged_at": "2026-12-15T06:56:30",
@@ -203,6 +195,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 307
+      },
+      {
+        "symbol": "EIDEN",
+        "logged_at": "2026-12-15T09:53:23",
+        "net": 0.1658,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 301
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49505450576"
