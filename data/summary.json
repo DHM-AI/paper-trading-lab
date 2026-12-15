@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:05:37Z",
+  "generated_at": "2026-12-15T17:32:02Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-15T14:59:56",
     "last_run_ended": "2026-12-15T14:59:28",
-    "seen": 1552,
+    "seen": 1557,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 136,
-        "wins": 64,
-        "losses": 72,
-        "mean_net_pct": 5.3323,
-        "equity_usd": 114.2761,
-        "net_pct": 14.2761,
+        "trades": 138,
+        "wins": 65,
+        "losses": 73,
+        "mean_net_pct": 5.2835,
+        "equity_usd": 114.3542,
+        "net_pct": 14.3542,
         "late_exits": 0
       },
       "B": {
@@ -140,22 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "PUMPC",
-        "logged_at": "2026-12-15T15:21:05",
-        "net": -0.0544,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
-      {
-        "symbol": "Web4",
-        "logged_at": "2026-12-15T15:26:16",
-        "net": 0.4395,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
       {
         "symbol": "BITCAT",
         "logged_at": "2026-12-15T15:26:36",
@@ -203,6 +187,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 309
+      },
+      {
+        "symbol": "Solence",
+        "logged_at": "2026-12-15T17:08:15",
+        "net": -0.487,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
+      },
+      {
+        "symbol": "SMALLFRY",
+        "logged_at": "2026-12-15T17:15:06",
+        "net": 0.5263,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 308
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49569912978"
