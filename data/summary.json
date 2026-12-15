@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-15T23:17:34Z",
+  "generated_at": "2026-12-15T23:27:52Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 39.9906,
-    "net_pct": -50.0117,
-    "closed_trades": 102,
+    "equity_usd": 39.8545,
+    "net_pct": -50.1819,
+    "closed_trades": 103,
     "wins": 6,
-    "losses": 96,
-    "open_trades": 1,
-    "realized_pnl_usd": -39.9532,
-    "fees_usd": 4.7156,
+    "losses": 97,
+    "open_trades": 0,
+    "realized_pnl_usd": -40.1455,
+    "fees_usd": 4.7607,
     "last_run_started": "2026-12-15T21:22:52Z",
     "last_run_ended": null,
     "books": {
@@ -25,32 +25,32 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-15T22:56:37Z"
+        "equity_ts": "2026-12-15T23:27:49Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 38.6932,
-        "net_pct": -3.267,
-        "closed_trades": 9,
+        "equity_usd": 38.5571,
+        "net_pct": -3.6073,
+        "closed_trades": 10,
         "wins": 2,
-        "losses": 7,
-        "open_trades": 1,
-        "realized_pnl_usd": -1.2506,
-        "fees_usd": 0.4127,
-        "equity_ts": "2026-12-15T22:56:37Z"
+        "losses": 8,
+        "open_trades": 0,
+        "realized_pnl_usd": -1.4429,
+        "fees_usd": 0.4578,
+        "equity_ts": "2026-12-15T23:27:49Z"
       }
     },
-    "open_positions": [
+    "open_positions": [],
+    "recent_closes": [
       {
         "book": "nov5",
         "name": "Anthropig / SOL",
-        "mint": "EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump",
-        "entry_ts": "2026-12-15T22:54:18Z",
-        "size_usd": 1.5499758417181078
-      }
-    ],
-    "recent_closes": [
+        "exit_ts": "2026-12-15T22:59:10Z",
+        "pnl_usd": -0.1922995958067648,
+        "pnl_pct": -12.40661890533763,
+        "exit_reason": "stop -6% hit (-11.0%)"
+      },
       {
         "book": "nov5",
         "name": "DMR / SOL",
@@ -106,14 +106,6 @@
         "pnl_usd": -0.11032943836760431,
         "pnl_pct": -18.705863704056096,
         "exit_reason": "stop -14% hit (-14.9%)"
-      },
-      {
-        "book": "dec12",
-        "name": "Coal / SOL",
-        "exit_ts": "2026-12-15T02:15:05Z",
-        "pnl_usd": -0.07812096089827619,
-        "pnl_pct": -12.618321065049154,
-        "exit_reason": "time stop 20m"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49650639053"
