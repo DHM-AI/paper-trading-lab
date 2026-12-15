@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-15T07:27:19Z UTC.
+Generated 2026-12-15T07:31:40Z UTC.
 
 ## Corki
 
@@ -34,17 +34,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-15T03:28:42, ended 2026-12-15T03:28:21. Seen mints 1465. Open holds 0.
+Last run started 2026-12-15T03:28:42, ended 2026-12-15T03:28:21. Seen mints 1468. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49455259488
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 113 | 53 | 60 | +7.69% | $117.72 | +17.72% | 0 |
+| A | 114 | 54 | 60 | +7.70% | $117.93 | +17.93% | 0 |
 | B | 11 | 8 | 3 | +28.25% | $106.33 | +6.33% | 0 |
 
 Recent exits:
 
+- 2026-12-15T07:22:03 DISNEY arm A net +9.15%
 - 2026-12-15T07:00:14 SHELDON arm B net -19.16%
 - 2026-12-15T06:56:30 DISNEY arm A net -16.41%
 - 2026-12-15T06:29:58 claude arm A net +16.98%
@@ -52,6 +53,5 @@ Recent exits:
 - 2026-12-15T05:18:18 shelvicular arm A net -49.07%
 - 2026-12-15T05:13:12 DEFIB arm A net +10.47%
 - 2026-12-15T05:12:31 LUCI arm A net +44.41%
-- 2026-12-15T04:44:51 gambul arm A net +21.98%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.

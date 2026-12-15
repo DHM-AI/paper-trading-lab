@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:27:19Z",
+  "generated_at": "2026-12-15T07:31:40Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-15T03:28:42",
     "last_run_ended": "2026-12-15T03:28:21",
-    "seen": 1465,
-    "open_trades": 0,
+    "seen": 1468,
+    "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 113,
-        "wins": 53,
+        "trades": 114,
+        "wins": 54,
         "losses": 60,
-        "mean_net_pct": 7.6908,
-        "equity_usd": 117.7166,
-        "net_pct": 17.7166,
+        "mean_net_pct": 7.7036,
+        "equity_usd": 117.932,
+        "net_pct": 17.932,
         "late_exits": 0
       },
       "B": {
@@ -140,14 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "gambul",
-        "logged_at": "2026-12-15T04:44:51",
-        "net": 0.2198,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
       {
         "symbol": "LUCI",
         "logged_at": "2026-12-15T05:12:31",
@@ -203,6 +195,14 @@
         "armB": true,
         "late_exit": false,
         "hold_s": 306
+      },
+      {
+        "symbol": "DISNEY",
+        "logged_at": "2026-12-15T07:22:03",
+        "net": 0.0915,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49455259488"
