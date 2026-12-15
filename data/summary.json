@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-15T01:16:03Z",
+  "generated_at": "2026-12-15T01:36:43Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 41.5579,
-    "net_pct": -48.0526,
-    "closed_trades": 91,
+    "equity_usd": 41.2119,
+    "net_pct": -48.4851,
+    "closed_trades": 93,
     "wins": 5,
-    "losses": 86,
+    "losses": 88,
     "open_trades": 1,
-    "realized_pnl_usd": -38.3437,
-    "fees_usd": 4.2214,
+    "realized_pnl_usd": -38.7021,
+    "fees_usd": 4.3116,
     "last_run_started": "2026-12-14T21:58:10Z",
     "last_run_ended": null,
     "books": {
       "dec12": {
         "desc": "Dec 12 post: fresh memecoins, ring score > 65, spot, one position at a time, -14% stop",
         "start_usd": 40.0,
-        "equity_usd": 1.9996,
-        "net_pct": -95.001,
-        "closed_trades": 86,
+        "equity_usd": 1.6536,
+        "net_pct": -95.866,
+        "closed_trades": 88,
         "wins": 4,
-        "losses": 82,
+        "losses": 84,
         "open_trades": 1,
-        "realized_pnl_usd": -37.902,
-        "fees_usd": 3.988,
-        "equity_ts": "2026-12-15T01:05:31Z"
+        "realized_pnl_usd": -38.2604,
+        "fees_usd": 4.0782,
+        "equity_ts": "2026-12-15T01:36:41Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
@@ -38,19 +38,35 @@
         "open_trades": 0,
         "realized_pnl_usd": -0.4417,
         "fees_usd": 0.2334,
-        "equity_ts": "2026-12-15T01:05:31Z"
+        "equity_ts": "2026-12-15T01:36:41Z"
       }
     },
     "open_positions": [
       {
         "book": "dec12",
-        "name": "Pulse / SOL",
-        "mint": "DgvJP8fBjJnH6rqEK9peQmRyDzpDL7C7VNdoVF3bpump",
-        "entry_ts": "2026-12-15T01:00:00Z",
-        "size_usd": 0.7867632290272562
+        "name": "yuBot / SOL",
+        "mint": "Veop248DK6etP5aMwAgHngfJBeTrKZzNeSAowdvpump",
+        "entry_ts": "2026-12-15T01:32:30Z",
+        "size_usd": 0.6523527699524729
       }
     ],
     "recent_closes": [
+      {
+        "book": "dec12",
+        "name": "NVIDIA / SOL",
+        "exit_ts": "2026-12-15T01:31:56Z",
+        "pnl_usd": -0.08430059857022805,
+        "pnl_pct": -12.325270683745474,
+        "exit_reason": "time stop 20m"
+      },
+      {
+        "book": "dec12",
+        "name": "Pulse / SOL",
+        "exit_ts": "2026-12-15T01:10:20Z",
+        "pnl_usd": -0.2741272922958604,
+        "pnl_pct": -34.84241283553476,
+        "exit_reason": "stop -14% hit (-32.0%)"
+      },
       {
         "book": "dec12",
         "name": "WUKONG / SOL",
@@ -97,22 +113,6 @@
         "exit_ts": "2026-12-14T23:12:45Z",
         "pnl_usd": -0.09862813847479604,
         "pnl_pct": -9.905986545615061,
-        "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "homo / SOL",
-        "exit_ts": "2026-12-14T22:51:05Z",
-        "pnl_usd": -0.1466649605900685,
-        "pnl_pct": -13.959567944639762,
-        "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "homo / SOL",
-        "exit_ts": "2026-12-14T22:29:28Z",
-        "pnl_usd": -0.11111658854059153,
-        "pnl_pct": -10.172625449236962,
         "exit_reason": "time stop 20m"
       }
     ],

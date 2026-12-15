@@ -728,3 +728,13 @@ pushed origin data (corki)
 2026-12-15T01:00:00Z [dec12] BUY Pulse / SOL USD 0.79 score=70.7 info={'decimals': 6, 'roundtrip_pct': -2.6, 'real_top10_pct': 29.3, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -56.68, 'impact_pct': 1.37, 'ages_s': {'1_authority': 2.4, '2_sell_sim': 1.2, '3_liquidity': 0.8, '4_holders': 0.8, '5_creator': 0.8, '6_impact_chase': 0.0}}
 2026-12-15T01:03:51Z heartbeat {'dec12': 1.29, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
 2026-12-15T01:05:31Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
+2026-12-15T01:05:38Z checkpoint hook 0
+2026-12-15T01:10:20Z [dec12] SELL Pulse / SOL pnl USD -0.27 (-34.8%) stop -14% hit (-32.0%) bal=1.82
+2026-12-15T01:10:20Z heartbeat {'dec12': 1.82, 'nov5': 39.56} open {'dec12': 0, 'nov5': 0}
+2026-12-15T01:10:47Z [dec12] BUY NVIDIA / SOL USD 0.68 score=83.1 info={'decimals': 6, 'roundtrip_pct': -2.72, 'real_top10_pct': 2.7, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -95.59, 'impact_pct': 1.75, 'ages_s': {'1_authority': 2.4, '2_sell_sim': 1.2, '3_liquidity': 0.8, '4_holders': 0.8, '5_creator': 0.8, '6_impact_chase': 0.0}}
+2026-12-15T01:17:32Z heartbeat {'dec12': 1.12, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-15T01:24:44Z heartbeat {'dec12': 1.12, 'nov5': 39.56} open {'dec12': 1, 'nov5': 0}
+2026-12-15T01:31:56Z [dec12] SELL NVIDIA / SOL pnl USD -0.08 (-12.3%) time stop 20m bal=1.74
+2026-12-15T01:31:56Z heartbeat {'dec12': 1.74, 'nov5': 39.56} open {'dec12': 0, 'nov5': 0}
+2026-12-15T01:32:30Z [dec12] BUY yuBot / SOL USD 0.65 score=87.2 info={'decimals': 6, 'roundtrip_pct': -2.59, 'real_top10_pct': 18.8, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -71.76, 'impact_pct': 1.0, 'ages_s': {'1_authority': 3.6, '2_sell_sim': 1.2, '3_liquidity': 1.1, '4_holders': 1.1, '5_creator': 1.1, '6_impact_chase': 0.0}}
+2026-12-15T01:36:41Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
