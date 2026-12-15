@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:34:10Z",
+  "generated_at": "2026-12-15T00:45:44Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T21:43:18",
     "last_run_ended": "2026-12-14T21:42:55",
-    "seen": 1361,
+    "seen": 1366,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 90,
-        "wins": 39,
-        "losses": 51,
-        "mean_net_pct": 4.8171,
-        "equity_usd": 108.0796,
-        "net_pct": 8.0796,
+        "trades": 92,
+        "wins": 40,
+        "losses": 52,
+        "mean_net_pct": 5.2973,
+        "equity_usd": 109.2426,
+        "net_pct": 9.2426,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "HamX",
-        "logged_at": "2026-12-14T22:36:25",
-        "net": -0.3178,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
-      {
-        "symbol": "Hamsey",
-        "logged_at": "2026-12-14T22:41:15",
-        "net": -0.4798,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
       {
         "symbol": "views",
         "logged_at": "2026-12-14T23:24:10",
@@ -211,6 +195,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 309
+      },
+      {
+        "symbol": "op",
+        "logged_at": "2026-12-15T00:32:09",
+        "net": -0.004,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "Crypto",
+        "logged_at": "2026-12-15T00:36:37",
+        "net": 0.5421,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49400197703"
