@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:47:17Z",
+  "generated_at": "2026-12-15T13:16:22Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,41 +113,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-15T09:14:24",
     "last_run_ended": "2026-12-15T09:13:49",
-    "seen": 1510,
+    "seen": 1519,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 122,
-        "wins": 56,
+        "trades": 123,
+        "wins": 57,
         "losses": 66,
-        "mean_net_pct": 5.7337,
-        "equity_usd": 113.7446,
-        "net_pct": 13.7446,
+        "mean_net_pct": 5.8168,
+        "equity_usd": 114.1076,
+        "net_pct": 14.1076,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 12,
-        "wins": 8,
+        "trades": 13,
+        "wins": 9,
         "losses": 4,
-        "mean_net_pct": 24.5683,
-        "equity_usd": 105.9943,
-        "net_pct": 5.9943,
+        "mean_net_pct": 23.9062,
+        "equity_usd": 106.3326,
+        "net_pct": 6.3326,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "KMS",
-        "logged_at": "2026-12-15T07:34:44",
-        "net": -0.1591,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 313
-      },
       {
         "symbol": "RUNEBALL",
         "logged_at": "2026-12-15T08:05:29",
@@ -201,6 +193,14 @@
         "logged_at": "2026-12-15T11:58:19",
         "net": -0.0942,
         "armB": false,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "KESTREL",
+        "logged_at": "2026-12-15T12:59:30",
+        "net": 0.1596,
+        "armB": true,
         "late_exit": false,
         "hold_s": 301
       }
