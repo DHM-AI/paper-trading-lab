@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-15T07:31:40Z UTC.
+Generated 2026-12-15T07:58:17Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $40.73 from $80.00 (-49.08%). Closed 99 (wins 5, losses 94), open 0. Realized PnL $-39.27. Fees $4.58.
+Combined equity $39.95 from $80.00 (-50.06%). Closed 100 (wins 5, losses 95), open 0. Realized PnL $-40.05. Fees $4.63.
 
 Last run started 2026-12-15T03:49:13Z, ended n/a.
 
@@ -17,10 +17,11 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/494
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | dec12 | $40.00 | $1.30 | -96.76% | 93 | 4 | 89 | 0 |
-| nov5 | $40.00 | $39.44 | -1.41% | 6 | 1 | 5 | 0 |
+| nov5 | $40.00 | $38.65 | -3.37% | 7 | 1 | 6 | 0 |
 
 Recent closes:
 
+- 2026-12-15T07:36:44Z nov5 illusion / SOL pnl $-0.78 (-24.81%) stop -6% hit (-24.1%)
 - 2026-12-15T04:53:35Z nov5 2HEARTS / SOL pnl $-0.12 (-7.74%) stop -6% hit (-6.3%)
 - 2026-12-15T02:55:43Z dec12 X / SOL pnl $-0.10 (-18.76%) stop -14% hit (-14.5%)
 - 2026-12-15T02:38:54Z dec12 dimension9 / SOL pnl $-0.07 (-12.21%) time stop 20m
@@ -28,7 +29,6 @@ Recent closes:
 - 2026-12-15T02:15:05Z dec12 Coal / SOL pnl $-0.08 (-12.62%) time stop 20m
 - 2026-12-15T01:53:26Z dec12 yuBot / SOL pnl $-0.09 (-13.59%) time stop 20m
 - 2026-12-15T01:31:56Z dec12 NVIDIA / SOL pnl $-0.08 (-12.33%) time stop 20m
-- 2026-12-15T01:10:20Z dec12 Pulse / SOL pnl $-0.27 (-34.84%) stop -14% hit (-32.0%)
 
 ## Memecoin graduation
 

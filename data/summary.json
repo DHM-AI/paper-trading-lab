@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-15T07:31:40Z",
+  "generated_at": "2026-12-15T07:58:17Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 40.7332,
-    "net_pct": -49.0835,
-    "closed_trades": 99,
+    "equity_usd": 39.9505,
+    "net_pct": -50.0619,
+    "closed_trades": 100,
     "wins": 5,
-    "losses": 94,
+    "losses": 95,
     "open_trades": 0,
-    "realized_pnl_usd": -39.2668,
-    "fees_usd": 4.5811,
+    "realized_pnl_usd": -40.0495,
+    "fees_usd": 4.6258,
     "last_run_started": "2026-12-15T03:49:13Z",
     "last_run_ended": null,
     "books": {
@@ -25,24 +25,32 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-15T07:27:09Z"
+        "equity_ts": "2026-12-15T07:58:16Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 39.4358,
-        "net_pct": -1.4105,
-        "closed_trades": 6,
+        "equity_usd": 38.6531,
+        "net_pct": -3.3672,
+        "closed_trades": 7,
         "wins": 1,
-        "losses": 5,
+        "losses": 6,
         "open_trades": 0,
-        "realized_pnl_usd": -0.5642,
-        "fees_usd": 0.2782,
-        "equity_ts": "2026-12-15T07:27:09Z"
+        "realized_pnl_usd": -1.3469,
+        "fees_usd": 0.3229,
+        "equity_ts": "2026-12-15T07:58:16Z"
       }
     },
     "open_positions": [],
     "recent_closes": [
+      {
+        "book": "nov5",
+        "name": "illusion / SOL",
+        "exit_ts": "2026-12-15T07:36:44Z",
+        "pnl_usd": -0.7826973581066761,
+        "pnl_pct": -24.8092307950408,
+        "exit_reason": "stop -6% hit (-24.1%)"
+      },
       {
         "book": "nov5",
         "name": "2HEARTS / SOL",
@@ -98,14 +106,6 @@
         "pnl_usd": -0.08430059857022805,
         "pnl_pct": -12.325270683745474,
         "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "Pulse / SOL",
-        "exit_ts": "2026-12-15T01:10:20Z",
-        "pnl_usd": -0.2741272922958604,
-        "pnl_pct": -34.84241283553476,
-        "exit_reason": "stop -14% hit (-32.0%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49458008050"
