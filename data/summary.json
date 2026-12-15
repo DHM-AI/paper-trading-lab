@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-15T21:46:26Z",
+  "generated_at": "2026-12-15T21:54:23Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 39.8187,
-    "net_pct": -50.2266,
-    "closed_trades": 101,
-    "wins": 5,
+    "equity_usd": 40.0468,
+    "net_pct": -49.9415,
+    "closed_trades": 102,
+    "wins": 6,
     "losses": 96,
     "open_trades": 0,
-    "realized_pnl_usd": -40.1813,
-    "fees_usd": 4.6705,
+    "realized_pnl_usd": -39.9532,
+    "fees_usd": 4.7156,
     "last_run_started": "2026-12-15T21:22:52Z",
     "last_run_ended": null,
     "books": {
@@ -25,24 +25,32 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-15T21:22:52Z"
+        "equity_ts": "2026-12-15T21:54:14Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 38.5213,
-        "net_pct": -3.6968,
-        "closed_trades": 8,
-        "wins": 1,
+        "equity_usd": 38.7494,
+        "net_pct": -3.1265,
+        "closed_trades": 9,
+        "wins": 2,
         "losses": 7,
         "open_trades": 0,
-        "realized_pnl_usd": -1.4787,
-        "fees_usd": 0.3676,
-        "equity_ts": "2026-12-15T21:22:52Z"
+        "realized_pnl_usd": -1.2506,
+        "fees_usd": 0.4127,
+        "equity_ts": "2026-12-15T21:54:14Z"
       }
     },
     "open_positions": [],
     "recent_closes": [
+      {
+        "book": "nov5",
+        "name": "DMR / SOL",
+        "exit_ts": "2026-12-15T21:51:50Z",
+        "pnl_usd": 0.22809789709416897,
+        "pnl_pct": 7.40168128000549,
+        "exit_reason": "trailing stop (peak 16.0%, now 8.1%)"
+      },
       {
         "book": "nov5",
         "name": "LAST / SOL",
@@ -97,14 +105,6 @@
         "exit_ts": "2026-12-15T02:15:05Z",
         "pnl_usd": -0.07812096089827619,
         "pnl_pct": -12.618321065049154,
-        "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "yuBot / SOL",
-        "exit_ts": "2026-12-15T01:53:26Z",
-        "pnl_usd": -0.08865428967805397,
-        "pnl_pct": -13.58993074935711,
         "exit_reason": "time stop 20m"
       }
     ],
