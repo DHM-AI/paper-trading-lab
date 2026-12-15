@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:07:49Z",
+  "generated_at": "2026-12-15T18:32:53Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-15T14:59:56",
     "last_run_ended": "2026-12-15T14:59:28",
-    "seen": 1565,
+    "seen": 1576,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 139,
-        "wins": 65,
-        "losses": 74,
-        "mean_net_pct": 5.1513,
-        "equity_usd": 114.0548,
-        "net_pct": 14.0548,
+        "trades": 142,
+        "wins": 66,
+        "losses": 76,
+        "mean_net_pct": 4.7438,
+        "equity_usd": 113.083,
+        "net_pct": 13.083,
         "late_exits": 0
       },
       "B": {
@@ -140,30 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "ORDISOL",
-        "logged_at": "2026-12-15T15:30:54",
-        "net": 0.0347,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 320
-      },
-      {
-        "symbol": "Up",
-        "logged_at": "2026-12-15T15:46:03",
-        "net": 0.2931,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
-      {
-        "symbol": "HODL",
-        "logged_at": "2026-12-15T16:15:28",
-        "net": -0.8422,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
       {
         "symbol": "\u30ab\u30f3\u30b8",
         "logged_at": "2026-12-15T16:20:38",
@@ -203,6 +179,30 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 311
+      },
+      {
+        "symbol": "WEENIEX",
+        "logged_at": "2026-12-15T18:10:26",
+        "net": -0.12,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
+      },
+      {
+        "symbol": "Keep",
+        "logged_at": "2026-12-15T18:19:03",
+        "net": -0.5472,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
+      },
+      {
+        "symbol": "kEEPit",
+        "logged_at": "2026-12-15T18:31:25",
+        "net": 0.2431,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49569912978"
