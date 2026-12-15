@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:56:05Z",
+  "generated_at": "2026-12-15T07:01:19Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,49 +113,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-15T03:28:42",
     "last_run_ended": "2026-12-15T03:28:21",
-    "seen": 1457,
+    "seen": 1465,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 111,
+        "trades": 113,
         "wins": 53,
-        "losses": 58,
-        "mean_net_pct": 8.1498,
-        "equity_usd": 118.5585,
-        "net_pct": 18.5585,
+        "losses": 60,
+        "mean_net_pct": 7.6908,
+        "equity_usd": 117.7166,
+        "net_pct": 17.7166,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 10,
+        "trades": 11,
         "wins": 8,
-        "losses": 2,
-        "mean_net_pct": 32.989,
-        "equity_usd": 106.7417,
-        "net_pct": 6.7417,
+        "losses": 3,
+        "mean_net_pct": 28.2482,
+        "equity_usd": 106.3327,
+        "net_pct": 6.3327,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Nova",
-        "logged_at": "2026-12-15T03:38:24",
-        "net": -0.0958,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
-      {
-        "symbol": "Estela",
-        "logged_at": "2026-12-15T04:02:57",
-        "net": -0.2658,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 312
-      },
       {
         "symbol": "gambul",
         "logged_at": "2026-12-15T04:44:51",
@@ -203,6 +187,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 305
+      },
+      {
+        "symbol": "DISNEY",
+        "logged_at": "2026-12-15T06:56:30",
+        "net": -0.1641,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 306
+      },
+      {
+        "symbol": "SHELDON",
+        "logged_at": "2026-12-15T07:00:14",
+        "net": -0.1916,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 306
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49455259488"
