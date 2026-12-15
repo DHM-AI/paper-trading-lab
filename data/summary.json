@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:12:41Z",
+  "generated_at": "2026-12-15T20:34:35Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,41 +113,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-15T14:59:56",
     "last_run_ended": "2026-12-15T14:59:28",
-    "seen": 1593,
+    "seen": 1603,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 148,
+        "trades": 149,
         "wins": 67,
-        "losses": 81,
-        "mean_net_pct": 4.2359,
-        "equity_usd": 112.0129,
-        "net_pct": 12.0129,
+        "losses": 82,
+        "mean_net_pct": 3.937,
+        "equity_usd": 111.1101,
+        "net_pct": 11.1101,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 15,
+        "trades": 16,
         "wins": 10,
-        "losses": 5,
-        "mean_net_pct": 20.202,
-        "equity_usd": 106.1676,
-        "net_pct": 6.1676,
+        "losses": 6,
+        "mean_net_pct": 16.4206,
+        "equity_usd": 105.3119,
+        "net_pct": 5.3119,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Keep",
-        "logged_at": "2026-12-15T18:19:03",
-        "net": -0.5472,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
       {
         "symbol": "kEEPit",
         "logged_at": "2026-12-15T18:31:25",
@@ -203,6 +195,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 309
+      },
+      {
+        "symbol": "EVE42",
+        "logged_at": "2026-12-15T20:27:40",
+        "net": -0.403,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 310
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49569912978"

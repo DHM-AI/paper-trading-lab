@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-15T20:12:41Z UTC.
+Generated 2026-12-15T20:34:35Z UTC.
 
 ## Corki
 
@@ -34,17 +34,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-15T14:59:56, ended 2026-12-15T14:59:28. Seen mints 1593. Open holds 0.
+Last run started 2026-12-15T14:59:56, ended 2026-12-15T14:59:28. Seen mints 1603. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49569912978
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 148 | 67 | 81 | +4.24% | $112.01 | +12.01% | 0 |
-| B | 15 | 10 | 5 | +20.20% | $106.17 | +6.17% | 0 |
+| A | 149 | 67 | 82 | +3.94% | $111.11 | +11.11% | 0 |
+| B | 16 | 10 | 6 | +16.42% | $105.31 | +5.31% | 0 |
 
 Recent exits:
 
+- 2026-12-15T20:27:40 EVE42 arm B net -40.30%
 - 2026-12-15T19:47:55 twompt arm A net -15.33%
 - 2026-12-15T19:44:08 EPOCH arm A net -15.38%
 - 2026-12-15T19:38:59 ERB arm A net -11.79%
@@ -52,6 +53,5 @@ Recent exits:
 - 2026-12-15T19:02:30 ZAZU arm A net +69.12%
 - 2026-12-15T19:01:28 Clanker arm A net -23.65%
 - 2026-12-15T18:31:25 kEEPit arm A net +24.31%
-- 2026-12-15T18:19:03 Keep arm A net -54.72%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.
