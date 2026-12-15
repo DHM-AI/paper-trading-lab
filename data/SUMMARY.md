@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-15T02:47:18Z UTC.
+Generated 2026-12-15T03:10:08Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $40.95 from $80.00 (-48.81%). Closed 97 (wins 5, losses 92), open 0. Realized PnL $-39.05. Fees $4.49.
+Combined equity $40.86 from $80.00 (-48.93%). Closed 98 (wins 5, losses 93), open 0. Realized PnL $-39.14. Fees $4.54.
 
 Last run started 2026-12-14T21:58:10Z, ended n/a.
 
@@ -16,11 +16,12 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/494
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dec12 | $40.00 | $1.40 | -96.51% | 92 | 4 | 88 | 0 |
+| dec12 | $40.00 | $1.30 | -96.76% | 93 | 4 | 89 | 0 |
 | nov5 | $40.00 | $39.56 | -1.10% | 5 | 1 | 4 | 0 |
 
 Recent closes:
 
+- 2026-12-15T02:55:43Z dec12 X / SOL pnl $-0.10 (-18.76%) stop -14% hit (-14.5%)
 - 2026-12-15T02:38:54Z dec12 dimension9 / SOL pnl $-0.07 (-12.21%) time stop 20m
 - 2026-12-15T02:17:30Z dec12 Riley / SOL pnl $-0.11 (-18.71%) stop -14% hit (-14.9%)
 - 2026-12-15T02:15:05Z dec12 Coal / SOL pnl $-0.08 (-12.62%) time stop 20m
@@ -28,7 +29,6 @@ Recent closes:
 - 2026-12-15T01:31:56Z dec12 NVIDIA / SOL pnl $-0.08 (-12.33%) time stop 20m
 - 2026-12-15T01:10:20Z dec12 Pulse / SOL pnl $-0.27 (-34.84%) stop -14% hit (-32.0%)
 - 2026-12-15T00:59:33Z dec12 WUKONG / SOL pnl $-0.09 (-10.89%) time stop 20m
-- 2026-12-15T00:38:58Z dec12 coin / SOL pnl $-0.09 (-10.84%) time stop 20m
 
 ## Memecoin graduation
 
