@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-15T01:05:32Z UTC.
+Generated 2026-12-15T01:16:03Z UTC.
 
 ## Corki
 
@@ -38,17 +38,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-14T21:43:18, ended 2026-12-14T21:42:55. Seen mints 1366. Open holds 0.
+Last run started 2026-12-14T21:43:18, ended 2026-12-14T21:42:55. Seen mints 1374. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49400197703
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 92 | 40 | 52 | +5.30% | $109.24 | +9.24% | 0 |
+| A | 93 | 41 | 52 | +6.32% | $111.44 | +11.44% | 0 |
 | B | 9 | 7 | 2 | +35.66% | $106.55 | +6.55% | 0 |
 
 Recent exits:
 
+- 2026-12-15T01:02:36 BERD arm A net +100.52%
 - 2026-12-15T00:36:37 Crypto arm A net +54.21%
 - 2026-12-15T00:32:09 op arm A net -0.40%
 - 2026-12-15T00:03:25 Mmx arm A net +77.32%
@@ -56,6 +57,5 @@ Recent exits:
 - 2026-12-14T23:41:00 AI arm A net -1.45%
 - 2026-12-14T23:28:17 ◎ arm B net +75.74%
 - 2026-12-14T23:27:15 NANA arm A net +106.37%
-- 2026-12-14T23:24:10 views arm A net -1.44%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.

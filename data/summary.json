@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:05:32Z",
+  "generated_at": "2026-12-15T01:16:03Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T21:43:18",
     "last_run_ended": "2026-12-14T21:42:55",
-    "seen": 1366,
-    "open_trades": 0,
+    "seen": 1374,
+    "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 92,
-        "wins": 40,
+        "trades": 93,
+        "wins": 41,
         "losses": 52,
-        "mean_net_pct": 5.2973,
-        "equity_usd": 109.2426,
-        "net_pct": 9.2426,
+        "mean_net_pct": 6.3212,
+        "equity_usd": 111.4389,
+        "net_pct": 11.4389,
         "late_exits": 0
       },
       "B": {
@@ -148,14 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "views",
-        "logged_at": "2026-12-14T23:24:10",
-        "net": -0.0144,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
       {
         "symbol": "NANA",
         "logged_at": "2026-12-14T23:27:15",
@@ -208,6 +200,14 @@
         "symbol": "Crypto",
         "logged_at": "2026-12-15T00:36:37",
         "net": 0.5421,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
+      },
+      {
+        "symbol": "BERD",
+        "logged_at": "2026-12-15T01:02:36",
+        "net": 1.0052,
         "armB": false,
         "late_exit": false,
         "hold_s": 310
