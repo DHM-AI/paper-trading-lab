@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:36:43Z",
+  "generated_at": "2026-12-15T01:46:30Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T21:43:18",
     "last_run_ended": "2026-12-14T21:42:55",
-    "seen": 1374,
-    "open_trades": 1,
+    "seen": 1380,
+    "open_trades": 2,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 93,
-        "wins": 41,
+        "trades": 95,
+        "wins": 43,
         "losses": 52,
-        "mean_net_pct": 6.3212,
-        "equity_usd": 111.4389,
-        "net_pct": 11.4389,
+        "mean_net_pct": 6.8863,
+        "equity_usd": 112.9221,
+        "net_pct": 12.9221,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "NANA",
-        "logged_at": "2026-12-14T23:27:15",
-        "net": 1.0637,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
-      {
-        "symbol": "\u25ce",
-        "logged_at": "2026-12-14T23:28:17",
-        "net": 0.7574,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 309
-      },
       {
         "symbol": "AI",
         "logged_at": "2026-12-14T23:41:00",
@@ -211,6 +195,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 310
+      },
+      {
+        "symbol": "SwingVerse",
+        "logged_at": "2026-12-15T01:18:29",
+        "net": 0.3568,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "Riley",
+        "logged_at": "2026-12-15T01:39:28",
+        "net": 0.3065,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49400197703"
