@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-15T13:50:36Z UTC.
+Generated 2026-12-15T14:16:46Z UTC.
 
 ## Corki
 
@@ -34,17 +34,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-15T09:14:24, ended 2026-12-15T09:13:49. Seen mints 1522. Open holds 0.
+Last run started 2026-12-15T09:14:24, ended 2026-12-15T09:13:49. Seen mints 1526. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49505450576
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 123 | 57 | 66 | +5.82% | $114.11 | +14.11% | 0 |
+| A | 124 | 58 | 66 | +6.58% | $116.39 | +16.39% | 0 |
 | B | 13 | 9 | 4 | +23.91% | $106.33 | +6.33% | 0 |
 
 Recent exits:
 
+- 2026-12-15T13:54:38 BITCAT arm A net +100.02%
 - 2026-12-15T12:59:30 KESTREL arm B net +15.96%
 - 2026-12-15T11:58:19 BRIEFED arm A net -9.42%
 - 2026-12-15T10:33:41 Pool arm A net -66.55%
@@ -52,6 +53,5 @@ Recent exits:
 - 2026-12-15T09:53:23 EIDEN arm A net +16.58%
 - 2026-12-15T09:12:48 SNOWHEEL arm A net -45.69%
 - 2026-12-15T08:37:15 スイ arm A net -93.44%
-- 2026-12-15T08:05:29 RUNEBALL arm A net -26.88%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.
