@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:22:58Z",
+  "generated_at": "2026-12-15T21:46:26Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-15T20:45:34",
     "last_run_ended": "2026-12-15T20:44:58",
-    "seen": 1618,
-    "open_trades": 0,
+    "seen": 1624,
+    "open_trades": 2,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 153,
-        "wins": 68,
-        "losses": 85,
-        "mean_net_pct": 7.0328,
-        "equity_usd": 121.6458,
-        "net_pct": 21.6458,
+        "trades": 155,
+        "wins": 69,
+        "losses": 86,
+        "mean_net_pct": 6.6731,
+        "equity_usd": 120.6065,
+        "net_pct": 20.6065,
         "late_exits": 0
       },
       "B": {
@@ -140,22 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "ERB",
-        "logged_at": "2026-12-15T19:38:59",
-        "net": -0.1179,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 318
-      },
-      {
-        "symbol": "EPOCH",
-        "logged_at": "2026-12-15T19:44:08",
-        "net": -0.1538,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
       {
         "symbol": "twompt",
         "logged_at": "2026-12-15T19:47:55",
@@ -201,6 +185,22 @@
         "logged_at": "2026-12-15T21:12:09",
         "net": 6.1897,
         "armB": true,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "ODALL",
+        "logged_at": "2026-12-15T21:24:06",
+        "net": -0.9558,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "\u2205",
+        "logged_at": "2026-12-15T21:32:27",
+        "net": 0.5389,
+        "armB": false,
         "late_exit": false,
         "hold_s": 313
       }

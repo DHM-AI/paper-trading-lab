@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-15T21:22:58Z UTC.
+Generated 2026-12-15T21:46:26Z UTC.
 
 ## Corki
 
@@ -34,24 +34,24 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-15T20:45:34, ended 2026-12-15T20:44:58. Seen mints 1618. Open holds 0.
+Last run started 2026-12-15T20:45:34, ended 2026-12-15T20:44:58. Seen mints 1624. Open holds 2.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49643217572
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 153 | 68 | 85 | +7.03% | $121.65 | +21.65% | 0 |
+| A | 155 | 69 | 86 | +6.67% | $120.61 | +20.61% | 0 |
 | B | 19 | 11 | 8 | +40.49% | $115.70 | +15.70% | 0 |
 
 Recent exits:
 
+- 2026-12-15T21:32:27 ∅ arm A net +53.89%
+- 2026-12-15T21:24:06 ODALL arm A net -95.58%
 - 2026-12-15T21:12:09 ODALL arm B net +618.97%
 - 2026-12-15T21:09:02 MIND arm B net -14.35%
 - 2026-12-15T21:04:10 ODALL arm B net -97.95%
 - 2026-12-15T21:03:49 JokeBear arm A net -17.27%
 - 2026-12-15T20:27:40 EVE42 arm B net -40.30%
 - 2026-12-15T19:47:55 twompt arm A net -15.33%
-- 2026-12-15T19:44:08 EPOCH arm A net -15.38%
-- 2026-12-15T19:38:59 ERB arm A net -11.79%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.
