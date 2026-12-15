@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-15T15:31:53Z UTC.
+Generated 2026-12-15T16:00:59Z UTC.
 
 ## Corki
 
@@ -34,24 +34,24 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-15T14:59:56, ended 2026-12-15T14:59:28. Seen mints 1541. Open holds 1.
+Last run started 2026-12-15T14:59:56, ended 2026-12-15T14:59:28. Seen mints 1547. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49569912978
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 131 | 61 | 70 | +6.04% | $115.82 | +15.82% | 0 |
+| A | 133 | 63 | 70 | +6.20% | $116.58 | +16.58% | 0 |
 | B | 15 | 10 | 5 | +20.20% | $106.17 | +6.17% | 0 |
 
 Recent exits:
 
+- 2026-12-15T15:46:03 Up arm A net +29.31%
+- 2026-12-15T15:30:54 ORDISOL arm A net +3.47%
 - 2026-12-15T15:26:36 BITCAT arm B net +3.99%
 - 2026-12-15T15:26:16 Web4 arm A net +43.95%
 - 2026-12-15T15:21:05 PUMPC arm A net -5.44%
 - 2026-12-15T15:19:42 Looksmaxing arm A net -18.79%
 - 2026-12-15T15:16:57 TOMMY arm A net -36.97%
 - 2026-12-15T15:15:14 F2F arm B net -11.74%
-- 2026-12-15T14:35:52 ORIGAMI arm A net +0.99%
-- 2026-12-15T13:54:38 BITCAT arm A net +100.02%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:31:53Z",
+  "generated_at": "2026-12-15T16:00:59Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-15T14:59:56",
     "last_run_ended": "2026-12-15T14:59:28",
-    "seen": 1541,
-    "open_trades": 1,
+    "seen": 1547,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 131,
-        "wins": 61,
+        "trades": 133,
+        "wins": 63,
         "losses": 70,
-        "mean_net_pct": 6.0418,
-        "equity_usd": 115.8238,
-        "net_pct": 15.8238,
+        "mean_net_pct": 6.1974,
+        "equity_usd": 116.5836,
+        "net_pct": 16.5836,
         "late_exits": 0
       },
       "B": {
@@ -140,22 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "BITCAT",
-        "logged_at": "2026-12-15T13:54:38",
-        "net": 1.0002,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 301
-      },
-      {
-        "symbol": "ORIGAMI",
-        "logged_at": "2026-12-15T14:35:52",
-        "net": 0.0099,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 301
-      },
       {
         "symbol": "F2F",
         "logged_at": "2026-12-15T15:15:14",
@@ -203,6 +187,22 @@
         "armB": true,
         "late_exit": false,
         "hold_s": 310
+      },
+      {
+        "symbol": "ORDISOL",
+        "logged_at": "2026-12-15T15:30:54",
+        "net": 0.0347,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 320
+      },
+      {
+        "symbol": "Up",
+        "logged_at": "2026-12-15T15:46:03",
+        "net": 0.2931,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49569912978"
