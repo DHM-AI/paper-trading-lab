@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-15T00:15:16Z UTC.
+Generated 2026-12-15T00:34:10Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $41.84 from $80.00 (-47.70%). Closed 88 (wins 5, losses 83), open 1. Realized PnL $-38.07. Fees $4.09.
+Combined equity $41.75 from $80.00 (-47.81%). Closed 89 (wins 5, losses 84), open 1. Realized PnL $-38.16. Fees $4.13.
 
 Last run started 2026-12-14T21:58:10Z, ended n/a.
 
@@ -16,15 +16,16 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/494
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dec12 | $40.00 | $2.28 | -94.30% | 83 | 4 | 79 | 1 |
+| dec12 | $40.00 | $2.19 | -94.53% | 84 | 4 | 80 | 1 |
 | nov5 | $40.00 | $39.56 | -1.10% | 5 | 1 | 4 | 0 |
 
 Open paper positions:
 
-- 2026-12-14T23:56:23Z dec12 Leu / SOL size $0.89
+- 2026-12-15T00:17:44Z dec12 coin / SOL size $0.86
 
 Recent closes:
 
+- 2026-12-15T00:17:17Z dec12 Leu / SOL pnl $-0.09 (-10.47%) time stop 20m
 - 2026-12-14T23:55:42Z dec12 0 / SOL pnl $-0.09 (-9.73%) time stop 20m
 - 2026-12-14T23:34:16Z dec12 fomo / SOL pnl $-0.09 (-9.73%) time stop 20m
 - 2026-12-14T23:12:45Z dec12 homo / SOL pnl $-0.10 (-9.91%) time stop 20m
@@ -32,7 +33,6 @@ Recent closes:
 - 2026-12-14T22:29:28Z dec12 homo / SOL pnl $-0.11 (-10.17%) time stop 20m
 - 2026-12-14T22:07:53Z dec12 SI / SOL pnl $-0.33 (-27.28%) stop -14% hit (-25.4%)
 - 2026-12-14T22:03:07Z dec12 LOOP / SOL pnl $-0.13 (-9.90%) time stop 20m
-- 2026-12-14T21:42:38Z dec12 Idéfix / SOL pnl $-0.12 (-9.11%) time stop 20m
 
 ## Memecoin graduation
 
