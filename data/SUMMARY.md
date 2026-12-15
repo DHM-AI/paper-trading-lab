@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-15T00:03:02Z UTC.
+Generated 2026-12-15T00:15:16Z UTC.
 
 ## Corki
 
@@ -38,24 +38,24 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-14T21:43:18, ended 2026-12-14T21:42:55. Seen mints 1346. Open holds 0.
+Last run started 2026-12-14T21:43:18, ended 2026-12-14T21:42:55. Seen mints 1361. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49400197703
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 88 | 38 | 50 | +4.50% | $107.29 | +7.29% | 0 |
+| A | 90 | 39 | 51 | +4.82% | $108.08 | +8.08% | 0 |
 | B | 9 | 7 | 2 | +35.66% | $106.55 | +6.55% | 0 |
 
 Recent exits:
 
+- 2026-12-15T00:03:25 Mmx arm A net +77.32%
+- 2026-12-14T23:54:29 AVENGERSCOIN arm A net -39.86%
 - 2026-12-14T23:41:00 AI arm A net -1.45%
 - 2026-12-14T23:28:17 ◎ arm B net +75.74%
 - 2026-12-14T23:27:15 NANA arm A net +106.37%
 - 2026-12-14T23:24:10 views arm A net -1.44%
 - 2026-12-14T22:41:15 Hamsey arm A net -47.98%
 - 2026-12-14T22:36:25 HamX arm A net -31.78%
-- 2026-12-14T22:21:17 HamX arm A net +25.27%
-- 2026-12-14T22:09:11 HAMX arm A net +125.42%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.

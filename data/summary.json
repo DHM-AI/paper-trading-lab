@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:03:02Z",
+  "generated_at": "2026-12-15T00:15:16Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T21:43:18",
     "last_run_ended": "2026-12-14T21:42:55",
-    "seen": 1346,
+    "seen": 1361,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 88,
-        "wins": 38,
-        "losses": 50,
-        "mean_net_pct": 4.5009,
-        "equity_usd": 107.289,
-        "net_pct": 7.289,
+        "trades": 90,
+        "wins": 39,
+        "losses": 51,
+        "mean_net_pct": 4.8171,
+        "equity_usd": 108.0796,
+        "net_pct": 8.0796,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "HAMX",
-        "logged_at": "2026-12-14T22:09:11",
-        "net": 1.2542,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
-      {
-        "symbol": "HamX",
-        "logged_at": "2026-12-14T22:21:17",
-        "net": 0.2527,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
       {
         "symbol": "HamX",
         "logged_at": "2026-12-14T22:36:25",
@@ -208,6 +192,22 @@
         "symbol": "AI",
         "logged_at": "2026-12-14T23:41:00",
         "net": -0.0145,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "AVENGERSCOIN",
+        "logged_at": "2026-12-14T23:54:29",
+        "net": -0.3986,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "Mmx",
+        "logged_at": "2026-12-15T00:03:25",
+        "net": 0.7732,
         "armB": false,
         "late_exit": false,
         "hold_s": 309
