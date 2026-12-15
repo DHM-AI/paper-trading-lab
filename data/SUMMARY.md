@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-15T23:27:52Z UTC.
+Generated 2026-12-15T23:48:05Z UTC.
 
 ## Corki
 
@@ -34,24 +34,24 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-15T20:45:34, ended 2026-12-15T20:44:58. Seen mints 1654. Open holds 1.
+Last run started 2026-12-15T20:45:34, ended 2026-12-15T20:44:58. Seen mints 1662. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49643217572
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 169 | 74 | 95 | +5.52% | $118.09 | +18.09% | 0 |
+| A | 173 | 77 | 96 | +6.57% | $122.91 | +22.91% | 0 |
 | B | 20 | 11 | 9 | +36.41% | $114.74 | +14.74% | 0 |
 
 Recent exits:
 
+- 2026-12-15T23:42:00 PAWS arm A net +2.82%
+- 2026-12-15T23:34:21 COOPER arm A net +135.96%
+- 2026-12-15T23:29:07 CAKE arm A net -38.83%
+- 2026-12-15T23:19:20 PARTY arm A net +102.94%
 - 2026-12-15T23:16:44 Bella arm B net -41.20%
 - 2026-12-15T23:05:36 BAGWORK arm A net -32.15%
 - 2026-12-15T22:44:08 Flipside arm A net +11.49%
 - 2026-12-15T22:33:00 Meeko arm A net -44.34%
-- 2026-12-15T22:32:18 Meeko arm A net -11.76%
-- 2026-12-15T22:31:57 Pigger arm A net -6.30%
-- 2026-12-15T22:28:49 launchoor arm A net -75.27%
-- 2026-12-15T22:21:09 fork arm A net +64.50%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.
