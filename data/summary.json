@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T02:07:53Z",
+  "generated_at": "2026-12-15T02:16:53Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-14T21:43:18",
     "last_run_ended": "2026-12-14T21:42:55",
-    "seen": 1380,
-    "open_trades": 2,
+    "seen": 1385,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 95,
-        "wins": 43,
-        "losses": 52,
-        "mean_net_pct": 6.8863,
-        "equity_usd": 112.9221,
-        "net_pct": 12.9221,
+        "trades": 98,
+        "wins": 44,
+        "losses": 54,
+        "mean_net_pct": 7.2638,
+        "equity_usd": 114.142,
+        "net_pct": 14.142,
         "late_exits": 0
       },
       "B": {
@@ -148,30 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "AI",
-        "logged_at": "2026-12-14T23:41:00",
-        "net": -0.0145,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
-      {
-        "symbol": "AVENGERSCOIN",
-        "logged_at": "2026-12-14T23:54:29",
-        "net": -0.3986,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
-      {
-        "symbol": "Mmx",
-        "logged_at": "2026-12-15T00:03:25",
-        "net": 0.7732,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
       {
         "symbol": "op",
         "logged_at": "2026-12-15T00:32:09",
@@ -208,6 +184,30 @@
         "symbol": "Riley",
         "logged_at": "2026-12-15T01:39:28",
         "net": 0.3065,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "X",
+        "logged_at": "2026-12-15T01:50:18",
+        "net": 1.7883,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 320
+      },
+      {
+        "symbol": "Luci",
+        "logged_at": "2026-12-15T01:50:59",
+        "net": -0.7774,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 320
+      },
+      {
+        "symbol": "X",
+        "logged_at": "2026-12-15T01:56:49",
+        "net": -0.4344,
         "armB": false,
         "late_exit": false,
         "hold_s": 309
