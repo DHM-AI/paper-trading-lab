@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-15T06:24:44Z UTC.
+Generated 2026-12-15T06:31:01Z UTC.
 
 ## Corki
 
@@ -34,17 +34,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-15T03:28:42, ended 2026-12-15T03:28:21. Seen mints 1444. Open holds 0.
+Last run started 2026-12-15T03:28:42, ended 2026-12-15T03:28:21. Seen mints 1457. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49455259488
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 110 | 52 | 58 | +8.07% | $118.16 | +18.16% | 0 |
+| A | 111 | 53 | 58 | +8.15% | $118.56 | +18.56% | 0 |
 | B | 10 | 8 | 2 | +32.99% | $106.74 | +6.74% | 0 |
 
 Recent exits:
 
+- 2026-12-15T06:29:58 claude arm A net +16.98%
 - 2026-12-15T05:54:48 Jesus arm A net +18.24%
 - 2026-12-15T05:18:18 shelvicular arm A net -49.07%
 - 2026-12-15T05:13:12 DEFIB arm A net +10.47%
@@ -52,6 +53,5 @@ Recent exits:
 - 2026-12-15T04:44:51 gambul arm A net +21.98%
 - 2026-12-15T04:02:57 Estela arm A net -26.58%
 - 2026-12-15T03:38:24 Nova arm A net -9.58%
-- 2026-12-15T03:37:02 DOLLAR arm A net +89.20%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.

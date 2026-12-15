@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:24:44Z",
+  "generated_at": "2026-12-15T06:31:01Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-15T03:28:42",
     "last_run_ended": "2026-12-15T03:28:21",
-    "seen": 1444,
+    "seen": 1457,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 110,
-        "wins": 52,
+        "trades": 111,
+        "wins": 53,
         "losses": 58,
-        "mean_net_pct": 8.0695,
-        "equity_usd": 118.1572,
-        "net_pct": 18.1572,
+        "mean_net_pct": 8.1498,
+        "equity_usd": 118.5585,
+        "net_pct": 18.5585,
         "late_exits": 0
       },
       "B": {
@@ -140,14 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "DOLLAR",
-        "logged_at": "2026-12-15T03:37:02",
-        "net": 0.892,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
       {
         "symbol": "Nova",
         "logged_at": "2026-12-15T03:38:24",
@@ -203,6 +195,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 306
+      },
+      {
+        "symbol": "claude",
+        "logged_at": "2026-12-15T06:29:58",
+        "net": 0.1698,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49455259488"
