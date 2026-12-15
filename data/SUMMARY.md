@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-15T22:47:06Z UTC.
+Generated 2026-12-15T22:56:45Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $40.05 from $80.00 (-49.94%). Closed 102 (wins 6, losses 96), open 0. Realized PnL $-39.95. Fees $4.72.
+Combined equity $39.99 from $80.00 (-50.01%). Closed 102 (wins 6, losses 96), open 1. Realized PnL $-39.95. Fees $4.72.
 
 Last run started 2026-12-15T21:22:52Z, ended n/a.
 
@@ -17,7 +17,11 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/496
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | dec12 | $40.00 | $1.30 | -96.76% | 93 | 4 | 89 | 0 |
-| nov5 | $40.00 | $38.75 | -3.13% | 9 | 2 | 7 | 0 |
+| nov5 | $40.00 | $38.69 | -3.27% | 9 | 2 | 7 | 1 |
+
+Open paper positions:
+
+- 2026-12-15T22:54:18Z nov5 Anthropig / SOL size $1.55
 
 Recent closes:
 
