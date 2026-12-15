@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:34:24Z",
+  "generated_at": "2026-12-15T17:01:42Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-15T14:59:56",
     "last_run_ended": "2026-12-15T14:59:28",
-    "seen": 1550,
+    "seen": 1552,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 135,
-        "wins": 63,
+        "trades": 136,
+        "wins": 64,
         "losses": 72,
-        "mean_net_pct": 5.2189,
-        "equity_usd": 113.8063,
-        "net_pct": 13.8063,
+        "mean_net_pct": 5.3323,
+        "equity_usd": 114.2761,
+        "net_pct": 14.2761,
         "late_exits": 0
       },
       "B": {
@@ -140,14 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Looksmaxing",
-        "logged_at": "2026-12-15T15:19:42",
-        "net": -0.1879,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
       {
         "symbol": "PUMPC",
         "logged_at": "2026-12-15T15:21:05",
@@ -200,6 +192,14 @@
         "symbol": "\u30ab\u30f3\u30b8",
         "logged_at": "2026-12-15T16:20:38",
         "net": -0.3549,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "EGG",
+        "logged_at": "2026-12-15T16:40:58",
+        "net": 0.2064,
         "armB": false,
         "late_exit": false,
         "hold_s": 309
