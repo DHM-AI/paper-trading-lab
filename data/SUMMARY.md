@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-15T00:45:44Z UTC.
+Generated 2026-12-15T01:05:32Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $41.75 from $80.00 (-47.81%). Closed 89 (wins 5, losses 84), open 1. Realized PnL $-38.16. Fees $4.13.
+Combined equity $41.56 from $80.00 (-48.05%). Closed 91 (wins 5, losses 86), open 1. Realized PnL $-38.34. Fees $4.22.
 
 Last run started 2026-12-14T21:58:10Z, ended n/a.
 
@@ -16,23 +16,23 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/494
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| dec12 | $40.00 | $2.19 | -94.53% | 84 | 4 | 80 | 1 |
+| dec12 | $40.00 | $2.00 | -95.00% | 86 | 4 | 82 | 1 |
 | nov5 | $40.00 | $39.56 | -1.10% | 5 | 1 | 4 | 0 |
 
 Open paper positions:
 
-- 2026-12-15T00:17:44Z dec12 coin / SOL size $0.86
+- 2026-12-15T01:00:00Z dec12 Pulse / SOL size $0.79
 
 Recent closes:
 
+- 2026-12-15T00:59:33Z dec12 WUKONG / SOL pnl $-0.09 (-10.89%) time stop 20m
+- 2026-12-15T00:38:58Z dec12 coin / SOL pnl $-0.09 (-10.84%) time stop 20m
 - 2026-12-15T00:17:17Z dec12 Leu / SOL pnl $-0.09 (-10.47%) time stop 20m
 - 2026-12-14T23:55:42Z dec12 0 / SOL pnl $-0.09 (-9.73%) time stop 20m
 - 2026-12-14T23:34:16Z dec12 fomo / SOL pnl $-0.09 (-9.73%) time stop 20m
 - 2026-12-14T23:12:45Z dec12 homo / SOL pnl $-0.10 (-9.91%) time stop 20m
 - 2026-12-14T22:51:05Z dec12 homo / SOL pnl $-0.15 (-13.96%) time stop 20m
 - 2026-12-14T22:29:28Z dec12 homo / SOL pnl $-0.11 (-10.17%) time stop 20m
-- 2026-12-14T22:07:53Z dec12 SI / SOL pnl $-0.33 (-27.28%) stop -14% hit (-25.4%)
-- 2026-12-14T22:03:07Z dec12 LOOP / SOL pnl $-0.13 (-9.90%) time stop 20m
 
 ## Memecoin graduation
 
