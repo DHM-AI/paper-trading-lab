@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:56:45Z",
+  "generated_at": "2026-12-15T23:17:34Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,49 +121,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-15T20:45:34",
     "last_run_ended": "2026-12-15T20:44:58",
-    "seen": 1646,
-    "open_trades": 0,
+    "seen": 1654,
+    "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 167,
+        "trades": 169,
         "wins": 74,
-        "losses": 93,
-        "mean_net_pct": 6.0253,
-        "equity_usd": 119.8418,
-        "net_pct": 19.8418,
+        "losses": 95,
+        "mean_net_pct": 5.5199,
+        "equity_usd": 118.0901,
+        "net_pct": 18.0901,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 19,
+        "trades": 20,
         "wins": 11,
-        "losses": 8,
-        "mean_net_pct": 40.4947,
-        "equity_usd": 115.6974,
-        "net_pct": 15.6974,
+        "losses": 9,
+        "mean_net_pct": 36.41,
+        "equity_usd": 114.7441,
+        "net_pct": 14.7441,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "PIXEL",
-        "logged_at": "2026-12-15T22:07:42",
-        "net": -0.3699,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
-      {
-        "symbol": "ALBERT",
-        "logged_at": "2026-12-15T22:17:19",
-        "net": 1.0345,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
       {
         "symbol": "fork",
         "logged_at": "2026-12-15T22:21:09",
@@ -209,6 +193,22 @@
         "logged_at": "2026-12-15T22:44:08",
         "net": 0.1149,
         "armB": false,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "BAGWORK",
+        "logged_at": "2026-12-15T23:05:36",
+        "net": -0.3215,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "Bella",
+        "logged_at": "2026-12-15T23:16:44",
+        "net": -0.412,
+        "armB": true,
         "late_exit": false,
         "hold_s": 313
       }
