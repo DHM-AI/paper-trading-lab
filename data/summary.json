@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:51:11Z",
+  "generated_at": "2026-12-15T04:59:56Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-15T03:28:42",
     "last_run_ended": "2026-12-15T03:28:21",
-    "seen": 1424,
+    "seen": 1430,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 105,
-        "wins": 48,
+        "trades": 106,
+        "wins": 49,
         "losses": 57,
-        "mean_net_pct": 8.0154,
-        "equity_usd": 117.0869,
-        "net_pct": 17.0869,
+        "mean_net_pct": 8.1472,
+        "equity_usd": 117.6016,
+        "net_pct": 17.6016,
         "late_exits": 0
       },
       "B": {
@@ -140,14 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "X",
-        "logged_at": "2026-12-15T01:56:49",
-        "net": -0.4344,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
       {
         "symbol": "LUCI",
         "logged_at": "2026-12-15T02:28:36",
@@ -203,6 +195,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 312
+      },
+      {
+        "symbol": "gambul",
+        "logged_at": "2026-12-15T04:44:51",
+        "net": 0.2198,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 306
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49455259488"
