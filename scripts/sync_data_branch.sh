@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Restore or publish paper state on the orphan `data` branch.
 # Usage: sync_data_branch.sh restore
-#        sync_data_branch.sh commit corki|memecoin|all
+#        sync_data_branch.sh commit corki|memecoin|trend|carry|predmarket|all
 set -euo pipefail
 
 ROOT=$(git rev-parse --show-toplevel)
@@ -95,7 +95,7 @@ prepare_worktree() {
 
 overlay() {
   local bot="$1"
-  mkdir -p "$WT/data/corki" "$WT/data/memecoin"
+  mkdir -p "$WT/data/corki" "$WT/data/memecoin" "$WT/data/trend" "$WT/data/carry" "$WT/data/predmarket"
   if [ "$bot" = "corki" ] || [ "$bot" = "all" ]; then
     if [ -f "$ROOT/bots/corki/data/paper.db" ]; then
       backup_sqlite "$ROOT/bots/corki/data/paper.db" "$WT/data/corki/paper.db"
@@ -108,6 +108,24 @@ overlay() {
     copy_file "$ROOT/bots/memecoin_graduation/data/seen.json" "$WT/data/memecoin/seen.json"
     copy_file "$ROOT/bots/memecoin_graduation/data/bot.log" "$WT/data/memecoin/bot.log"
   fi
+  if [ "$bot" = "trend" ] || [ "$bot" = "all" ]; then
+    copy_file "$ROOT/bots/trend/data/backtest.json" "$WT/data/trend/backtest.json"
+    copy_file "$ROOT/bots/trend/data/state.json" "$WT/data/trend/state.json"
+    copy_file "$ROOT/bots/trend/data/equity.jsonl" "$WT/data/trend/equity.jsonl"
+    copy_file "$ROOT/bots/trend/data/bot.log" "$WT/data/trend/bot.log"
+  fi
+  if [ "$bot" = "carry" ] || [ "$bot" = "all" ]; then
+    copy_file "$ROOT/bots/carry/data/funding.json" "$WT/data/carry/funding.json"
+    copy_file "$ROOT/bots/carry/data/result.json" "$WT/data/carry/result.json"
+    copy_file "$ROOT/bots/carry/data/bot.log" "$WT/data/carry/bot.log"
+  fi
+  if [ "$bot" = "predmarket" ] || [ "$bot" = "all" ]; then
+    copy_file "$ROOT/bots/predmarket/data/snapshots.jsonl" "$WT/data/predmarket/snapshots.jsonl"
+    copy_file "$ROOT/bots/predmarket/data/resolutions.jsonl" "$WT/data/predmarket/resolutions.jsonl"
+    copy_file "$ROOT/bots/predmarket/data/rules.json" "$WT/data/predmarket/rules.json"
+    copy_file "$ROOT/bots/predmarket/data/state.json" "$WT/data/predmarket/state.json"
+    copy_file "$ROOT/bots/predmarket/data/bot.log" "$WT/data/predmarket/bot.log"
+  fi
 }
 
 write_summary() {
@@ -117,12 +135,18 @@ write_summary() {
     --corki-config "$ROOT/bots/corki/config.json" \
     --memecoin-log "$WT/data/memecoin/live_paper_log.jsonl" \
     --memecoin-seen "$WT/data/memecoin/seen.json" \
+    --trend-backtest "$WT/data/trend/backtest.json" \
+    --trend-state "$WT/data/trend/state.json" \
+    --carry-result "$WT/data/carry/result.json" \
+    --pred-rules "$WT/data/predmarket/rules.json" \
+    --pred-state "$WT/data/predmarket/state.json" \
     --out-dir "$WT/data" \
     --bot "$bot"
 }
 
 cmd_restore() {
-  mkdir -p "$ROOT/bots/corki/data" "$ROOT/bots/memecoin_graduation/data"
+  mkdir -p "$ROOT/bots/corki/data" "$ROOT/bots/memecoin_graduation/data" \
+    "$ROOT/bots/trend/data" "$ROOT/bots/carry/data" "$ROOT/bots/predmarket/data"
   if ! prepare_worktree; then
     echo "no data branch yet; starting from empty paper state"
     return 0
@@ -132,14 +156,26 @@ cmd_restore() {
   copy_file "$WT/data/memecoin/live_paper_log.jsonl" "$ROOT/bots/memecoin_graduation/data/live_paper_log.jsonl"
   copy_file "$WT/data/memecoin/seen.json" "$ROOT/bots/memecoin_graduation/data/seen.json"
   copy_file "$WT/data/memecoin/bot.log" "$ROOT/bots/memecoin_graduation/data/bot.log"
+  copy_file "$WT/data/trend/backtest.json" "$ROOT/bots/trend/data/backtest.json"
+  copy_file "$WT/data/trend/state.json" "$ROOT/bots/trend/data/state.json"
+  copy_file "$WT/data/trend/equity.jsonl" "$ROOT/bots/trend/data/equity.jsonl"
+  copy_file "$WT/data/trend/bot.log" "$ROOT/bots/trend/data/bot.log"
+  copy_file "$WT/data/carry/funding.json" "$ROOT/bots/carry/data/funding.json"
+  copy_file "$WT/data/carry/result.json" "$ROOT/bots/carry/data/result.json"
+  copy_file "$WT/data/carry/bot.log" "$ROOT/bots/carry/data/bot.log"
+  copy_file "$WT/data/predmarket/snapshots.jsonl" "$ROOT/bots/predmarket/data/snapshots.jsonl"
+  copy_file "$WT/data/predmarket/resolutions.jsonl" "$ROOT/bots/predmarket/data/resolutions.jsonl"
+  copy_file "$WT/data/predmarket/rules.json" "$ROOT/bots/predmarket/data/rules.json"
+  copy_file "$WT/data/predmarket/state.json" "$ROOT/bots/predmarket/data/state.json"
+  copy_file "$WT/data/predmarket/bot.log" "$ROOT/bots/predmarket/data/bot.log"
   echo "restored paper state from ${REMOTE}/data"
 }
 
 cmd_commit() {
   local bot="$1" attempt msg
   case "$bot" in
-    corki|memecoin|all) ;;
-    *) echo "bot must be corki, memecoin, or all" >&2; return 2 ;;
+    corki|memecoin|trend|carry|predmarket|all) ;;
+    *) echo "bot must be corki, memecoin, trend, carry, predmarket, or all" >&2; return 2 ;;
   esac
   if [ -n "${GITHUB_ACTIONS:-}" ]; then
     sleep $((RANDOM % 10))
@@ -172,5 +208,5 @@ cmd_commit() {
 case "$MODE" in
   restore) cmd_restore ;;
   commit) cmd_commit "$BOT" ;;
-  *) echo "Usage: $0 restore|commit [corki|memecoin|all]" >&2; exit 2 ;;
+  *) echo "Usage: $0 restore|commit [corki|memecoin|trend|carry|predmarket|all]" >&2; exit 2 ;;
 esac

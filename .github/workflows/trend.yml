@@ -1,0 +1,60 @@
+name: Trend paper
+
+on:
+  schedule:
+    # Hourly, after minute 0. The book itself acts once per UTC day, after 00:05.
+    # Later hours the same day catch a missed 00:17 run. Minute 17, not 0.
+    - cron: "17 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/trend.yml"
+      - "bots/trend/**"
+      - "bots/paper_http.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trend-paper
+  cancel-in-progress: false
+
+jobs:
+  paper:
+    name: trend
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore paper state
+        run: bash scripts/sync_data_branch.sh restore
+
+      - name: Backtest and daily paper step
+        env:
+          CHECKPOINT_HOOK: bash ${{ github.workspace }}/scripts/sync_data_branch.sh commit trend
+          PYTHONUNBUFFERED: "1"
+        run: |
+          set -euo pipefail
+          mkdir -p bots/trend/data
+          touch bots/trend/data/bot.log
+          python3 -u bots/trend/backtest.py --out bots/trend/data/backtest.json 2>&1 | tee -a bots/trend/data/bot.log
+          python3 -u bots/trend/live_paper.py 2>&1 | tee -a bots/trend/data/bot.log
+
+      - name: Publish state
+        if: always()
+        run: |
+          set -euo pipefail
+          bash scripts/sync_data_branch.sh commit trend
+          git fetch origin data
+          git log -1 --format='%H %s' origin/data
