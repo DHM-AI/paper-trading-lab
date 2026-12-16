@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:14:23Z",
+  "generated_at": "2026-12-16T03:32:39Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-16T02:31:37",
     "last_run_ended": "2026-12-16T02:30:52",
-    "seen": 1709,
+    "seen": 1711,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 192,
-        "wins": 81,
+        "trades": 193,
+        "wins": 82,
         "losses": 111,
-        "mean_net_pct": 2.8558,
-        "equity_usd": 109.1781,
-        "net_pct": 9.1781,
+        "mean_net_pct": 2.8499,
+        "equity_usd": 109.2156,
+        "net_pct": 9.2156,
         "late_exits": 0
       },
       "B": {
@@ -140,14 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "RANKD",
-        "logged_at": "2026-12-16T01:47:54",
-        "net": 0.5987,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
       {
         "symbol": "Cryptillion",
         "logged_at": "2026-12-16T02:03:18",
@@ -203,6 +195,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 309
+      },
+      {
+        "symbol": "Matrioshka",
+        "logged_at": "2026-12-16T03:08:42",
+        "net": 0.0172,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49702239882"
