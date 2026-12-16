@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-16T02:31:11Z UTC.
+Generated 2026-12-16T02:31:43Z UTC.
 
 ## Corki
 
@@ -34,9 +34,9 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-15T20:45:34, ended 2026-12-16T02:30:52. Seen mints 1702. Open holds 0.
+Last run started 2026-12-16T02:31:37, ended 2026-12-16T02:30:52. Seen mints 1702. Open holds 0.
 
-Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49643217572
+Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49702239882
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
