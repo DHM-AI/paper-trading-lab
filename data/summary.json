@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T00:48:53Z",
+  "generated_at": "2026-12-16T01:01:37Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 39.8545,
-    "net_pct": -50.1819,
-    "closed_trades": 103,
+    "equity_usd": 39.7329,
+    "net_pct": -50.3339,
+    "closed_trades": 104,
     "wins": 6,
-    "losses": 97,
+    "losses": 98,
     "open_trades": 0,
-    "realized_pnl_usd": -40.1455,
-    "fees_usd": 4.7607,
+    "realized_pnl_usd": -40.2671,
+    "fees_usd": 4.8051,
     "last_run_started": "2026-12-15T21:22:52Z",
     "last_run_ended": null,
     "books": {
@@ -25,24 +25,32 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-16T00:30:22Z"
+        "equity_ts": "2026-12-16T01:01:28Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 38.5571,
-        "net_pct": -3.6073,
-        "closed_trades": 10,
+        "equity_usd": 38.4355,
+        "net_pct": -3.9113,
+        "closed_trades": 11,
         "wins": 2,
-        "losses": 8,
+        "losses": 9,
         "open_trades": 0,
-        "realized_pnl_usd": -1.4429,
-        "fees_usd": 0.4578,
-        "equity_ts": "2026-12-16T00:30:22Z"
+        "realized_pnl_usd": -1.5645,
+        "fees_usd": 0.5022,
+        "equity_ts": "2026-12-16T01:01:28Z"
       }
     },
     "open_positions": [],
     "recent_closes": [
+      {
+        "book": "nov5",
+        "name": "BitBalls / SOL",
+        "exit_ts": "2026-12-16T00:54:19Z",
+        "pnl_usd": -0.12163053381273539,
+        "pnl_pct": -7.886390899498003,
+        "exit_reason": "stop -6% hit (-6.4%)"
+      },
       {
         "book": "nov5",
         "name": "Anthropig / SOL",
@@ -98,14 +106,6 @@
         "pnl_usd": -0.06694292344008711,
         "pnl_pct": -12.206094580224317,
         "exit_reason": "time stop 20m"
-      },
-      {
-        "book": "dec12",
-        "name": "Riley / SOL",
-        "exit_ts": "2026-12-15T02:17:30Z",
-        "pnl_usd": -0.11032943836760431,
-        "pnl_pct": -18.705863704056096,
-        "exit_reason": "stop -14% hit (-14.9%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49650639053"
