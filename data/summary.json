@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:30:25Z",
+  "generated_at": "2026-12-16T00:48:53Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-15T20:45:34",
     "last_run_ended": "2026-12-15T20:44:58",
-    "seen": 1667,
+    "seen": 1675,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 176,
+        "trades": 178,
         "wins": 79,
-        "losses": 97,
-        "mean_net_pct": 6.5307,
-        "equity_usd": 123.2413,
-        "net_pct": 23.2413,
+        "losses": 99,
+        "mean_net_pct": 5.9894,
+        "equity_usd": 121.196,
+        "net_pct": 21.196,
         "late_exits": 0
       },
       "B": {
@@ -140,22 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Bella",
-        "logged_at": "2026-12-15T23:16:44",
-        "net": -0.412,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 313
-      },
-      {
-        "symbol": "PARTY",
-        "logged_at": "2026-12-15T23:19:20",
-        "net": 1.0294,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 302
-      },
       {
         "symbol": "CAKE",
         "logged_at": "2026-12-15T23:29:07",
@@ -200,6 +184,22 @@
         "symbol": "FAIR",
         "logged_at": "2026-12-16T00:14:14",
         "net": -0.0859,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "backrooms",
+        "logged_at": "2026-12-16T00:43:16",
+        "net": -0.5489,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "MEMEVIRUS",
+        "logged_at": "2026-12-16T00:43:37",
+        "net": -0.284,
         "armB": false,
         "late_exit": false,
         "hold_s": 313

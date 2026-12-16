@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-16T00:30:25Z UTC.
+Generated 2026-12-16T00:48:53Z UTC.
 
 ## Corki
 
@@ -34,24 +34,24 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-15T20:45:34, ended 2026-12-15T20:44:58. Seen mints 1667. Open holds 0.
+Last run started 2026-12-15T20:45:34, ended 2026-12-15T20:44:58. Seen mints 1675. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49643217572
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 176 | 79 | 97 | +6.53% | $123.24 | +23.24% | 0 |
+| A | 178 | 79 | 99 | +5.99% | $121.20 | +21.20% | 0 |
 | B | 21 | 12 | 9 | +35.04% | $114.92 | +14.92% | 0 |
 
 Recent exits:
 
+- 2026-12-16T00:43:37 MEMEVIRUS arm A net -28.40%
+- 2026-12-16T00:43:16 backrooms arm A net -54.89%
 - 2026-12-16T00:14:14 FAIR arm A net -8.59%
 - 2026-12-15T23:59:57 HI-001 arm A net +14.68%
 - 2026-12-15T23:49:31 Chudstool arm B net +7.55%
 - 2026-12-15T23:42:00 PAWS arm A net +2.82%
 - 2026-12-15T23:34:21 COOPER arm A net +135.96%
 - 2026-12-15T23:29:07 CAKE arm A net -38.83%
-- 2026-12-15T23:19:20 PARTY arm A net +102.94%
-- 2026-12-15T23:16:44 Bella arm B net -41.20%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.
