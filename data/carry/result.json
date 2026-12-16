@@ -1,0 +1,87 @@
+{
+  "paper_only": true,
+  "source": "okx",
+  "notional_usd": 100.0,
+  "fee_per_leg": 0.001,
+  "legs": 2,
+  "enter_annualized_above": 0.1,
+  "exit_annualized_below": 0.03,
+  "rule": "Long spot and short perp, $100 notional per coin, when the trailing 7-day realized funding annualized is above 10%. Exit below 3%. Positive funding is paid to the short. 0.1% per leg per side.",
+  "fallbacks_failed": [],
+  "start_usd": 300.0,
+  "equity_usd": 299.8734,
+  "pnl_usd": -0.1266,
+  "funding_usd": 0.2734,
+  "fees_usd": 0.4,
+  "trades": 2,
+  "events": 830,
+  "first_time": "2026-09-15T08:00:00Z",
+  "last_time": "2026-12-16T08:00:00Z",
+  "coins": {
+    "BTC": {
+      "events": 277,
+      "first_time": "2026-09-15T08:00:00Z",
+      "last_time": "2026-12-16T08:00:00Z",
+      "latest_rate": -9.3278118793e-06,
+      "interval_hours": 8.0,
+      "annualized_latest": -0.010214,
+      "annualized_7d": -0.002736,
+      "in_position": false,
+      "equity_usd": 99.8734,
+      "pnl_usd": -0.1266,
+      "funding_usd": 0.2734,
+      "fees_usd": 0.4,
+      "trades": 2,
+      "start_usd": 100.0,
+      "predicted": {
+        "predicted_rate": 6.30050840201e-05,
+        "predicted_time": "2026-12-16T16:00:00Z",
+        "predicted_annualized": 0.068991
+      }
+    },
+    "ETH": {
+      "events": 277,
+      "first_time": "2026-09-15T08:00:00Z",
+      "last_time": "2026-12-16T08:00:00Z",
+      "latest_rate": 4.36713343157e-05,
+      "interval_hours": 8.0,
+      "annualized_latest": 0.04782,
+      "annualized_7d": 0.000681,
+      "in_position": false,
+      "equity_usd": 100.0,
+      "pnl_usd": 0.0,
+      "funding_usd": 0.0,
+      "fees_usd": 0.0,
+      "trades": 0,
+      "start_usd": 100.0,
+      "predicted": {
+        "predicted_rate": 4.85742982499e-05,
+        "predicted_time": "2026-12-16T16:00:00Z",
+        "predicted_annualized": 0.053189
+      }
+    },
+    "SOL": {
+      "events": 276,
+      "first_time": "2026-09-15T16:00:00Z",
+      "last_time": "2026-12-16T08:00:00Z",
+      "latest_rate": 5.26849181567e-05,
+      "interval_hours": 8.0,
+      "annualized_latest": 0.05769,
+      "annualized_7d": 0.018576,
+      "in_position": false,
+      "equity_usd": 100.0,
+      "pnl_usd": 0.0,
+      "funding_usd": 0.0,
+      "fees_usd": 0.0,
+      "trades": 0,
+      "start_usd": 100.0,
+      "predicted": {
+        "predicted_rate": 2.5954825276e-05,
+        "predicted_time": "2026-12-16T16:00:00Z",
+        "predicted_annualized": 0.028421
+      }
+    }
+  },
+  "generated_at": "2026-12-16T14:59:33Z",
+  "history_complete": true
+}
