@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:36:13Z",
+  "generated_at": "2026-12-16T09:47:57Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-16T08:17:20",
     "last_run_ended": "2026-12-16T08:16:39",
-    "seen": 1768,
+    "seen": 1772,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 203,
-        "wins": 85,
+        "trades": 204,
+        "wins": 86,
         "losses": 118,
-        "mean_net_pct": 2.0815,
-        "equity_usd": 106.4356,
-        "net_pct": 6.4356,
+        "mean_net_pct": 2.565,
+        "equity_usd": 108.5794,
+        "net_pct": 8.5794,
         "late_exits": 0
       },
       "B": {
@@ -140,14 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "2AGENTS",
-        "logged_at": "2026-12-16T04:43:26",
-        "net": -0.5208,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
       {
         "symbol": "chipto",
         "logged_at": "2026-12-16T04:57:11",
@@ -201,6 +193,14 @@
         "logged_at": "2026-12-16T08:59:32",
         "net": -0.013,
         "armB": true,
+        "late_exit": false,
+        "hold_s": 307
+      },
+      {
+        "symbol": "fwog",
+        "logged_at": "2026-12-16T09:23:37",
+        "net": 1.0071,
+        "armB": false,
         "late_exit": false,
         "hold_s": 307
       }
