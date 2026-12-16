@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:51:46Z",
+  "generated_at": "2026-12-16T22:52:10Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-16T19:49:19",
     "last_run_ended": "2026-12-16T19:48:34",
-    "seen": 1888,
-    "open_trades": 0,
+    "seen": 1891,
+    "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 258,
+        "trades": 260,
         "wins": 109,
-        "losses": 149,
-        "mean_net_pct": 0.191,
-        "equity_usd": 98.3302,
-        "net_pct": -1.6698,
+        "losses": 151,
+        "mean_net_pct": 0.1107,
+        "equity_usd": 97.9273,
+        "net_pct": -2.0727,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "ZackD",
-        "logged_at": "2026-12-16T21:49:21",
-        "net": 0.31,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
-      {
-        "symbol": "pumpcraft",
-        "logged_at": "2026-12-16T21:49:21",
-        "net": -1.0,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
       {
         "symbol": "TOKEN",
         "logged_at": "2026-12-16T21:55:24",
@@ -208,6 +192,22 @@
         "symbol": "Satoshi",
         "logged_at": "2026-12-16T22:19:29",
         "net": -1.0,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
+      },
+      {
+        "symbol": "Deadnet",
+        "logged_at": "2026-12-16T22:37:32",
+        "net": -0.18,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
+      },
+      {
+        "symbol": "unmasked",
+        "logged_at": "2026-12-16T22:43:23",
+        "net": -0.025,
         "armB": false,
         "late_exit": false,
         "hold_s": 310
