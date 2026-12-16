@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-16T08:26:07Z UTC.
+Generated 2026-12-16T08:47:32Z UTC.
 
 ## Corki
 
@@ -34,17 +34,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-16T08:17:20, ended 2026-12-16T08:16:39. Seen mints 1759. Open holds 0.
+Last run started 2026-12-16T08:17:20, ended 2026-12-16T08:16:39. Seen mints 1762. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49751659975
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 200 | 85 | 115 | +2.22% | $106.89 | +6.89% | 0 |
+| A | 201 | 85 | 116 | +2.14% | $106.58 | +6.58% | 0 |
 | B | 21 | 12 | 9 | +35.04% | $114.92 | +14.92% | 0 |
 
 Recent exits:
 
+- 2026-12-16T08:29:02 UP arm A net -14.36%
 - 2026-12-16T07:34:07 nobody arm A net +56.09%
 - 2026-12-16T07:20:45 YAPP arm A net -29.66%
 - 2026-12-16T05:01:38 NOJAK arm A net -44.00%
@@ -52,6 +53,5 @@ Recent exits:
 - 2026-12-16T04:43:26 2AGENTS arm A net -52.08%
 - 2026-12-16T04:11:00 Popcat arm A net +8.28%
 - 2026-12-16T03:39:34 Achi arm A net +24.42%
-- 2026-12-16T03:08:42 Matrioshka arm A net +1.72%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.

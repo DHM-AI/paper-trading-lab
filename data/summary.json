@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:26:07Z",
+  "generated_at": "2026-12-16T08:47:32Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-16T08:17:20",
     "last_run_ended": "2026-12-16T08:16:39",
-    "seen": 1759,
+    "seen": 1762,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 200,
+        "trades": 201,
         "wins": 85,
-        "losses": 115,
-        "mean_net_pct": 2.2195,
-        "equity_usd": 106.8915,
-        "net_pct": 6.8915,
+        "losses": 116,
+        "mean_net_pct": 2.137,
+        "equity_usd": 106.5846,
+        "net_pct": 6.5846,
         "late_exits": 0
       },
       "B": {
@@ -140,14 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Matrioshka",
-        "logged_at": "2026-12-16T03:08:42",
-        "net": 0.0172,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
       {
         "symbol": "Achi",
         "logged_at": "2026-12-16T03:39:34",
@@ -203,6 +195,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 308
+      },
+      {
+        "symbol": "UP",
+        "logged_at": "2026-12-16T08:29:02",
+        "net": -0.1436,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 307
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49751659975"
