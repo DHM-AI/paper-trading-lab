@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:45:43Z",
+  "generated_at": "2026-12-16T13:49:14Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-16T08:17:20",
     "last_run_ended": "2026-12-16T08:16:39",
-    "seen": 1801,
+    "seen": 1803,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 209,
-        "wins": 87,
+        "trades": 210,
+        "wins": 88,
         "losses": 122,
-        "mean_net_pct": 1.6904,
-        "equity_usd": 104.9228,
-        "net_pct": 4.9228,
+        "mean_net_pct": 1.687,
+        "equity_usd": 104.9429,
+        "net_pct": 4.9429,
         "late_exits": 0
       },
       "B": {
@@ -140,14 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Calla",
-        "logged_at": "2026-12-16T08:54:25",
-        "net": -0.0569,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 307
-      },
       {
         "symbol": "MCU",
         "logged_at": "2026-12-16T08:59:32",
@@ -200,6 +192,14 @@
         "symbol": "PUMPGPT",
         "logged_at": "2026-12-16T12:33:30",
         "net": -0.0175,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 307
+      },
+      {
+        "symbol": "Wif",
+        "logged_at": "2026-12-16T13:37:15",
+        "net": 0.0096,
         "armB": false,
         "late_exit": false,
         "hold_s": 307
