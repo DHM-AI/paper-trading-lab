@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-16T18:05:39Z UTC.
+Generated 2026-12-16T18:35:08Z UTC.
 
 ## Corki
 
@@ -38,17 +38,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-16T14:03:23, ended 2026-12-16T14:02:34. Seen mints 1836. Open holds 0.
+Last run started 2026-12-16T14:03:23, ended 2026-12-16T14:02:34. Seen mints 1841. Open holds 2.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49814601507
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 225 | 96 | 129 | +1.11% | $102.70 | +2.70% | 0 |
+| A | 226 | 96 | 130 | +0.99% | $102.12 | +2.12% | 0 |
 | B | 26 | 14 | 12 | +25.83% | $113.44 | +13.44% | 0 |
 
 Recent exits:
 
+- 2026-12-16T18:32:40 ZOO arm A net -28.00%
 - 2026-12-16T17:56:11 ZRUNE arm B net -26.28%
 - 2026-12-16T17:52:28 Solmon arm A net +13.36%
 - 2026-12-16T17:50:47 lite arm A net -41.77%
@@ -56,64 +57,5 @@ Recent exits:
 - 2026-12-16T17:00:50 FEE arm B net +14.56%
 - 2026-12-16T16:49:02 RiskOn arm A net +16.47%
 - 2026-12-16T16:43:59 RiskOn arm A net +51.48%
-- 2026-12-16T16:37:14 RiskOn arm A net +115.59%
 
-## Trend
-
-BTC, ETH, and SOL, each a third of a $100 paper book. Arm A holds a coin when the last completed Coinbase daily close is above its 200-day average, and holds cash otherwise. It decides once a day after 00:05 UTC. Arm B decides on Mondays and holds a coin when the 28-day return is above 0. Fills pay 0.6% per side. Equity is marked at the last completed close. An open coin has not paid the exit fee yet. The buy-and-hold book buys each coin once and does not sell.
-
-Backtest 2022-01-01 to 2026-12-16, prices through 2026-12-15.
-
-| Arm | CAGR | Max drawdown | Trades | End equity | Fees | B&H CAGR | B&H max drawdown | B&H end equity | B&H trades |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | +13.95% | -41.01% | 108 | $191.03 | $37.73 | -11.42% | -77.14% | $54.84 | 3 |
-| B | +20.78% | -45.31% | 166 | $254.89 | $60.62 | -11.42% | -77.14% | $54.84 | 3 |
-
-Live book decided 2026-12-16 using the close of 2026-12-15. Equity A $100.00, B $100.00, buy-and-hold $99.40. Trades A 0, B 0.
-
-Positions A {'BTC': 'cash', 'ETH': 'cash', 'SOL': 'cash'}. Positions B {'BTC': 'cash', 'ETH': 'cash', 'SOL': 'cash'}.
-
-## Carry
-
-Delta-neutral paper carry on BTC, ETH, and SOL. $100 notional per coin, long spot and short the perpetual, when the trailing 7-day realized funding annualized is above 10%. Flat again when it falls below 3%. Positive funding is credited to the short. Each entry and each exit pays 0.1% on the spot leg and 0.1% on the perp leg. The figure below replays every settlement the public history returned.
-
-Source okx. History 2026-09-15T08:00:00Z to 2026-12-16T08:00:00Z (830 settlements). Equity $299.87 from $300.00 (pnl $-0.13). Funding $0.27. Fees $0.40. Trades 2.
-
-| Coin | Settled ann. | Predicted ann. | 7-day ann. | In position | Equity | Funding | Fees | Trades |
-| --- | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: |
-| BTC | -1.02% | +6.90% | -0.27% | no | $99.87 | $0.27 | $0.40 | 2 |
-| ETH | +4.78% | +5.32% | +0.07% | no | $100.00 | $0.00 | $0.00 | 0 |
-| SOL | +5.77% | +2.84% | +1.86% | no | $100.00 | $0.00 | $0.00 | 0 |
-
-## Prediction markets
-
-Read-only log of active BTC and ETH up/down markets on Polymarket (15-minute and 1-hour) and on Kalshi when the public API answers. Each minute records the best bid, ask, and mid, the time left, and the Coinbase spot. Two paper rules are scored after resolution on Polymarket, filled at the ask. The taker fee is shares times the market's feeSchedule rate times price times (1 minus price). Kalshi rows are logged and not scored.
-
-Snapshots 1866. Markets found 70.
-
-Markets:
-
-- polymarket BTC 15m Bitcoin Up or Down - December 16, 9:45AM-10:00AM ET
-- polymarket BTC 15m Bitcoin Up or Down - December 16, 10:00AM-10:15AM ET
-- polymarket BTC 1h Bitcoin Up or Down - December 16, 9:00AM-10:00AM ET
-- polymarket BTC 1h Bitcoin Up or Down - December 16, 10:00AM-11:00AM ET
-- polymarket ETH 15m Ethereum Up or Down - December 16, 9:45AM-10:00AM ET
-- polymarket ETH 15m Ethereum Up or Down - December 16, 10:00AM-10:15AM ET
-- polymarket ETH 1h Ethereum Up or Down - December 16, 9:00AM-10:00AM ET
-- polymarket ETH 1h Ethereum Up or Down - December 16, 10:00AM-11:00AM ET
-- kalshi BTC 15m BTC price up in next 15 mins?
-- kalshi ETH 15m ETH price up in next 15 mins?
-- polymarket BTC 15m Bitcoin Up or Down - December 16, 10:15AM-10:30AM ET
-- polymarket BTC 1h Bitcoin Up or Down - December 16, 11:00AM-12:00PM ET
-- and 58 more
-
-| Rule | Sample | Unresolved | Hit rate | Avg PnL per $1 |
-| --- | ---: | ---: | ---: | ---: |
-| Favorite, under 2 min, price above 0.85 | 6 | 7 | +100.00% | +0.021434 |
-| 5-min spot momentum, price below 0.60 | 16 | 22 | +50.00% | -0.018729 |
-
-Rate and exponent come from each Polymarket market's feeSchedule. BTC 15-minute markets were rate 0.05 on 2026-12-16 (1.25c per share at 50c). Other crypto up/down markets were rate 0.01. An older crypto schedule used rate 0.07, which is 1.75c per share at 50c. Kalshi quotes are logged and not scored.
-
-Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49826505081
-
-Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`, `data/trend/backtest.json`, `data/trend/state.json`, `data/carry/result.json`, `data/predmarket/snapshots.jsonl`, `data/predmarket/rules.json`.
+Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.
