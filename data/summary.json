@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:59:13Z",
+  "generated_at": "2026-12-16T00:18:33Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,57 +113,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-15T20:45:34",
     "last_run_ended": "2026-12-15T20:44:58",
-    "seen": 1662,
-    "open_trades": 1,
+    "seen": 1667,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 173,
-        "wins": 77,
-        "losses": 96,
-        "mean_net_pct": 6.5651,
-        "equity_usd": 122.9064,
-        "net_pct": 22.9064,
+        "trades": 176,
+        "wins": 79,
+        "losses": 97,
+        "mean_net_pct": 6.5307,
+        "equity_usd": 123.2413,
+        "net_pct": 23.2413,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 20,
-        "wins": 11,
+        "trades": 21,
+        "wins": 12,
         "losses": 9,
-        "mean_net_pct": 36.41,
-        "equity_usd": 114.7441,
-        "net_pct": 14.7441,
+        "mean_net_pct": 35.0357,
+        "equity_usd": 114.9174,
+        "net_pct": 14.9174,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Meeko",
-        "logged_at": "2026-12-15T22:33:00",
-        "net": -0.4434,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 314
-      },
-      {
-        "symbol": "Flipside",
-        "logged_at": "2026-12-15T22:44:08",
-        "net": 0.1149,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
-      {
-        "symbol": "BAGWORK",
-        "logged_at": "2026-12-15T23:05:36",
-        "net": -0.3215,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
       {
         "symbol": "Bella",
         "logged_at": "2026-12-15T23:16:44",
@@ -200,6 +176,30 @@
         "symbol": "PAWS",
         "logged_at": "2026-12-15T23:42:00",
         "net": 0.0282,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "Chudstool",
+        "logged_at": "2026-12-15T23:49:31",
+        "net": 0.0755,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "HI-001",
+        "logged_at": "2026-12-15T23:59:57",
+        "net": 0.1468,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "FAIR",
+        "logged_at": "2026-12-16T00:14:14",
+        "net": -0.0859,
         "armB": false,
         "late_exit": false,
         "hold_s": 313
