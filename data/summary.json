@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:07:48Z",
+  "generated_at": "2026-12-16T19:35:24Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-16T14:03:23",
     "last_run_ended": "2026-12-16T14:02:34",
-    "seen": 1848,
+    "seen": 1858,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 231,
-        "wins": 98,
-        "losses": 133,
-        "mean_net_pct": 1.1205,
-        "equity_usd": 102.7797,
-        "net_pct": 2.7797,
+        "trades": 235,
+        "wins": 100,
+        "losses": 135,
+        "mean_net_pct": 1.2382,
+        "equity_usd": 103.4233,
+        "net_pct": 3.4233,
         "late_exits": 0
       },
       "B": {
@@ -148,38 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Solmon",
-        "logged_at": "2026-12-16T17:52:28",
-        "net": 0.1336,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 303
-      },
-      {
-        "symbol": "ZRUNE",
-        "logged_at": "2026-12-16T17:56:11",
-        "net": -0.2628,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 303
-      },
-      {
-        "symbol": "ZOO",
-        "logged_at": "2026-12-16T18:32:40",
-        "net": -0.28,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 303
-      },
-      {
-        "symbol": "SPEND",
-        "logged_at": "2026-12-16T18:37:51",
-        "net": -0.5687,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
       {
         "symbol": "VIBECAT",
         "logged_at": "2026-12-16T18:38:52",
@@ -208,6 +176,38 @@
         "symbol": "SI",
         "logged_at": "2026-12-16T19:01:09",
         "net": -0.9702,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 304
+      },
+      {
+        "symbol": "deg",
+        "logged_at": "2026-12-16T19:13:46",
+        "net": 0.3053,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 303
+      },
+      {
+        "symbol": "ORDERS",
+        "logged_at": "2026-12-16T19:25:54",
+        "net": 0.7459,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 303
+      },
+      {
+        "symbol": "Moneycoin",
+        "logged_at": "2026-12-16T19:26:14",
+        "net": -0.309,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 304
+      },
+      {
+        "symbol": "REPO",
+        "logged_at": "2026-12-16T19:35:21",
+        "net": -0.4209,
         "armB": false,
         "late_exit": false,
         "hold_s": 304
