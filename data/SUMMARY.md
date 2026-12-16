@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-16T02:35:08Z UTC.
+Generated 2026-12-16T03:02:09Z UTC.
 
 ## Corki
 
@@ -34,17 +34,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-16T02:31:37, ended 2026-12-16T02:30:52. Seen mints 1702. Open holds 0.
+Last run started 2026-12-16T02:31:37, ended 2026-12-16T02:30:52. Seen mints 1709. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49702239882
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 191 | 81 | 110 | +3.05% | $109.94 | +9.94% | 0 |
+| A | 192 | 81 | 111 | +2.86% | $109.18 | +9.18% | 0 |
 | B | 21 | 12 | 9 | +35.04% | $114.92 | +14.92% | 0 |
 
 Recent exits:
 
+- 2026-12-16T03:01:57 мeмє arm A net -34.76%
 - 2026-12-16T02:26:42 MIMI arm A net -29.95%
 - 2026-12-16T02:20:00 MIMI arm A net -81.58%
 - 2026-12-16T02:19:39 CATE arm A net -85.81%
@@ -52,6 +53,5 @@ Recent exits:
 - 2026-12-16T02:05:02 HIM arm A net -47.18%
 - 2026-12-16T02:03:18 Cryptillion arm A net -94.41%
 - 2026-12-16T01:47:54 RANKD arm A net +59.87%
-- 2026-12-16T01:30:09 uncommon arm A net -64.81%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.
