@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:23:47Z",
+  "generated_at": "2026-12-16T07:35:33Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-16T02:31:37",
     "last_run_ended": "2026-12-16T02:30:52",
-    "seen": 1741,
+    "seen": 1748,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 198,
-        "wins": 84,
-        "losses": 114,
-        "mean_net_pct": 2.1084,
-        "equity_usd": 106.3365,
-        "net_pct": 6.3365,
+        "trades": 200,
+        "wins": 85,
+        "losses": 115,
+        "mean_net_pct": 2.2195,
+        "equity_usd": 106.8915,
+        "net_pct": 6.8915,
         "late_exits": 0
       },
       "B": {
@@ -140,22 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "MIMI",
-        "logged_at": "2026-12-16T02:26:42",
-        "net": -0.2995,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
-      {
-        "symbol": "\u043ce\u043c\u0454",
-        "logged_at": "2026-12-16T03:01:57",
-        "net": -0.3476,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
       {
         "symbol": "Matrioshka",
         "logged_at": "2026-12-16T03:08:42",
@@ -203,6 +187,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 310
+      },
+      {
+        "symbol": "YAPP",
+        "logged_at": "2026-12-16T07:20:45",
+        "net": -0.2966,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "nobody",
+        "logged_at": "2026-12-16T07:34:07",
+        "net": 0.5609,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 308
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49702239882"
