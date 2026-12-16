@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:20:38Z",
+  "generated_at": "2026-12-16T22:21:42Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-16T19:49:19",
     "last_run_ended": "2026-12-16T19:48:34",
-    "seen": 1882,
-    "open_trades": 1,
+    "seen": 1888,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 252,
-        "wins": 106,
-        "losses": 146,
-        "mean_net_pct": 0.8377,
-        "equity_usd": 101.6072,
-        "net_pct": 1.6072,
+        "trades": 258,
+        "wins": 109,
+        "losses": 149,
+        "mean_net_pct": 0.191,
+        "equity_usd": 98.3302,
+        "net_pct": -1.6698,
         "late_exits": 0
       },
       "B": {
@@ -149,54 +149,6 @@
     },
     "recent_exits": [
       {
-        "symbol": "Anna",
-        "logged_at": "2026-12-16T21:09:00",
-        "net": -0.5717,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 312
-      },
-      {
-        "symbol": "FROK",
-        "logged_at": "2026-12-16T21:09:41",
-        "net": 0.2195,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 312
-      },
-      {
-        "symbol": "SpaceChip",
-        "logged_at": "2026-12-16T21:13:28",
-        "net": -0.2796,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
-      {
-        "symbol": "AGORIA",
-        "logged_at": "2026-12-16T21:21:11",
-        "net": -0.1161,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 318
-      },
-      {
-        "symbol": "Memeland",
-        "logged_at": "2026-12-16T21:37:39",
-        "net": -0.0138,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
-      {
-        "symbol": "Berentstei",
-        "logged_at": "2026-12-16T21:37:39",
-        "net": -1.0,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
-      {
         "symbol": "ZackD",
         "logged_at": "2026-12-16T21:49:21",
         "net": 0.31,
@@ -207,6 +159,54 @@
       {
         "symbol": "pumpcraft",
         "logged_at": "2026-12-16T21:49:21",
+        "net": -1.0,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
+      },
+      {
+        "symbol": "TOKEN",
+        "logged_at": "2026-12-16T21:55:24",
+        "net": 0.0319,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "HandsOn",
+        "logged_at": "2026-12-16T22:01:35",
+        "net": -0.0074,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "DONKEY",
+        "logged_at": "2026-12-16T22:01:35",
+        "net": -1.0,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "CREDIT",
+        "logged_at": "2026-12-16T22:07:07",
+        "net": 0.1855,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
+      },
+      {
+        "symbol": "REVV",
+        "logged_at": "2026-12-16T22:19:29",
+        "net": 0.1718,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
+      },
+      {
+        "symbol": "Satoshi",
+        "logged_at": "2026-12-16T22:19:29",
         "net": -1.0,
         "armB": false,
         "late_exit": false,

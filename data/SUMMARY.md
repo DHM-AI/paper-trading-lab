@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-16T22:20:38Z UTC.
+Generated 2026-12-16T22:21:42Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-16T19:49:19, ended 2026-12-16T19:48:34. Seen mints 1882. Open holds 1.
+Last run started 2026-12-16T19:49:19, ended 2026-12-16T19:48:34. Seen mints 1888. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49889035658
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 252 | 106 | 146 | +0.84% | $101.61 | +1.61% | 0 |
+| A | 258 | 109 | 149 | +0.19% | $98.33 | -1.67% | 0 |
 | B | 28 | 15 | 13 | +27.50% | $115.63 | +15.63% | 0 |
 
 Recent exits:
 
+- 2026-12-16T22:19:29 Satoshi arm A net -100.00%
+- 2026-12-16T22:19:29 REVV arm A net +17.18%
+- 2026-12-16T22:07:07 CREDIT arm A net +18.55%
+- 2026-12-16T22:01:35 DONKEY arm A net -100.00%
+- 2026-12-16T22:01:35 HandsOn arm A net -0.74%
+- 2026-12-16T21:55:24 TOKEN arm A net +3.19%
 - 2026-12-16T21:49:21 pumpcraft arm A net -100.00%
 - 2026-12-16T21:49:21 ZackD arm A net +31.00%
-- 2026-12-16T21:37:39 Berentstei arm A net -100.00%
-- 2026-12-16T21:37:39 Memeland arm A net -1.38%
-- 2026-12-16T21:21:11 AGORIA arm A net -11.61%
-- 2026-12-16T21:13:28 SpaceChip arm A net -27.96%
-- 2026-12-16T21:09:41 FROK arm A net +21.95%
-- 2026-12-16T21:09:00 Anna arm B net -57.17%
 
 ## Trend
 
