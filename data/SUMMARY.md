@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-16T21:18:48Z UTC.
+Generated 2026-12-16T21:20:49Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-16T19:49:19, ended 2026-12-16T19:48:34. Seen mints 1870. Open holds 0.
+Last run started 2026-12-16T19:49:19, ended 2026-12-16T19:48:34. Seen mints 1876. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49889035658
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 242 | 103 | 139 | +1.50% | $104.88 | +4.88% | 0 |
-| B | 27 | 15 | 12 | +30.63% | $116.97 | +16.97% | 0 |
+| A | 247 | 105 | 142 | +1.59% | $105.42 | +5.42% | 0 |
+| B | 28 | 15 | 13 | +27.50% | $115.63 | +15.63% | 0 |
 
 Recent exits:
 
+- 2026-12-16T21:13:28 SpaceChip arm A net -27.96%
+- 2026-12-16T21:09:41 FROK arm A net +21.95%
+- 2026-12-16T21:09:00 Anna arm B net -57.17%
+- 2026-12-16T21:04:29 Neurex arm A net -96.30%
+- 2026-12-16T20:58:38 AGORIA arm A net +190.04%
 - 2026-12-16T20:47:06 Rudolph arm A net -11.86%
 - 2026-12-16T20:44:42 OpenNeon arm A net -4.99%
 - 2026-12-16T20:31:37 🛡️ arm A net +5.73%
-- 2026-12-16T20:08:41 CITEY arm A net -35.31%
-- 2026-12-16T19:48:14 LOOT arm A net +63.37%
-- 2026-12-16T19:44:32 BEANIE arm A net +97.09%
-- 2026-12-16T19:42:31 Spread arm A net -42.47%
-- 2026-12-16T19:35:21 REPO arm A net -42.09%
 
 ## Trend
 
