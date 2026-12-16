@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-16T10:48:18Z UTC.
+Generated 2026-12-16T11:09:41Z UTC.
 
 ## Corki
 
