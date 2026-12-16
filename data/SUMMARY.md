@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-16T11:09:41Z UTC.
+Generated 2026-12-16T11:18:32Z UTC.
 
 ## Corki
 
@@ -34,17 +34,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-16T08:17:20, ended 2026-12-16T08:16:39. Seen mints 1776. Open holds 0.
+Last run started 2026-12-16T08:17:20, ended 2026-12-16T08:16:39. Seen mints 1782. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49751659975
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 204 | 86 | 118 | +2.56% | $108.58 | +8.58% | 0 |
+| A | 205 | 86 | 119 | +2.45% | $108.13 | +8.13% | 0 |
 | B | 22 | 12 | 10 | +33.38% | $114.89 | +14.89% | 0 |
 
 Recent exits:
 
+- 2026-12-16T10:56:55 GPU arm A net -20.54%
 - 2026-12-16T09:23:37 fwog arm A net +100.71%
 - 2026-12-16T08:59:32 MCU arm B net -1.30%
 - 2026-12-16T08:54:25 Calla arm A net -5.69%
@@ -52,6 +53,5 @@ Recent exits:
 - 2026-12-16T07:34:07 nobody arm A net +56.09%
 - 2026-12-16T07:20:45 YAPP arm A net -29.66%
 - 2026-12-16T05:01:38 NOJAK arm A net -44.00%
-- 2026-12-16T04:57:11 chipto arm A net -69.18%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.

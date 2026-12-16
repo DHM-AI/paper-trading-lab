@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:09:41Z",
+  "generated_at": "2026-12-16T11:18:32Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-16T08:17:20",
     "last_run_ended": "2026-12-16T08:16:39",
-    "seen": 1776,
+    "seen": 1782,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 204,
+        "trades": 205,
         "wins": 86,
-        "losses": 118,
-        "mean_net_pct": 2.565,
-        "equity_usd": 108.5794,
-        "net_pct": 8.5794,
+        "losses": 119,
+        "mean_net_pct": 2.4523,
+        "equity_usd": 108.1334,
+        "net_pct": 8.1334,
         "late_exits": 0
       },
       "B": {
@@ -140,14 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "chipto",
-        "logged_at": "2026-12-16T04:57:11",
-        "net": -0.6918,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
       {
         "symbol": "NOJAK",
         "logged_at": "2026-12-16T05:01:38",
@@ -203,6 +195,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 307
+      },
+      {
+        "symbol": "GPU",
+        "logged_at": "2026-12-16T10:56:55",
+        "net": -0.2054,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 308
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49751659975"
