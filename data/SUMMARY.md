@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-16T17:34:55Z UTC.
+Generated 2026-12-16T18:05:00Z UTC.
 
 ## Corki
 
@@ -38,24 +38,24 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-16T14:03:23, ended 2026-12-16T14:02:34. Seen mints 1833. Open holds 0.
+Last run started 2026-12-16T14:03:23, ended 2026-12-16T14:02:34. Seen mints 1836. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49814601507
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 222 | 95 | 127 | +1.38% | $103.83 | +3.83% | 0 |
-| B | 25 | 14 | 11 | +27.92% | $114.04 | +14.04% | 0 |
+| A | 225 | 96 | 129 | +1.11% | $102.70 | +2.70% | 0 |
+| B | 26 | 14 | 12 | +25.83% | $113.44 | +13.44% | 0 |
 
 Recent exits:
 
+- 2026-12-16T17:56:11 ZRUNE arm B net -26.28%
+- 2026-12-16T17:52:28 Solmon arm A net +13.36%
+- 2026-12-16T17:50:47 lite arm A net -41.77%
 - 2026-12-16T17:06:22 SAMO arm A net -79.61%
 - 2026-12-16T17:00:50 FEE arm B net +14.56%
 - 2026-12-16T16:49:02 RiskOn arm A net +16.47%
 - 2026-12-16T16:43:59 RiskOn arm A net +51.48%
 - 2026-12-16T16:37:14 RiskOn arm A net +115.59%
-- 2026-12-16T16:08:46 AgenB arm A net -8.91%
-- 2026-12-16T15:59:55 RiskOn arm A net -87.36%
-- 2026-12-16T15:58:53 PNUT arm A net -34.02%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.

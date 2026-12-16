@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:34:55Z",
+  "generated_at": "2026-12-16T18:05:00Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,57 +121,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-16T14:03:23",
     "last_run_ended": "2026-12-16T14:02:34",
-    "seen": 1833,
+    "seen": 1836,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 222,
-        "wins": 95,
-        "losses": 127,
-        "mean_net_pct": 1.3755,
-        "equity_usd": 103.8333,
-        "net_pct": 3.8333,
+        "trades": 225,
+        "wins": 96,
+        "losses": 129,
+        "mean_net_pct": 1.114,
+        "equity_usd": 102.6983,
+        "net_pct": 2.6983,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 25,
+        "trades": 26,
         "wins": 14,
-        "losses": 11,
-        "mean_net_pct": 27.9152,
-        "equity_usd": 114.0371,
-        "net_pct": 14.0371,
+        "losses": 12,
+        "mean_net_pct": 25.8308,
+        "equity_usd": 113.4378,
+        "net_pct": 13.4378,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "PNUT",
-        "logged_at": "2026-12-16T15:58:53",
-        "net": -0.3402,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 304
-      },
-      {
-        "symbol": "RiskOn",
-        "logged_at": "2026-12-16T15:59:55",
-        "net": -0.8736,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 304
-      },
-      {
-        "symbol": "AgenB",
-        "logged_at": "2026-12-16T16:08:46",
-        "net": -0.0891,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
       {
         "symbol": "RiskOn",
         "logged_at": "2026-12-16T16:37:14",
@@ -211,6 +187,30 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 312
+      },
+      {
+        "symbol": "lite",
+        "logged_at": "2026-12-16T17:50:47",
+        "net": -0.4177,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 303
+      },
+      {
+        "symbol": "Solmon",
+        "logged_at": "2026-12-16T17:52:28",
+        "net": 0.1336,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 303
+      },
+      {
+        "symbol": "ZRUNE",
+        "logged_at": "2026-12-16T17:56:11",
+        "net": -0.2628,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 303
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49814601507"
