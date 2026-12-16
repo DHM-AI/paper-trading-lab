@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T23:22:29Z",
+  "generated_at": "2026-12-16T23:22:33Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 39.3548,
-    "net_pct": -50.8065,
-    "closed_trades": 106,
+    "equity_usd": 39.2331,
+    "net_pct": -50.9586,
+    "closed_trades": 107,
     "wins": 6,
-    "losses": 100,
+    "losses": 101,
     "open_trades": 1,
-    "realized_pnl_usd": -40.8504,
-    "fees_usd": 4.8937,
+    "realized_pnl_usd": -40.9813,
+    "fees_usd": 4.9377,
     "last_run_started": "2026-12-16T20:47:32Z",
     "last_run_ended": null,
     "books": {
@@ -25,20 +25,20 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-16T22:51:44Z"
+        "equity_ts": "2026-12-16T23:22:28Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 38.0574,
-        "net_pct": -4.8565,
-        "closed_trades": 13,
+        "equity_usd": 37.9357,
+        "net_pct": -5.1608,
+        "closed_trades": 14,
         "wins": 2,
-        "losses": 11,
+        "losses": 12,
         "open_trades": 1,
-        "realized_pnl_usd": -2.1478,
-        "fees_usd": 0.5908,
-        "equity_ts": "2026-12-16T22:51:44Z"
+        "realized_pnl_usd": -2.2787,
+        "fees_usd": 0.6348,
+        "equity_ts": "2026-12-16T23:22:28Z"
       }
     },
     "open_positions": [
@@ -51,6 +51,14 @@
       }
     ],
     "recent_closes": [
+      {
+        "book": "nov5",
+        "name": "BROKBTC / SOL",
+        "exit_ts": "2026-12-16T23:10:53Z",
+        "pnl_usd": -0.1308937197493627,
+        "pnl_pct": -9.014520656278572,
+        "exit_reason": "stop -6% hit (-7.5%)"
+      },
       {
         "book": "nov5",
         "name": "PUMPDOG / SOL",
@@ -106,14 +114,6 @@
         "pnl_usd": -0.7826973581066761,
         "pnl_pct": -24.8092307950408,
         "exit_reason": "stop -6% hit (-24.1%)"
-      },
-      {
-        "book": "nov5",
-        "name": "2HEARTS / SOL",
-        "exit_ts": "2026-12-15T04:53:35Z",
-        "pnl_usd": -0.12250818991019907,
-        "pnl_pct": -7.742255436127782,
-        "exit_reason": "stop -6% hit (-6.3%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49901008324"
