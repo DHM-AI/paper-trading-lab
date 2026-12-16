@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-16T20:47:42Z UTC.
+Generated 2026-12-16T20:50:20Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-16T19:49:19, ended 2026-12-16T19:48:34. Seen mints 1863. Open holds 0.
+Last run started 2026-12-16T19:49:19, ended 2026-12-16T19:48:34. Seen mints 1870. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49889035658
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 239 | 102 | 137 | +1.56% | $105.11 | +5.11% | 0 |
+| A | 242 | 103 | 139 | +1.50% | $104.88 | +4.88% | 0 |
 | B | 27 | 15 | 12 | +30.63% | $116.97 | +16.97% | 0 |
 
 Recent exits:
 
+- 2026-12-16T20:47:06 Rudolph arm A net -11.86%
+- 2026-12-16T20:44:42 OpenNeon arm A net -4.99%
+- 2026-12-16T20:31:37 🛡️ arm A net +5.73%
 - 2026-12-16T20:08:41 CITEY arm A net -35.31%
 - 2026-12-16T19:48:14 LOOT arm A net +63.37%
 - 2026-12-16T19:44:32 BEANIE arm A net +97.09%
 - 2026-12-16T19:42:31 Spread arm A net -42.47%
 - 2026-12-16T19:35:21 REPO arm A net -42.09%
-- 2026-12-16T19:26:14 Moneycoin arm A net -30.90%
-- 2026-12-16T19:25:54 ORDERS arm A net +74.59%
-- 2026-12-16T19:13:46 deg arm A net +30.53%
 
 ## Trend
 
