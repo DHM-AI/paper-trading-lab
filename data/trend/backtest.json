@@ -1,0 +1,89 @@
+{
+  "paper_only": true,
+  "source": "coinbase-exchange-public-daily-candles",
+  "products": [
+    "BTC-USD",
+    "ETH-USD",
+    "SOL-USD"
+  ],
+  "fee_per_side": 0.006,
+  "start_usd": 100.0,
+  "sleeve_usd": 33.333333,
+  "start": "2022-01-01",
+  "end": "2026-12-16",
+  "priced_through": "2026-12-15",
+  "marked_to_market": true,
+  "exit_fee_charged_only_when_sold": true,
+  "rules": {
+    "A": "Each coin is one third of the book. Hold it when the last completed daily close is above its 200-day SMA, otherwise cash. Decided every day after 00:05 UTC.",
+    "B": "Same sleeves. Rebalanced on Monday after 00:05 UTC. Hold a coin when its 28-day close-to-close return is above 0, otherwise cash."
+  },
+  "arms": {
+    "A": {
+      "cagr": 0.139528,
+      "cagr_pct": 13.9528,
+      "max_drawdown": -0.410088,
+      "max_drawdown_pct": -41.0088,
+      "end_equity_usd": 191.0299,
+      "start_equity_usd": 100.0,
+      "days": 1810,
+      "trades": 108,
+      "fees_usd": 37.7299,
+      "positions": {
+        "BTC": "cash",
+        "ETH": "cash",
+        "SOL": "cash"
+      },
+      "buy_and_hold": {
+        "cagr": -0.114159,
+        "cagr_pct": -11.4159,
+        "max_drawdown": -0.771397,
+        "max_drawdown_pct": -77.1397,
+        "trades": 3,
+        "fees_usd": 0.6,
+        "end_equity_usd": 54.8429,
+        "positions": {
+          "BTC": "long",
+          "ETH": "long",
+          "SOL": "long"
+        }
+      }
+    },
+    "B": {
+      "cagr": 0.207812,
+      "cagr_pct": 20.7812,
+      "max_drawdown": -0.453083,
+      "max_drawdown_pct": -45.3083,
+      "end_equity_usd": 254.8878,
+      "start_equity_usd": 100.0,
+      "days": 1810,
+      "trades": 166,
+      "fees_usd": 60.6152,
+      "positions": {
+        "BTC": "cash",
+        "ETH": "cash",
+        "SOL": "cash"
+      },
+      "buy_and_hold": {
+        "cagr": -0.114159,
+        "cagr_pct": -11.4159,
+        "max_drawdown": -0.771397,
+        "max_drawdown_pct": -77.1397,
+        "trades": 3,
+        "fees_usd": 0.6,
+        "end_equity_usd": 54.8429,
+        "positions": {
+          "BTC": "long",
+          "ETH": "long",
+          "SOL": "long"
+        }
+      }
+    }
+  },
+  "last_prices": {
+    "BTC": 44237.8,
+    "ETH": 1379.04,
+    "SOL": 54.83
+  },
+  "generated_at": "2026-12-16T14:59:39Z"
+}

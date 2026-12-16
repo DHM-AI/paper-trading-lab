@@ -1,0 +1,119 @@
+{
+  "paper_only": true,
+  "fee_per_side": 0.006,
+  "start_usd": 100.0,
+  "last_decision_date": "2026-12-16",
+  "last_run_at": "2026-12-16T14:59:41Z",
+  "last_close_date": "2026-12-15",
+  "prices": {
+    "BTC": 44237.8,
+    "ETH": 1379.04,
+    "SOL": 54.83
+  },
+  "spot_usd": {
+    "BTC": 43401.14,
+    "ETH": 1337.32,
+    "SOL": 54.42
+  },
+  "arm_b_target": {
+    "BTC": false,
+    "ETH": false,
+    "SOL": false
+  },
+  "books": {
+    "A": {
+      "sleeves": {
+        "BTC": {
+          "cash": 33.333333333333336,
+          "units": 0.0
+        },
+        "ETH": {
+          "cash": 33.333333333333336,
+          "units": 0.0
+        },
+        "SOL": {
+          "cash": 33.333333333333336,
+          "units": 0.0
+        }
+      },
+      "trades": 0,
+      "fees_usd": 0.0
+    },
+    "B": {
+      "sleeves": {
+        "BTC": {
+          "cash": 33.333333333333336,
+          "units": 0.0
+        },
+        "ETH": {
+          "cash": 33.333333333333336,
+          "units": 0.0
+        },
+        "SOL": {
+          "cash": 33.333333333333336,
+          "units": 0.0
+        }
+      },
+      "trades": 0,
+      "fees_usd": 0.0
+    },
+    "buy_and_hold": {
+      "sleeves": {
+        "BTC": {
+          "cash": 0.0,
+          "units": 0.0007489823936392255
+        },
+        "ETH": {
+          "cash": 0.0,
+          "units": 0.024026375836330587
+        },
+        "SOL": {
+          "cash": 0.0,
+          "units": 0.6042920542282205
+        }
+      },
+      "trades": 3,
+      "fees_usd": 0.6000000000000001
+    }
+  },
+  "equity": [
+    {
+      "date": "2026-12-16",
+      "A": 100.0,
+      "B": 100.0,
+      "buy_and_hold": 99.4
+    }
+  ],
+  "positions": {
+    "A": {
+      "BTC": "cash",
+      "ETH": "cash",
+      "SOL": "cash"
+    },
+    "B": {
+      "BTC": "cash",
+      "ETH": "cash",
+      "SOL": "cash"
+    },
+    "buy_and_hold": {
+      "BTC": "long",
+      "ETH": "long",
+      "SOL": "long"
+    }
+  },
+  "trades": {
+    "A": 0,
+    "B": 0,
+    "buy_and_hold": 3
+  },
+  "fees_usd": {
+    "A": 0.0,
+    "B": 0.0,
+    "buy_and_hold": 0.6
+  },
+  "equity_usd": {
+    "A": 100.0,
+    "B": 100.0,
+    "buy_and_hold": 99.4
+  }
+}
