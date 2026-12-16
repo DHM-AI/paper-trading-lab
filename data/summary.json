@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:01:37Z",
+  "generated_at": "2026-12-16T01:19:21Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-15T20:45:34",
     "last_run_ended": "2026-12-15T20:44:58",
-    "seen": 1675,
-    "open_trades": 0,
+    "seen": 1684,
+    "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 178,
-        "wins": 79,
-        "losses": 99,
-        "mean_net_pct": 5.9894,
-        "equity_usd": 121.196,
-        "net_pct": 21.196,
+        "trades": 182,
+        "wins": 80,
+        "losses": 102,
+        "mean_net_pct": 5.1471,
+        "equity_usd": 118.0821,
+        "net_pct": 18.0821,
         "late_exits": 0
       },
       "B": {
@@ -140,38 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "CAKE",
-        "logged_at": "2026-12-15T23:29:07",
-        "net": -0.3883,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 314
-      },
-      {
-        "symbol": "COOPER",
-        "logged_at": "2026-12-15T23:34:21",
-        "net": 1.3596,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 314
-      },
-      {
-        "symbol": "PAWS",
-        "logged_at": "2026-12-15T23:42:00",
-        "net": 0.0282,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
-      {
-        "symbol": "Chudstool",
-        "logged_at": "2026-12-15T23:49:31",
-        "net": 0.0755,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 305
-      },
       {
         "symbol": "HI-001",
         "logged_at": "2026-12-15T23:59:57",
@@ -203,6 +171,38 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 313
+      },
+      {
+        "symbol": "OPENWORM",
+        "logged_at": "2026-12-16T00:54:28",
+        "net": -0.6359,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "OMNI",
+        "logged_at": "2026-12-16T01:01:05",
+        "net": -0.5466,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "ANIMAKER",
+        "logged_at": "2026-12-16T01:05:37",
+        "net": 0.1552,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 314
+      },
+      {
+        "symbol": "CYBORG21",
+        "logged_at": "2026-12-16T01:07:43",
+        "net": -0.2661,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 314
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49643217572"
