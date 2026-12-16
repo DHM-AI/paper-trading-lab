@@ -7,7 +7,7 @@ if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 
 from bots.carry.engine import simulate_coin
-from bots.predmarket.engine import evaluate_rules, pnl_per_dollar, resolve_polymarket, taker_fee
+from bots.predmarket.engine import evaluate_rules, pnl_per_dollar, polymarket_winner, resolve_polymarket, taker_fee
 from bots.trend.engine import fresh_state, performance, run_period, sma_long, mom_long
 
 
@@ -113,6 +113,21 @@ class PredmarketTest(unittest.TestCase):
         self.assertEqual(resolve_polymarket(market, now=2_000_000 + 60), "Up")
         closed = dict(market, closed=True, end_ts=9_999_999_999)
         self.assertEqual(resolve_polymarket(closed, now=1), "Up")
+
+    def test_closed_market_is_read_from_the_slug_url(self):
+        def get(url):
+            if url.endswith("/markets?slug=abc"):
+                return []
+            if url.endswith("/markets/slug/abc"):
+                return {
+                    "slug": "abc",
+                    "closed": True,
+                    "endDate": "2026-12-16T15:00:00Z",
+                    "outcomes": "[\"Up\", \"Down\"]",
+                    "outcomePrices": "[\"0\", \"1\"]",
+                }
+            raise AssertionError(url)
+        self.assertEqual(polymarket_winner("abc", get=get, now=1_800_000_000), "Down")
 
     def test_fee_matches_the_published_table(self):
         # 100 shares at 50c, rate 0.05: $1.25. Rate 0.07, the older crypto schedule: $1.75.

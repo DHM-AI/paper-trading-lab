@@ -120,6 +120,25 @@ def _align(now, step):
     return int(now // step) * step
 
 
+def fetch_gamma_market(slug, get=get_json):
+    """The list query drops some markets after they close. The slug URL still has them."""
+    try:
+        payload = get(f"{GAMMA}/markets?slug={slug}")
+    except Exception:
+        payload = None
+    if isinstance(payload, list) and payload:
+        return payload[0]
+    if isinstance(payload, dict) and payload.get("slug"):
+        return payload
+    try:
+        payload = get(f"{GAMMA}/markets/slug/{slug}")
+    except Exception:
+        return None
+    if isinstance(payload, dict) and payload.get("slug"):
+        return payload
+    return None
+
+
 def discover_polymarket(now, get=get_json):
     found = []
     for asset in ("btc", "eth"):
@@ -128,14 +147,9 @@ def discover_polymarket(now, get=get_json):
             for off in (-1, 0, 1):
                 ts = base + off * step
                 slug = f"{asset}-updown-{window}-{ts}"
-                try:
-                    payload = get(f"{GAMMA}/markets?slug={slug}")
-                except Exception:
+                market = fetch_gamma_market(slug, get)
+                if not market:
                     continue
-                markets = payload if isinstance(payload, list) else []
-                if not markets:
-                    continue
-                market = markets[0]
                 end = _parse_iso(market.get("endDate"))
                 if end is None:
                     continue
@@ -198,14 +212,9 @@ def resolve_polymarket(market, now=None):
 
 
 def polymarket_winner(slug, get=get_json, now=None):
-    try:
-        payload = get(f"{GAMMA}/markets?slug={slug}")
-    except Exception:
+    market = fetch_gamma_market(slug, get)
+    if not market:
         return None
-    markets = payload if isinstance(payload, list) else []
-    if not markets:
-        return None
-    market = markets[0]
     end = _parse_iso(market.get("endDate"))
     return resolve_polymarket({
         "closed": bool(market.get("closed")),
