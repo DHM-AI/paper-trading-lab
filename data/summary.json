@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:20:03Z",
+  "generated_at": "2026-12-16T02:31:00Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -112,19 +112,19 @@
   },
   "memecoin_graduation": {
     "last_run_started": "2026-12-15T20:45:34",
-    "last_run_ended": "2026-12-15T20:44:58",
-    "seen": 1700,
+    "last_run_ended": "2026-12-16T02:30:52",
+    "seen": 1702,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 190,
+        "trades": 191,
         "wins": 81,
-        "losses": 109,
-        "mean_net_pct": 3.2264,
-        "equity_usd": 110.6049,
-        "net_pct": 10.6049,
+        "losses": 110,
+        "mean_net_pct": 3.0527,
+        "equity_usd": 109.9424,
+        "net_pct": 9.9424,
         "late_exits": 0
       },
       "B": {
@@ -140,14 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "CALLOTO",
-        "logged_at": "2026-12-16T01:22:30",
-        "net": -0.064,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 303
-      },
       {
         "symbol": "uncommon",
         "logged_at": "2026-12-16T01:30:09",
@@ -200,6 +192,14 @@
         "symbol": "MIMI",
         "logged_at": "2026-12-16T02:20:00",
         "net": -0.8158,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "MIMI",
+        "logged_at": "2026-12-16T02:26:42",
+        "net": -0.2995,
         "armB": false,
         "late_exit": false,
         "hold_s": 313
