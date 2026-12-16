@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T11:40:55Z",
+  "generated_at": "2026-12-16T11:48:38Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-16T08:17:20",
     "last_run_ended": "2026-12-16T08:16:39",
-    "seen": 1782,
+    "seen": 1787,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 205,
-        "wins": 86,
+        "trades": 206,
+        "wins": 87,
         "losses": 119,
-        "mean_net_pct": 2.4523,
-        "equity_usd": 108.1334,
-        "net_pct": 8.1334,
+        "mean_net_pct": 2.4902,
+        "equity_usd": 108.3555,
+        "net_pct": 8.3555,
         "late_exits": 0
       },
       "B": {
@@ -140,14 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "NOJAK",
-        "logged_at": "2026-12-16T05:01:38",
-        "net": -0.44,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
       {
         "symbol": "YAPP",
         "logged_at": "2026-12-16T07:20:45",
@@ -203,6 +195,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 308
+      },
+      {
+        "symbol": "TITS",
+        "logged_at": "2026-12-16T11:38:41",
+        "net": 0.1027,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 307
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49751659975"
