@@ -134,12 +134,13 @@ def sample(state, resolutions, series, spots):
         append_jsonl(SNAPSHOTS, row)
         state["snapshots"] += 1
         wrote += 1
-    # Windows that have rolled off the slug scan can still be waiting on a resolution.
+    # The list query drops a market after it closes. Keep asking the slug URL
+    # for every ended Polymarket market we logged in the last day.
     for mid, meta in list(state["markets"].items()):
         if meta.get("venue") != "polymarket" or mid in resolutions:
             continue
         end = meta.get("end_ts") or 0
-        if now - 90 * 60 <= end <= now - 20 * 60:
+        if end and now - 24 * 3600 <= end <= now - 30:
             winner = polymarket_winner(mid, now=now)
             if winner:
                 record_resolution(resolutions, mid, winner, "polymarket")
