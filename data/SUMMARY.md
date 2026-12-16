@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-16T21:49:44Z UTC.
+Generated 2026-12-16T21:51:15Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-16T19:49:19, ended 2026-12-16T19:48:34. Seen mints 1876. Open holds 1.
+Last run started 2026-12-16T19:49:19, ended 2026-12-16T19:48:34. Seen mints 1882. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49889035658
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 247 | 105 | 142 | +1.59% | $105.42 | +5.42% | 0 |
+| A | 252 | 106 | 146 | +0.84% | $101.61 | +1.61% | 0 |
 | B | 28 | 15 | 13 | +27.50% | $115.63 | +15.63% | 0 |
 
 Recent exits:
 
+- 2026-12-16T21:49:21 pumpcraft arm A net -100.00%
+- 2026-12-16T21:49:21 ZackD arm A net +31.00%
+- 2026-12-16T21:37:39 Berentstei arm A net -100.00%
+- 2026-12-16T21:37:39 Memeland arm A net -1.38%
+- 2026-12-16T21:21:11 AGORIA arm A net -11.61%
 - 2026-12-16T21:13:28 SpaceChip arm A net -27.96%
 - 2026-12-16T21:09:41 FROK arm A net +21.95%
 - 2026-12-16T21:09:00 Anna arm B net -57.17%
-- 2026-12-16T21:04:29 Neurex arm A net -96.30%
-- 2026-12-16T20:58:38 AGORIA arm A net +190.04%
-- 2026-12-16T20:47:06 Rudolph arm A net -11.86%
-- 2026-12-16T20:44:42 OpenNeon arm A net -4.99%
-- 2026-12-16T20:31:37 🛡️ arm A net +5.73%
 
 ## Trend
 
