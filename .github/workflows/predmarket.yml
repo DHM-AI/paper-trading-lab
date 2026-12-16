@@ -1,0 +1,109 @@
+name: Prediction market paper
+
+on:
+  schedule:
+    # Backup only. A normal session asks for the next run when it finishes.
+    # Minute 17, not 0. GitHub drops some schedules that fire at the top of the hour.
+    - cron: "17 */6 * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/predmarket.yml"
+      - "bots/predmarket/**"
+      - "bots/paper_http.py"
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Minutes to log (capped at 345, about 5h45m)"
+        required: false
+        default: "345"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: predmarket-paper
+  cancel-in-progress: false
+
+jobs:
+  paper:
+    name: predmarket
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore paper state
+        run: bash scripts/sync_data_branch.sh restore
+
+      - name: Log books and score paper rules
+        id: paper
+        env:
+          CHECKPOINT_HOOK: bash ${{ github.workspace }}/scripts/sync_data_branch.sh commit predmarket
+          CHECKPOINT_SEC: "1800"
+          PYTHONUNBUFFERED: "1"
+          MINUTES: ${{ github.event.inputs.minutes || '345' }}
+          MINUTES_CAP: "345"
+        run: |
+          set -euo pipefail
+          mkdir -p bots/predmarket/data
+          touch bots/predmarket/data/bot.log
+          M=$(python3 -c 'import os,sys
+          m=float(os.environ["MINUTES"]); cap=float(os.environ["MINUTES_CAP"])
+          if m != m or m <= 0: sys.exit("minutes must be a positive number")
+          print(min(m, cap))')
+          echo "running predmarket for ${M} minutes"
+          python3 -u bots/predmarket/live_paper.py --minutes "$M" 2>&1 | tee -a bots/predmarket/data/bot.log
+
+      - name: Publish state
+        if: always()
+        run: |
+          set -euo pipefail
+          bash scripts/sync_data_branch.sh commit predmarket
+          git fetch origin data
+          git log -1 --format='%H %s' origin/data
+
+      # GITHUB_TOKEN pushes do not start on.push workflows. Dispatch does.
+      # Skip when another run of this workflow is already queued, so a manual
+      # dispatch during this session does not stack a second chain.
+      - name: Queue the next run
+        if: always() && (steps.paper.outcome == 'success' || steps.paper.outcome == 'failure')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PAPER_OUTCOME: ${{ steps.paper.outcome }}
+        run: |
+          set -euo pipefail
+          elapsed=0
+          if started=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" --jq .run_started_at); then
+            elapsed=$(( $(date +%s) - $(date -d "$started" +%s) ))
+          fi
+          if [ "$PAPER_OUTCOME" != "success" ] && [ "$elapsed" -lt 1800 ]; then
+            echo "not chaining: outcome=${PAPER_OUTCOME} elapsed=${elapsed}s"
+            exit 0
+          fi
+          waiting=0
+          for st in queued in_progress waiting requested pending; do
+            n=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/predmarket.yml/runs?status=${st}&per_page=20" \
+              --jq "[.workflow_runs[] | select(.id != ${GITHUB_RUN_ID})] | length")
+            waiting=$((waiting + n))
+          done
+          if [ "$waiting" -gt 0 ]; then
+            echo "not chaining: ${waiting} other predmarket run(s) already queued"
+            exit 0
+          fi
+          printf '%s\n' '{"ref":"main","inputs":{"minutes":"345"}}' \
+            | gh api --method POST \
+              -H "Accept: application/vnd.github+json" \
+              "/repos/${GITHUB_REPOSITORY}/actions/workflows/predmarket.yml/dispatches" \
+              --input -
+          echo "queued next predmarket run"

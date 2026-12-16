@@ -1,6 +1,6 @@
 # Paper trading lab
 
-Two bots paper-trade Solana memecoins on GitHub Actions. They do not place orders, hold a wallet, or use an API key. Prices and pool data come from public endpoints that do not need a key: Jupiter's lite API, GeckoTerminal, RugCheck, and the public Solana RPC. Nothing in this repo is a recommendation to trade.
+Five paper books run on GitHub Actions. They do not place orders, hold a wallet, sign anything, or use an API key. Prices come from public endpoints that do not need a key: Jupiter's lite API, GeckoTerminal, RugCheck, the public Solana RPC, Coinbase Exchange candles, OKX funding history (Binance or Bybit if OKX does not answer), and the Polymarket and Kalshi public market APIs. Nothing in this repo is a recommendation to trade.
 
 The machines these bots used to run on would sleep, which froze the paper books and made the results useless. Here each bot is a workflow that runs for just under six hours, writes its state to the `data` branch, and the next run picks that state up. GitHub's job limit is six hours, so a run stops itself around 5h50m (Corki) or 5h45m plus the last 5-minute holds (memecoin graduation) and the following cron starts the next one. There is a gap of about ten minutes between runs, plus whatever delay GitHub adds to the schedule.
 
@@ -17,8 +17,11 @@ After the first run, read:
 - `data/memecoin/live_paper_log.jsonl` for every graduation entry and exit
 - `data/memecoin/seen.json` for mints already considered
 - `data/memecoin/bot.log` for the graduation text log
+- `data/trend/backtest.json` for the 2022-01-01 daily trend backtest, and `data/trend/state.json` for the live $100 book
+- `data/carry/result.json` for current annualized funding and the replay of the public funding history
+- `data/predmarket/snapshots.jsonl` for each minute of up/down books, and `data/predmarket/rules.json` for the two paper rules
 
-`SUMMARY.md` is rewritten at every checkpoint (about every 30 minutes) and again when the job exits.
+`SUMMARY.md` is rewritten at every checkpoint (about every 30 minutes for the long jobs, and at the end of every short job) and again when the job exits.
 
 ### Corki equity
 
@@ -41,18 +44,33 @@ The live script records a return, not a dollar size. The summary turns that into
 
 Exits more than 90 seconds late are flagged `late_exit`. That happens when a job died during the five-minute hold. Those rows are still in the log, and they are not a clean five-minute fill.
 
+### Trend
+
+[bots/trend](bots/trend) paper-trades BTC, ETH, and SOL on Coinbase daily candles. Each coin is a third of a $100 book. Arm A holds the coin when the last completed close is above its 200-day average. Arm B, on Mondays, holds the coin when the 28-day return is above 0. Otherwise the sleeve is cash. A trade pays 0.6% per side. The same script writes the backtest from 2022-01-01 through the latest completed day, with CAGR, max drawdown, trade count, and a buy-and-hold sleeve. The workflow is hourly and the book acts once per UTC day, after 00:05. A later hour the same day catches a missed run.
+
+### Carry
+
+[bots/carry](bots/carry) watches public perpetual funding for BTC, ETH, and SOL. It prefers OKX. If that host does not answer, it tries Binance USDM futures and then Bybit. The paper rule is long $100 of spot and short $100 of perp when the trailing 7-day realized funding, annualized, is above 10%, and flat when it falls below 3%. Positive funding is credited to the short. Entering or leaving pays 0.1% on each leg. Each run logs the latest annualized rate and replays every settlement the venue still serves.
+
+### Prediction markets
+
+[bots/predmarket](bots/predmarket) logs active 15-minute and 1-hour BTC and ETH up/down markets on Polymarket, and Kalshi's public 15-minute markets when that API answers without a key. Once a minute it records the best bid, ask, and mid, the time left, and the Coinbase spot. After a market resolves it stores the outcome. Two rules are then scored on the Polymarket rows, filled at the ask, with that market's taker fee (`shares * rate * price * (1 - price)` from `feeSchedule`). One buys the side priced above 0.85 with under two minutes left. The other buys the side the last five minutes of Coinbase spot favors when that side is priced below 0.60. Kalshi quotes are logged and not scored. The job runs about 5h45m and then queues the next one, same as the memecoin job.
+
 ## How a run stays under six hours
 
 | Workflow | Backup cron (UTC) | Default length | Concurrency group |
 | --- | --- | --- | --- |
 | [Corki paper](.github/workflows/corki.yml) | minute 17, every 6 hours | 350 min | `corki-paper` |
 | [Memecoin graduation paper](.github/workflows/memecoin.yml) | minute 17, every 6 hours | 345 min scan, then up to 5 min to finish holds | `memecoin-paper` |
+| [Trend paper](.github/workflows/trend.yml) | minute 17, every hour | one daily decision, a few minutes | `trend-paper` |
+| [Carry paper](.github/workflows/carry.yml) | minute 17, every hour | one funding pass, a few minutes | `carry-paper` |
+| [Prediction market paper](.github/workflows/predmarket.yml) | minute 17, every 6 hours | 345 min | `predmarket-paper` |
 
-The cron is only a backup. GitHub created no `schedule` runs for the first copy of these workflows. Each job asks GitHub to queue the next run when the paper step finishes a normal session, or any session that lasted at least 30 minutes. That request uses the job's `GITHUB_TOKEN` (`actions: write`). A commit made with that token, including every commit on the `data` branch, does not start `on.push` workflows, so the paper books cannot loop by saving state. The concurrency group holds the queued run until the current one exits.
+The cron is only a backup for the three long jobs. GitHub created no `schedule` runs for the first copy of the Corki and memecoin workflows. Those two, and the prediction-market logger, ask GitHub to queue the next run when the paper step finishes a normal session, or any session that lasted at least 30 minutes. That request uses the job's `GITHUB_TOKEN` (`actions: write`). A commit made with that token, including every commit on the `data` branch, does not start `on.push` workflows, so the paper books cannot loop by saving state. The concurrency group holds the queued run until the current one exits. Trend and carry are short hourly jobs. They do not queue a follow-up, because a dispatch at the end would start the next pass immediately.
 
-Pushing a change to a workflow file on `main` also starts that bot. The Actions button can start one too. The minutes field is capped so a manual run stays under the 6-hour job limit. `cancel-in-progress` is false.
+Pushing a change to a workflow file on `main` also starts that bot. The Actions button can start one too. The minutes field on the long jobs is capped so a manual run stays under the 6-hour job limit. `cancel-in-progress` is false.
 
-Both jobs request `contents: write` and push checkpoints to `data` with the built-in `GITHUB_TOKEN`.
+The jobs request `contents: write` and push checkpoints to `data` with the built-in `GITHUB_TOKEN`.
 
 ## Run a short copy locally
 
@@ -60,6 +78,11 @@ Both jobs request `contents: write` and push checkpoints to `data` with the buil
 pip install -r bots/corki/requirements.txt
 python3 bots/corki/bot.py --minutes 5
 python3 bots/memecoin_graduation/live_paper.py --minutes 5
+python3 bots/trend/backtest.py
+python3 bots/trend/live_paper.py
+python3 bots/carry/live_paper.py
+python3 bots/predmarket/live_paper.py --minutes 2
+python3 -m unittest discover -s tests -v
 ```
 
 Local `data/` directories are gitignored. To publish them the way Actions does, `scripts/sync_data_branch.sh` restores and commits the `data` branch. The historical graduation backtest needs `memelaunch_v1.csv.gz`, which is not in this repo; the live bot does not use it.

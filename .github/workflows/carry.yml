@@ -1,0 +1,59 @@
+name: Carry paper
+
+on:
+  schedule:
+    # Hourly. Each run logs the latest funding and extends the backfill, so a
+    # missed hour is caught by the next one. Minute 17, not 0.
+    - cron: "17 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/carry.yml"
+      - "bots/carry/**"
+      - "bots/paper_http.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: carry-paper
+  cancel-in-progress: false
+
+jobs:
+  paper:
+    name: carry
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore paper state
+        run: bash scripts/sync_data_branch.sh restore
+
+      - name: Funding backfill and current rates
+        env:
+          CHECKPOINT_HOOK: bash ${{ github.workspace }}/scripts/sync_data_branch.sh commit carry
+          PYTHONUNBUFFERED: "1"
+        run: |
+          set -euo pipefail
+          mkdir -p bots/carry/data
+          touch bots/carry/data/bot.log
+          python3 -u bots/carry/live_paper.py 2>&1 | tee -a bots/carry/data/bot.log
+
+      - name: Publish state
+        if: always()
+        run: |
+          set -euo pipefail
+          bash scripts/sync_data_branch.sh commit carry
+          git fetch origin data
+          git log -1 --format='%H %s' origin/data
