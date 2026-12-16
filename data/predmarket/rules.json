@@ -9,24 +9,24 @@
   },
   "rules": {
     "favorite_2m": {
-      "sample_size": 8,
+      "sample_size": 19,
       "signals": 19,
-      "unresolved": 11,
-      "wins": 8,
-      "losses": 0,
-      "hit_rate": 1.0,
-      "hit_rate_pct": 100.0,
-      "avg_pnl_per_usd": 0.016801
+      "unresolved": 0,
+      "wins": 18,
+      "losses": 1,
+      "hit_rate": 0.947368,
+      "hit_rate_pct": 94.7368,
+      "avg_pnl_per_usd": -0.037987
     },
     "spot_momentum": {
-      "sample_size": 30,
-      "signals": 62,
-      "unresolved": 32,
-      "wins": 17,
-      "losses": 13,
-      "hit_rate": 0.566667,
-      "hit_rate_pct": 56.6667,
-      "avg_pnl_per_usd": 0.1113
+      "sample_size": 54,
+      "signals": 64,
+      "unresolved": 10,
+      "wins": 25,
+      "losses": 29,
+      "hit_rate": 0.462963,
+      "hit_rate_pct": 46.2963,
+      "avg_pnl_per_usd": -0.087606
     }
   },
   "trades": {
@@ -45,9 +45,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 28.8,
         "spot": 43381.92,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": true,
+        "pnl_per_usd": 0.000951
       },
       {
         "market_id": "btc-updown-15m-1797433200",
@@ -63,9 +63,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 88.8,
         "spot": 43199.58,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": true,
+        "pnl_per_usd": 0.001904
       },
       {
         "market_id": "btc-updown-15m-1797434100",
@@ -99,9 +99,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 28.7,
         "spot": 1310.69,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": true,
+        "pnl_per_usd": 0.000991
       },
       {
         "market_id": "btc-updown-15m-1797435900",
@@ -117,9 +117,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 28.8,
         "spot": 42774.01,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": true,
+        "pnl_per_usd": 0.019389
       },
       {
         "market_id": "eth-updown-15m-1797435900",
@@ -135,9 +135,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 88.8,
         "spot": 1312.1,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": true,
+        "pnl_per_usd": 0.01
       },
       {
         "market_id": "eth-updown-15m-1797437700",
@@ -171,9 +171,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 88.7,
         "spot": 1314.23,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": true,
+        "pnl_per_usd": 0.000991
       },
       {
         "market_id": "btc-updown-15m-1797439500",
@@ -261,9 +261,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 28.7,
         "spot": 42906.36,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": true,
+        "pnl_per_usd": 0.029384
       },
       {
         "market_id": "btc-updown-15m-1797444000",
@@ -279,9 +279,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 88.7,
         "spot": 42609.41,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": true,
+        "pnl_per_usd": 0.029384
       },
       {
         "market_id": "btc-updown-15m-1797444900",
@@ -297,9 +297,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 88.7,
         "spot": 42640.01,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": true,
+        "pnl_per_usd": 0.009596
       },
       {
         "market_id": "eth-updown-15m-1797445800",
@@ -351,9 +351,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 88.7,
         "spot": 1351.48,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": true,
+        "pnl_per_usd": 0.04125
       },
       {
         "market_id": "eth-updown-15m-1797452100",
@@ -369,9 +369,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 28.7,
         "spot": 1351.8,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": false,
+        "pnl_per_usd": -1.0
       }
     ],
     "spot_momentum": [
@@ -389,9 +389,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 508.8,
         "spot": 43268.8,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "btc-updown-1h-1797433200",
@@ -425,9 +425,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 508.8,
         "spot": 1332.91,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "eth-updown-1h-1797433200",
@@ -443,9 +443,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 3208.8,
         "spot": 1332.91,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "btc-updown-15m-1797434100",
@@ -479,9 +479,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 6928.8,
         "spot": 43233.18,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "eth-updown-15m-1797434100",
@@ -515,9 +515,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 6928.8,
         "spot": 1329.74,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": true,
+        "pnl_per_usd": 0.99005
       },
       {
         "market_id": "btc-updown-15m-1797435000",
@@ -569,9 +569,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1768.8,
         "spot": 43037.92,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "eth-updown-15m-1797435900",
@@ -587,9 +587,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1768.8,
         "spot": 1319.02,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "btc-updown-15m-1797436800",
@@ -605,9 +605,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1768.8,
         "spot": 42904.5,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "eth-updown-15m-1797436800",
@@ -695,9 +695,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 7168.8,
         "spot": 1313.11,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": true,
+        "pnl_per_usd": 0.99005
       },
       {
         "market_id": "btc-updown-15m-1797438600",
@@ -821,9 +821,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1768.7,
         "spot": 42920.0,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "btc-updown-1h-1797444000",
@@ -839,9 +839,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 7168.7,
         "spot": 42920.0,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": true,
+        "pnl_per_usd": 0.99005
       },
       {
         "market_id": "eth-updown-15m-1797441300",
@@ -857,9 +857,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1768.7,
         "spot": 1313.81,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": true,
+        "pnl_per_usd": 0.951223
       },
       {
         "market_id": "eth-updown-1h-1797444000",
@@ -893,9 +893,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1768.7,
         "spot": 42859.98,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "eth-updown-15m-1797442200",
@@ -911,9 +911,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1768.7,
         "spot": 1313.38,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "btc-updown-15m-1797443100",
@@ -947,9 +947,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1768.7,
         "spot": 1314.12,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "btc-updown-15m-1797444000",
@@ -965,9 +965,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1768.7,
         "spot": 43071.95,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "eth-updown-15m-1797444000",
@@ -983,9 +983,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1768.7,
         "spot": 1323.7,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": true,
+        "pnl_per_usd": 0.951223
       },
       {
         "market_id": "btc-updown-15m-1797444900",
@@ -1001,9 +1001,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1768.7,
         "spot": 42628.25,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "btc-updown-1h-1797447600",
@@ -1181,9 +1181,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1768.7,
         "spot": 43330.56,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "btc-updown-1h-1797451200",
@@ -1217,9 +1217,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1768.7,
         "spot": 1341.22,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": true,
+        "pnl_per_usd": 0.99005
       },
       {
         "market_id": "eth-updown-1h-1797451200",
@@ -1325,9 +1325,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1768.7,
         "spot": 43584.01,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "eth-updown-15m-1797451200",
@@ -1343,9 +1343,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1768.7,
         "spot": 1345.31,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "btc-updown-15m-1797452100",
@@ -1361,9 +1361,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1768.7,
         "spot": 43749.28,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": true,
+        "pnl_per_usd": 0.95122
       },
       {
         "market_id": "btc-updown-1h-1797454800",
@@ -1397,9 +1397,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1768.7,
         "spot": 1350.58,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": true,
+        "pnl_per_usd": 1.116442
       },
       {
         "market_id": "eth-updown-1h-1797454800",
@@ -1490,12 +1490,48 @@
         "winner": null,
         "won": null,
         "pnl_per_usd": null
+      },
+      {
+        "market_id": "btc-updown-15m-1797454800",
+        "venue": "polymarket",
+        "asset": "BTC",
+        "window": "15m",
+        "question": "Bitcoin Up or Down - December 16, 4:00PM-4:15PM ET",
+        "ts": 1797453925,
+        "logged_at": "2026-12-16T20:45:25Z",
+        "side": "Down",
+        "ask": 0.51,
+        "fee_rate": 0.05,
+        "fee_exponent": 1.0,
+        "seconds_to_close": 1774.7,
+        "spot": 43736.25,
+        "winner": null,
+        "won": null,
+        "pnl_per_usd": null
+      },
+      {
+        "market_id": "eth-updown-15m-1797454800",
+        "venue": "polymarket",
+        "asset": "ETH",
+        "window": "15m",
+        "question": "Ethereum Up or Down - December 16, 4:00PM-4:15PM ET",
+        "ts": 1797453925,
+        "logged_at": "2026-12-16T20:45:25Z",
+        "side": "Down",
+        "ask": 0.51,
+        "fee_rate": 0.01,
+        "fee_exponent": 1.0,
+        "seconds_to_close": 1774.7,
+        "spot": 1350.24,
+        "winner": null,
+        "won": null,
+        "pnl_per_usd": null
       }
     ]
   },
-  "generated_at": "2026-12-16T20:44:31Z",
-  "snapshots": 3437,
-  "markets_found": 114,
+  "generated_at": "2026-12-16T20:45:29Z",
+  "snapshots": 3447,
+  "markets_found": 118,
   "markets": [
     {
       "market_id": "btc-updown-15m-1797432300",
@@ -2335,7 +2371,7 @@
       "question": "Bitcoin Up or Down - December 16, 3:00PM-4:00PM ET",
       "end_ts": 1797454800.0,
       "first_seen": "2026-12-16T19:00:34Z",
-      "last_seen": "2026-12-16T20:43:32Z"
+      "last_seen": "2026-12-16T20:45:26Z"
     },
     {
       "market_id": "eth-updown-15m-1797448500",
@@ -2355,7 +2391,7 @@
       "question": "Ethereum Up or Down - December 16, 3:00PM-4:00PM ET",
       "end_ts": 1797454800.0,
       "first_seen": "2026-12-16T19:00:35Z",
-      "last_seen": "2026-12-16T20:43:33Z"
+      "last_seen": "2026-12-16T20:45:27Z"
     },
     {
       "market_id": "KXBTC15M-26DEC161415-15",
@@ -2515,7 +2551,7 @@
       "question": "Bitcoin Up or Down - December 16, 4:00PM-5:00PM ET",
       "end_ts": 1797458400.0,
       "first_seen": "2026-12-16T20:00:32Z",
-      "last_seen": "2026-12-16T20:43:32Z"
+      "last_seen": "2026-12-16T20:45:26Z"
     },
     {
       "market_id": "eth-updown-15m-1797452100",
@@ -2535,7 +2571,7 @@
       "question": "Ethereum Up or Down - December 16, 4:00PM-5:00PM ET",
       "end_ts": 1797458400.0,
       "first_seen": "2026-12-16T20:00:33Z",
-      "last_seen": "2026-12-16T20:43:33Z"
+      "last_seen": "2026-12-16T20:45:27Z"
     },
     {
       "market_id": "KXBTC15M-26DEC161515-15",
@@ -2565,7 +2601,7 @@
       "question": "Bitcoin Up or Down - December 16, 3:30PM-3:45PM ET",
       "end_ts": 1797453900.0,
       "first_seen": "2026-12-16T20:15:32Z",
-      "last_seen": "2026-12-16T20:43:31Z"
+      "last_seen": "2026-12-16T20:45:25Z"
     },
     {
       "market_id": "eth-updown-15m-1797453000",
@@ -2575,7 +2611,7 @@
       "question": "Ethereum Up or Down - December 16, 3:30PM-3:45PM ET",
       "end_ts": 1797453900.0,
       "first_seen": "2026-12-16T20:15:33Z",
-      "last_seen": "2026-12-16T20:43:32Z"
+      "last_seen": "2026-12-16T20:45:26Z"
     },
     {
       "market_id": "KXETH15M-26DEC161530-30",
@@ -2605,7 +2641,7 @@
       "question": "Bitcoin Up or Down - December 16, 3:45PM-4:00PM ET",
       "end_ts": 1797454800.0,
       "first_seen": "2026-12-16T20:30:31Z",
-      "last_seen": "2026-12-16T20:43:31Z"
+      "last_seen": "2026-12-16T20:45:25Z"
     },
     {
       "market_id": "eth-updown-15m-1797453900",
@@ -2615,7 +2651,7 @@
       "question": "Ethereum Up or Down - December 16, 3:45PM-4:00PM ET",
       "end_ts": 1797454800.0,
       "first_seen": "2026-12-16T20:30:32Z",
-      "last_seen": "2026-12-16T20:43:32Z"
+      "last_seen": "2026-12-16T20:45:26Z"
     },
     {
       "market_id": "KXBTC15M-26DEC161545-45",
@@ -2636,6 +2672,46 @@
       "end_ts": 1797453900.0,
       "first_seen": "2026-12-16T20:30:33Z",
       "last_seen": "2026-12-16T20:43:33Z"
+    },
+    {
+      "market_id": "btc-updown-15m-1797454800",
+      "venue": "polymarket",
+      "asset": "BTC",
+      "window": "15m",
+      "question": "Bitcoin Up or Down - December 16, 4:00PM-4:15PM ET",
+      "end_ts": 1797455700.0,
+      "first_seen": "2026-12-16T20:45:25Z",
+      "last_seen": "2026-12-16T20:45:25Z"
+    },
+    {
+      "market_id": "eth-updown-15m-1797454800",
+      "venue": "polymarket",
+      "asset": "ETH",
+      "window": "15m",
+      "question": "Ethereum Up or Down - December 16, 4:00PM-4:15PM ET",
+      "end_ts": 1797455700.0,
+      "first_seen": "2026-12-16T20:45:26Z",
+      "last_seen": "2026-12-16T20:45:26Z"
+    },
+    {
+      "market_id": "KXBTC15M-26DEC161600-00",
+      "venue": "kalshi",
+      "asset": "BTC",
+      "window": "15m",
+      "question": "BTC price up in next 15 mins?",
+      "end_ts": 1797454800.0,
+      "first_seen": "2026-12-16T20:45:27Z",
+      "last_seen": "2026-12-16T20:45:27Z"
+    },
+    {
+      "market_id": "KXETH15M-26DEC161600-00",
+      "venue": "kalshi",
+      "asset": "ETH",
+      "window": "15m",
+      "question": "ETH price up in next 15 mins?",
+      "end_ts": 1797454800.0,
+      "first_seen": "2026-12-16T20:45:27Z",
+      "last_seen": "2026-12-16T20:45:27Z"
     }
   ],
   "kalshi_errors": []
