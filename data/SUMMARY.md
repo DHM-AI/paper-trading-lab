@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-16T01:32:43Z UTC.
+Generated 2026-12-16T01:49:41Z UTC.
 
 ## Corki
 
@@ -34,24 +34,24 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-15T20:45:34, ended 2026-12-15T20:44:58. Seen mints 1684. Open holds 1.
+Last run started 2026-12-15T20:45:34, ended 2026-12-15T20:44:58. Seen mints 1690. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49643217572
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 182 | 80 | 102 | +5.15% | $118.08 | +18.08% | 0 |
+| A | 185 | 81 | 104 | +5.00% | $117.80 | +17.80% | 0 |
 | B | 21 | 12 | 9 | +35.04% | $114.92 | +14.92% | 0 |
 
 Recent exits:
 
+- 2026-12-16T01:47:54 RANKD arm A net +59.87%
+- 2026-12-16T01:30:09 uncommon arm A net -64.81%
+- 2026-12-16T01:22:30 CALLOTO arm A net -6.40%
 - 2026-12-16T01:07:43 CYBORG21 arm A net -26.61%
 - 2026-12-16T01:05:37 ANIMAKER arm A net +15.52%
 - 2026-12-16T01:01:05 OMNI arm A net -54.66%
 - 2026-12-16T00:54:28 OPENWORM arm A net -63.59%
 - 2026-12-16T00:43:37 MEMEVIRUS arm A net -28.40%
-- 2026-12-16T00:43:16 backrooms arm A net -54.89%
-- 2026-12-16T00:14:14 FAIR arm A net -8.59%
-- 2026-12-15T23:59:57 HI-001 arm A net +14.68%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.

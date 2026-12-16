@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:32:43Z",
+  "generated_at": "2026-12-16T01:49:41Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-15T20:45:34",
     "last_run_ended": "2026-12-15T20:44:58",
-    "seen": 1684,
-    "open_trades": 1,
+    "seen": 1690,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 182,
-        "wins": 80,
-        "losses": 102,
-        "mean_net_pct": 5.1471,
-        "equity_usd": 118.0821,
-        "net_pct": 18.0821,
+        "trades": 185,
+        "wins": 81,
+        "losses": 104,
+        "mean_net_pct": 5.0023,
+        "equity_usd": 117.7962,
+        "net_pct": 17.7962,
         "late_exits": 0
       },
       "B": {
@@ -140,30 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "HI-001",
-        "logged_at": "2026-12-15T23:59:57",
-        "net": 0.1468,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
-      {
-        "symbol": "FAIR",
-        "logged_at": "2026-12-16T00:14:14",
-        "net": -0.0859,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
-      {
-        "symbol": "backrooms",
-        "logged_at": "2026-12-16T00:43:16",
-        "net": -0.5489,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
       {
         "symbol": "MEMEVIRUS",
         "logged_at": "2026-12-16T00:43:37",
@@ -203,6 +179,30 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 314
+      },
+      {
+        "symbol": "CALLOTO",
+        "logged_at": "2026-12-16T01:22:30",
+        "net": -0.064,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 303
+      },
+      {
+        "symbol": "uncommon",
+        "logged_at": "2026-12-16T01:30:09",
+        "net": -0.6481,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "RANKD",
+        "logged_at": "2026-12-16T01:47:54",
+        "net": 0.5987,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49643217572"
