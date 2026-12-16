@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:47:49Z",
+  "generated_at": "2026-12-16T05:03:45Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-16T02:31:37",
     "last_run_ended": "2026-12-16T02:30:52",
-    "seen": 1719,
+    "seen": 1727,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 195,
+        "trades": 198,
         "wins": 84,
-        "losses": 111,
-        "mean_net_pct": 2.9884,
-        "equity_usd": 109.9308,
-        "net_pct": 9.9308,
+        "losses": 114,
+        "mean_net_pct": 2.1084,
+        "equity_usd": 106.3365,
+        "net_pct": 6.3365,
         "late_exits": 0
       },
       "B": {
@@ -140,30 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "MIMI",
-        "logged_at": "2026-12-16T02:17:54",
-        "net": -0.0343,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
-      {
-        "symbol": "CATE",
-        "logged_at": "2026-12-16T02:19:39",
-        "net": -0.8581,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
-      {
-        "symbol": "MIMI",
-        "logged_at": "2026-12-16T02:20:00",
-        "net": -0.8158,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
       {
         "symbol": "MIMI",
         "logged_at": "2026-12-16T02:26:42",
@@ -203,6 +179,30 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 309
+      },
+      {
+        "symbol": "2AGENTS",
+        "logged_at": "2026-12-16T04:43:26",
+        "net": -0.5208,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "chipto",
+        "logged_at": "2026-12-16T04:57:11",
+        "net": -0.6918,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "NOJAK",
+        "logged_at": "2026-12-16T05:01:38",
+        "net": -0.44,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49702239882"
