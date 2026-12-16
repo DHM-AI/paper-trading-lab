@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-16T14:56:28Z UTC.
+Generated 2026-12-16T14:59:39Z UTC.
 
 ## Corki
 
@@ -54,4 +54,46 @@ Recent exits:
 - 2026-12-16T09:23:37 fwog arm A net +100.71%
 - 2026-12-16T08:59:32 MCU arm B net -1.30%
 
-Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.
+## Trend
+
+BTC, ETH, and SOL, each a third of a $100 paper book. Arm A holds a coin when the last completed Coinbase daily close is above its 200-day average, and holds cash otherwise. It decides once a day after 00:05 UTC. Arm B decides on Mondays and holds a coin when the 28-day return is above 0. Fills pay 0.6% per side. Equity is marked at the last completed close. An open coin has not paid the exit fee yet. The buy-and-hold book buys each coin once and does not sell.
+
+No backtest on this branch yet.
+
+No live decision yet.
+
+## Carry
+
+Delta-neutral paper carry on BTC, ETH, and SOL. $100 notional per coin, long spot and short the perpetual, when the trailing 7-day realized funding annualized is above 10%. Flat again when it falls below 3%. Positive funding is credited to the short. Each entry and each exit pays 0.1% on the spot leg and 0.1% on the perp leg. The figure below replays every settlement the public history returned.
+
+No carry result on this branch yet.
+
+## Prediction markets
+
+Read-only log of active BTC and ETH up/down markets on Polymarket (15-minute and 1-hour) and on Kalshi when the public API answers. Each minute records the best bid, ask, and mid, the time left, and the Coinbase spot. Two paper rules are scored after resolution on Polymarket, filled at the ask. The taker fee is shares times the market's feeSchedule rate times price times (1 minus price). Kalshi rows are logged and not scored.
+
+Snapshots 10. Markets found 10.
+
+Markets:
+
+- polymarket BTC 15m Bitcoin Up or Down - December 16, 9:45AM-10:00AM ET
+- polymarket BTC 15m Bitcoin Up or Down - December 16, 10:00AM-10:15AM ET
+- polymarket BTC 1h Bitcoin Up or Down - December 16, 9:00AM-10:00AM ET
+- polymarket BTC 1h Bitcoin Up or Down - December 16, 10:00AM-11:00AM ET
+- polymarket ETH 15m Ethereum Up or Down - December 16, 9:45AM-10:00AM ET
+- polymarket ETH 15m Ethereum Up or Down - December 16, 10:00AM-10:15AM ET
+- polymarket ETH 1h Ethereum Up or Down - December 16, 9:00AM-10:00AM ET
+- polymarket ETH 1h Ethereum Up or Down - December 16, 10:00AM-11:00AM ET
+- kalshi BTC 15m BTC price up in next 15 mins?
+- kalshi ETH 15m ETH price up in next 15 mins?
+
+| Rule | Sample | Unresolved | Hit rate | Avg PnL per $1 |
+| --- | ---: | ---: | ---: | ---: |
+| Favorite, under 2 min, price above 0.85 | 0 | 1 | n/a | n/a |
+| 5-min spot momentum, price below 0.60 | 0 | 0 | n/a | n/a |
+
+Rate and exponent come from each Polymarket market's feeSchedule. BTC 15-minute markets were rate 0.05 on 2026-12-16 (1.25c per share at 50c). Other crypto up/down markets were rate 0.01. An older crypto schedule used rate 0.07, which is 1.75c per share at 50c. Kalshi quotes are logged and not scored.
+
+Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49826505081
+
+Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`, `data/trend/backtest.json`, `data/trend/state.json`, `data/carry/result.json`, `data/predmarket/snapshots.jsonl`, `data/predmarket/rules.json`.
