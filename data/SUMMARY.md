@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-16T23:20:33Z UTC.
+Generated 2026-12-16T23:22:29Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-16T19:49:19, ended 2026-12-16T19:48:34. Seen mints 1891. Open holds 1.
+Last run started 2026-12-16T19:49:19, ended 2026-12-16T19:48:34. Seen mints 1895. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49889035658
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 260 | 109 | 151 | +0.11% | $97.93 | -2.07% | 0 |
+| A | 264 | 109 | 155 | -0.28% | $95.91 | -4.09% | 0 |
 | B | 28 | 15 | 13 | +27.50% | $115.63 | +15.63% | 0 |
 
 Recent exits:
 
+- 2026-12-16T23:18:21 BITBUX arm A net -0.24%
+- 2026-12-16T23:00:46 whale arm A net -100.00%
+- 2026-12-16T23:00:46 XingXing arm A net -1.50%
+- 2026-12-16T22:54:56 BITBUX arm A net -1.50%
 - 2026-12-16T22:43:23 unmasked arm A net -2.50%
 - 2026-12-16T22:37:32 Deadnet arm A net -18.00%
 - 2026-12-16T22:19:29 Satoshi arm A net -100.00%
 - 2026-12-16T22:19:29 REVV arm A net +17.18%
-- 2026-12-16T22:07:07 CREDIT arm A net +18.55%
-- 2026-12-16T22:01:35 DONKEY arm A net -100.00%
-- 2026-12-16T22:01:35 HandsOn arm A net -0.74%
-- 2026-12-16T21:55:24 TOKEN arm A net +3.19%
 
 ## Trend
 

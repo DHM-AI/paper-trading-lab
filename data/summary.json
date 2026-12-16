@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:20:33Z",
+  "generated_at": "2026-12-16T23:22:29Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-16T19:49:19",
     "last_run_ended": "2026-12-16T19:48:34",
-    "seen": 1891,
-    "open_trades": 1,
+    "seen": 1895,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 260,
+        "trades": 264,
         "wins": 109,
-        "losses": 151,
-        "mean_net_pct": 0.1107,
-        "equity_usd": 97.9273,
-        "net_pct": -2.0727,
+        "losses": 155,
+        "mean_net_pct": -0.282,
+        "equity_usd": 95.9065,
+        "net_pct": -4.0935,
         "late_exits": 0
       },
       "B": {
@@ -148,38 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "TOKEN",
-        "logged_at": "2026-12-16T21:55:24",
-        "net": 0.0319,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 301
-      },
-      {
-        "symbol": "HandsOn",
-        "logged_at": "2026-12-16T22:01:35",
-        "net": -0.0074,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
-      {
-        "symbol": "DONKEY",
-        "logged_at": "2026-12-16T22:01:35",
-        "net": -1.0,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
-      {
-        "symbol": "CREDIT",
-        "logged_at": "2026-12-16T22:07:07",
-        "net": 0.1855,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
       {
         "symbol": "REVV",
         "logged_at": "2026-12-16T22:19:29",
@@ -211,6 +179,38 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 310
+      },
+      {
+        "symbol": "BITBUX",
+        "logged_at": "2026-12-16T22:54:56",
+        "net": -0.015,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "XingXing",
+        "logged_at": "2026-12-16T23:00:46",
+        "net": -0.015,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "whale",
+        "logged_at": "2026-12-16T23:00:46",
+        "net": -1.0,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "BITBUX",
+        "logged_at": "2026-12-16T23:18:21",
+        "net": -0.0024,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 311
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49889035658"
