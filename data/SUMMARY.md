@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-16T19:39:03Z UTC.
+Generated 2026-12-16T19:48:44Z UTC.
 
 ## Corki
 
@@ -38,24 +38,24 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-16T14:03:23, ended 2026-12-16T14:02:34. Seen mints 1858. Open holds 0.
+Last run started 2026-12-16T14:03:23, ended 2026-12-16T19:48:34. Seen mints 1861. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49814601507
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 235 | 100 | 135 | +1.24% | $103.42 | +3.42% | 0 |
+| A | 238 | 102 | 136 | +1.72% | $105.86 | +5.86% | 0 |
 | B | 27 | 15 | 12 | +30.63% | $116.97 | +16.97% | 0 |
 
 Recent exits:
 
+- 2026-12-16T19:48:14 LOOT arm A net +63.37%
+- 2026-12-16T19:44:32 BEANIE arm A net +97.09%
+- 2026-12-16T19:42:31 Spread arm A net -42.47%
 - 2026-12-16T19:35:21 REPO arm A net -42.09%
 - 2026-12-16T19:26:14 Moneycoin arm A net -30.90%
 - 2026-12-16T19:25:54 ORDERS arm A net +74.59%
 - 2026-12-16T19:13:46 deg arm A net +30.53%
 - 2026-12-16T19:01:09 SI arm A net -97.02%
-- 2026-12-16T18:52:22 e/alt arm A net -29.53%
-- 2026-12-16T18:46:58 NOAH arm B net +155.50%
-- 2026-12-16T18:38:52 VIBECAT arm A net +64.10%
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`.
