@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:31:38Z",
+  "generated_at": "2026-12-17T02:35:47Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-17T01:35:16",
     "last_run_ended": "2026-12-17T01:34:26",
-    "seen": 1936,
-    "open_trades": 1,
+    "seen": 1942,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 293,
+        "trades": 296,
         "wins": 117,
-        "losses": 176,
-        "mean_net_pct": -3.1389,
-        "equity_usd": 80.8473,
-        "net_pct": -19.1527,
+        "losses": 179,
+        "mean_net_pct": -3.4368,
+        "equity_usd": 79.275,
+        "net_pct": -20.725,
         "late_exits": 0
       },
       "B": {
@@ -140,30 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "RIKO",
-        "logged_at": "2026-12-17T01:09:33",
-        "net": -0.0285,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
-      {
-        "symbol": "Joyride",
-        "logged_at": "2026-12-17T01:15:24",
-        "net": 0.2653,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
-      {
-        "symbol": "GTUBE",
-        "logged_at": "2026-12-17T01:27:14",
-        "net": 0.1,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 318
-      },
       {
         "symbol": "ZOL",
         "logged_at": "2026-12-17T01:27:35",
@@ -200,6 +176,30 @@
         "symbol": "Pablito",
         "logged_at": "2026-12-17T02:03:47",
         "net": 0.1739,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 311
+      },
+      {
+        "symbol": "Offspring",
+        "logged_at": "2026-12-17T02:07:42",
+        "net": -0.2336,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 318
+      },
+      {
+        "symbol": "Pablo",
+        "logged_at": "2026-12-17T02:19:05",
+        "net": -0.7402,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 311
+      },
+      {
+        "symbol": "Coin",
+        "logged_at": "2026-12-17T02:19:26",
+        "net": -0.0021,
         "armB": false,
         "late_exit": false,
         "hold_s": 311
