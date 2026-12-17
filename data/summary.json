@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:52:34Z",
+  "generated_at": "2026-12-17T10:54:38Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-17T07:21:34",
     "last_run_ended": "2026-12-17T07:20:40",
-    "seen": 2013,
+    "seen": 2018,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 320,
+        "trades": 322,
         "wins": 125,
-        "losses": 195,
-        "mean_net_pct": -4.4253,
-        "equity_usd": 73.1301,
-        "net_pct": -26.8699,
+        "losses": 197,
+        "mean_net_pct": -4.5025,
+        "equity_usd": 72.6379,
+        "net_pct": -27.3621,
         "late_exits": 0
       },
       "B": {
@@ -140,22 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "1nu",
-        "logged_at": "2026-12-17T07:14:48",
-        "net": -0.0345,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
-      {
-        "symbol": "swarmed",
-        "logged_at": "2026-12-17T07:19:59",
-        "net": 0.515,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 312
-      },
       {
         "symbol": "SHARIA",
         "logged_at": "2026-12-17T07:20:20",
@@ -203,6 +187,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 306
+      },
+      {
+        "symbol": "Binu",
+        "logged_at": "2026-12-17T10:37:55",
+        "net": -0.2824,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 306
+      },
+      {
+        "symbol": "ZCAT",
+        "logged_at": "2026-12-17T10:49:28",
+        "net": -0.0544,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49999893498"
