@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:21:36Z",
+  "generated_at": "2026-12-17T08:22:31Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-17T07:21:34",
     "last_run_ended": "2026-12-17T07:20:40",
-    "seen": 2002,
-    "open_trades": 1,
+    "seen": 2005,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 316,
-        "wins": 124,
-        "losses": 192,
-        "mean_net_pct": -4.2674,
-        "equity_usd": 74.1368,
-        "net_pct": -25.8632,
+        "trades": 318,
+        "wins": 125,
+        "losses": 193,
+        "mean_net_pct": -4.179,
+        "equity_usd": 74.4221,
+        "net_pct": -25.5779,
         "late_exits": 0
       },
       "B": {
@@ -140,22 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "NEMOCHONK",
-        "logged_at": "2026-12-17T05:21:47",
-        "net": 0.0927,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 314
-      },
-      {
-        "symbol": "NEMO",
-        "logged_at": "2026-12-17T05:36:01",
-        "net": -0.4027,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
       {
         "symbol": "TOYS",
         "logged_at": "2026-12-17T05:52:59",
@@ -200,6 +184,22 @@
         "symbol": "spcx",
         "logged_at": "2026-12-17T07:48:31",
         "net": -0.7754,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 306
+      },
+      {
+        "symbol": "WEE",
+        "logged_at": "2026-12-17T07:53:27",
+        "net": 0.5228,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 316
+      },
+      {
+        "symbol": "WEE",
+        "logged_at": "2026-12-17T08:05:40",
+        "net": -0.327,
         "armB": false,
         "late_exit": false,
         "hold_s": 306
