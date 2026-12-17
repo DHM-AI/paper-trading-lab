@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-17T18:31:14Z UTC.
+Generated 2026-12-17T18:42:21Z UTC.
 
 ## Corki
 
@@ -34,25 +34,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-17T13:07:29, ended 2026-12-17T13:06:37. Seen mints 2080. Open holds 0.
+Last run started 2026-12-17T13:07:29, ended 2026-12-17T13:06:37. Seen mints 2086. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50059919037
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 344 | 136 | 208 | -3.32% | $77.09 | -22.91% | 0 |
+| A | 347 | 138 | 209 | -3.20% | $77.57 | -22.43% | 0 |
 | B | 35 | 19 | 16 | +27.23% | $119.89 | +19.89% | 0 |
 
 Recent exits:
 
+- 2026-12-17T18:36:55 Sol arm A net -39.47%
+- 2026-12-17T18:30:23 Dog arm A net +15.12%
+- 2026-12-17T18:27:38 DMM arm A net +56.02%
 - 2026-12-17T18:11:12 INU arm A net -0.23%
 - 2026-12-17T18:09:08 SSPS arm A net +94.19%
 - 2026-12-17T17:36:59 CLAUDE arm A net -71.02%
 - 2026-12-17T17:25:18 chick arm A net -76.90%
 - 2026-12-17T17:21:31 Sol arm A net -35.02%
-- 2026-12-17T17:17:23 SATOSHI arm B net -0.54%
-- 2026-12-17T17:06:10 MEME arm A net -64.32%
-- 2026-12-17T16:31:34 IQS arm A net +6.47%
 
 ## Trend
 
