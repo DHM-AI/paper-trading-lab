@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-17T22:55:47Z UTC.
+Generated 2026-12-17T23:26:00Z UTC.
 
 ## Corki
 
@@ -34,25 +34,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-17T18:53:44, ended 2026-12-17T18:52:41. Seen mints 2145. Open holds 1.
+Last run started 2026-12-17T18:53:44, ended 2026-12-17T18:52:41. Seen mints 2157. Open holds 2.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50131313477
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 379 | 145 | 234 | -5.69% | $62.80 | -37.20% | 0 |
-| B | 39 | 20 | 19 | +23.22% | $118.72 | +18.72% | 0 |
+| A | 384 | 147 | 237 | -5.79% | $61.90 | -38.10% | 0 |
+| B | 41 | 21 | 20 | +20.58% | $117.24 | +17.24% | 0 |
 
 Recent exits:
 
+- 2026-12-17T23:24:29 E/OPT arm A net -80.24%
+- 2026-12-17T23:24:09 e/opt arm A net +158.41%
+- 2026-12-17T23:22:25 STAR arm B net +4.88%
+- 2026-12-17T23:06:31 EDGE arm A net -84.26%
+- 2026-12-17T22:58:14 WRAPPED arm B net -66.92%
 - 2026-12-17T22:43:40 E/OP arm A net -49.66%
 - 2026-12-17T22:42:17 BELIEF arm A net -32.76%
 - 2026-12-17T22:41:56 E/OPT arm A net +38.34%
-- 2026-12-17T22:39:52 E/OPT arm A net -37.37%
-- 2026-12-17T22:34:20 Neuralink arm A net -65.20%
-- 2026-12-17T22:33:59 LOOP arm A net -74.59%
-- 2026-12-17T22:28:48 FAK arm A net -9.09%
-- 2026-12-17T22:13:25 STEVE arm A net -53.91%
 
 ## Trend
 
