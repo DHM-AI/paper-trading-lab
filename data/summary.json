@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:48:41Z",
+  "generated_at": "2026-12-17T08:52:59Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-17T07:21:34",
     "last_run_ended": "2026-12-17T07:20:40",
-    "seen": 2005,
+    "seen": 2008,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 318,
+        "trades": 320,
         "wins": 125,
-        "losses": 193,
-        "mean_net_pct": -4.179,
-        "equity_usd": 74.4221,
-        "net_pct": -25.5779,
+        "losses": 195,
+        "mean_net_pct": -4.4253,
+        "equity_usd": 73.1301,
+        "net_pct": -26.8699,
         "late_exits": 0
       },
       "B": {
@@ -140,22 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "TOYS",
-        "logged_at": "2026-12-17T05:52:59",
-        "net": 0.4384,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 309
-      },
-      {
-        "symbol": "GENOME",
-        "logged_at": "2026-12-17T06:00:55",
-        "net": 0.1268,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
       {
         "symbol": "1nu",
         "logged_at": "2026-12-17T07:14:48",
@@ -200,6 +184,22 @@
         "symbol": "WEE",
         "logged_at": "2026-12-17T08:05:40",
         "net": -0.327,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 306
+      },
+      {
+        "symbol": "AI",
+        "logged_at": "2026-12-17T08:30:21",
+        "net": -0.4736,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 306
+      },
+      {
+        "symbol": "KlingAI",
+        "logged_at": "2026-12-17T08:36:48",
+        "net": -0.3982,
         "armB": false,
         "late_exit": false,
         "hold_s": 306
