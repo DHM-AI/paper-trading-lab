@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:22:32Z",
+  "generated_at": "2026-12-17T00:23:15Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,73 +121,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-16T19:49:19",
     "last_run_ended": "2026-12-16T19:48:34",
-    "seen": 1901,
+    "seen": 1907,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 270,
-        "wins": 110,
-        "losses": 160,
-        "mean_net_pct": -1.0229,
-        "equity_usd": 92.0764,
-        "net_pct": -7.9236,
+        "trades": 275,
+        "wins": 112,
+        "losses": 163,
+        "mean_net_pct": -1.4702,
+        "equity_usd": 89.7231,
+        "net_pct": -10.2769,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 28,
-        "wins": 15,
+        "trades": 29,
+        "wins": 16,
         "losses": 13,
-        "mean_net_pct": 27.4975,
-        "equity_usd": 115.6283,
-        "net_pct": 15.6283,
+        "mean_net_pct": 26.56,
+        "equity_usd": 115.6355,
+        "net_pct": 15.6355,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "whale",
-        "logged_at": "2026-12-16T23:00:46",
-        "net": -1.0,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
-      {
-        "symbol": "BITBUX",
-        "logged_at": "2026-12-16T23:18:21",
-        "net": -0.0024,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
-      {
-        "symbol": "stonks",
-        "logged_at": "2026-12-16T23:35:16",
-        "net": -0.0313,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
-      {
-        "symbol": "VASYA",
-        "logged_at": "2026-12-16T23:46:15",
-        "net": 0.1622,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
-      {
-        "symbol": "UNEMPLOYED",
-        "logged_at": "2026-12-16T23:46:15",
-        "net": -1.0,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
       {
         "symbol": "fuck",
         "logged_at": "2026-12-16T23:46:15",
@@ -211,6 +171,46 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 310
+      },
+      {
+        "symbol": "SIF",
+        "logged_at": "2026-12-16T23:58:23",
+        "net": -0.4548,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "PGC",
+        "logged_at": "2026-12-16T23:58:43",
+        "net": 0.0031,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "AGEN/V2",
+        "logged_at": "2026-12-16T23:58:43",
+        "net": -1.0,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "meme",
+        "logged_at": "2026-12-17T00:04:13",
+        "net": -0.1136,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "e\u02e3",
+        "logged_at": "2026-12-17T00:16:35",
+        "net": 0.2839,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49889035658"
