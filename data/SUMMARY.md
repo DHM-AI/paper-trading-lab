@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-17T22:55:33Z UTC.
+Generated 2026-12-17T22:55:47Z UTC.
 
 ## Corki
 
@@ -34,25 +34,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-17T18:53:44, ended 2026-12-17T18:52:41. Seen mints 2136. Open holds 1.
+Last run started 2026-12-17T18:53:44, ended 2026-12-17T18:52:41. Seen mints 2145. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50131313477
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 372 | 144 | 228 | -5.17% | $65.78 | -34.22% | 0 |
+| A | 379 | 145 | 234 | -5.69% | $62.80 | -37.20% | 0 |
 | B | 39 | 20 | 19 | +23.22% | $118.72 | +18.72% | 0 |
 
 Recent exits:
 
+- 2026-12-17T22:43:40 E/OP arm A net -49.66%
+- 2026-12-17T22:42:17 BELIEF arm A net -32.76%
+- 2026-12-17T22:41:56 E/OPT arm A net +38.34%
+- 2026-12-17T22:39:52 E/OPT arm A net -37.37%
+- 2026-12-17T22:34:20 Neuralink arm A net -65.20%
+- 2026-12-17T22:33:59 LOOP arm A net -74.59%
+- 2026-12-17T22:28:48 FAK arm A net -9.09%
 - 2026-12-17T22:13:25 STEVE arm A net -53.91%
-- 2026-12-17T21:57:53 EARTH arm A net -10.07%
-- 2026-12-17T21:42:31 Andrew arm A net +1.92%
-- 2026-12-17T21:40:26 KATAKANA arm A net +15.34%
-- 2026-12-17T21:38:42 katakana arm A net -66.24%
-- 2026-12-17T21:37:40 KATAKANA arm A net +29.34%
-- 2026-12-17T21:30:46 Crime arm A net -38.06%
-- 2026-12-17T21:22:26 Crimecoin arm B net -69.47%
 
 ## Trend
 
