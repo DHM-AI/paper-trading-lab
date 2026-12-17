@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-17T05:06:40Z UTC.
+Generated 2026-12-17T05:07:30Z UTC.
 
 ## Corki
 
@@ -34,25 +34,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-17T01:35:16, ended 2026-12-17T01:34:26. Seen mints 1969. Open holds 0.
+Last run started 2026-12-17T01:35:16, ended 2026-12-17T01:34:26. Seen mints 1973. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49951809095
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 304 | 119 | 185 | -4.00% | $76.15 | -23.85% | 0 |
+| A | 307 | 120 | 187 | -4.09% | $75.54 | -24.46% | 0 |
 | B | 31 | 16 | 15 | +23.76% | $114.86 | +14.86% | 0 |
 
 Recent exits:
 
+- 2026-12-17T05:02:07 TRUMPEDO arm A net -42.37%
+- 2026-12-17T04:53:03 WIRE arm A net +36.72%
+- 2026-12-17T04:45:45 ORDOK arm A net -34.12%
 - 2026-12-17T04:32:44 Jmail arm B net -10.55%
 - 2026-12-17T04:19:29 SWARMFINANCE arm A net +15.26%
 - 2026-12-17T03:39:39 SwarmControl arm A net -53.17%
 - 2026-12-17T03:20:37 QROK arm B net -23.22%
 - 2026-12-17T03:10:52 POICHONK arm A net -6.33%
-- 2026-12-17T03:06:40 PQC arm A net -93.89%
-- 2026-12-17T02:59:52 0772 arm A net +29.48%
-- 2026-12-17T02:51:48 LOUD arm A net -56.92%
 
 ## Trend
 

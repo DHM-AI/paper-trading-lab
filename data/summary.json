@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:06:40Z",
+  "generated_at": "2026-12-17T05:07:30Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-17T01:35:16",
     "last_run_ended": "2026-12-17T01:34:26",
-    "seen": 1969,
+    "seen": 1973,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 304,
-        "wins": 119,
-        "losses": 185,
-        "mean_net_pct": -4.0021,
-        "equity_usd": 76.151,
-        "net_pct": -23.849,
+        "trades": 307,
+        "wins": 120,
+        "losses": 187,
+        "mean_net_pct": -4.0925,
+        "equity_usd": 75.5412,
+        "net_pct": -24.4588,
         "late_exits": 0
       },
       "B": {
@@ -140,30 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "LOUD",
-        "logged_at": "2026-12-17T02:51:48",
-        "net": -0.5692,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 314
-      },
-      {
-        "symbol": "0772",
-        "logged_at": "2026-12-17T02:59:52",
-        "net": 0.2948,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 317
-      },
-      {
-        "symbol": "PQC",
-        "logged_at": "2026-12-17T03:06:40",
-        "net": -0.9389,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 324
-      },
       {
         "symbol": "POICHONK",
         "logged_at": "2026-12-17T03:10:52",
@@ -201,6 +177,30 @@
         "logged_at": "2026-12-17T04:32:44",
         "net": -0.1055,
         "armB": true,
+        "late_exit": false,
+        "hold_s": 314
+      },
+      {
+        "symbol": "ORDOK",
+        "logged_at": "2026-12-17T04:45:45",
+        "net": -0.3412,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 315
+      },
+      {
+        "symbol": "WIRE",
+        "logged_at": "2026-12-17T04:53:03",
+        "net": 0.3672,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "TRUMPEDO",
+        "logged_at": "2026-12-17T05:02:07",
+        "net": -0.4237,
+        "armB": false,
         "late_exit": false,
         "hold_s": 314
       }
