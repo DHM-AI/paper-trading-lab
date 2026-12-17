@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-17T00:53:41Z UTC.
+Generated 2026-12-17T00:55:57Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $39.26 from $80.00 (-50.93%). Closed 107 (wins 6, losses 101), open 1. Realized PnL $-40.98. Fees $4.94.
+Combined equity $37.45 from $80.00 (-53.19%). Closed 108 (wins 6, losses 102), open 0. Realized PnL $-42.55. Fees $4.98.
 
 Last run started 2026-12-16T20:47:32Z, ended n/a.
 
@@ -17,14 +17,11 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/499
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | dec12 | $40.00 | $1.30 | -96.76% | 93 | 4 | 89 | 0 |
-| nov5 | $40.00 | $37.96 | -5.11% | 14 | 2 | 12 | 1 |
-
-Open paper positions:
-
-- 2026-12-16T14:57:06Z nov5 ULTIMA / SOL size $1.53
+| nov5 | $40.00 | $36.15 | -9.63% | 15 | 2 | 13 | 0 |
 
 Recent closes:
 
+- 2026-12-17T00:55:53Z nov5 ULTIMA / SOL pnl $-1.57 (-102.86%) stop -6% hit (-101.4%)
 - 2026-12-16T23:10:53Z nov5 BROKBTC / SOL pnl $-0.13 (-9.01%) stop -6% hit (-7.5%)
 - 2026-12-16T20:57:06Z nov5 PUMPDOG / SOL pnl $-0.38 (-26.12%) stop -6% hit (-24.6%)
 - 2026-12-16T08:59:37Z nov5 Achi / SOL pnl $-0.20 (-13.01%) stop -6% hit (-11.5%)
@@ -32,7 +29,6 @@ Recent closes:
 - 2026-12-15T22:59:10Z nov5 Anthropig / SOL pnl $-0.19 (-12.41%) stop -6% hit (-11.0%)
 - 2026-12-15T21:51:50Z nov5 DMR / SOL pnl $0.23 (+7.40%) trailing stop (peak 16.0%, now 8.1%)
 - 2026-12-15T15:41:32Z nov5 LAST / SOL pnl $-0.13 (-8.52%) stop -6% hit (-7.1%)
-- 2026-12-15T07:36:44Z nov5 illusion / SOL pnl $-0.78 (-24.81%) stop -6% hit (-24.1%)
 
 ## Memecoin graduation
 
