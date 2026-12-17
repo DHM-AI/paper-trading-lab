@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-17T17:09:47Z UTC.
+Generated 2026-12-17T17:11:11Z UTC.
 
 ## Corki
 
@@ -34,17 +34,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-17T13:07:29, ended 2026-12-17T13:06:37. Seen mints 2067. Open holds 0.
+Last run started 2026-12-17T13:07:29, ended 2026-12-17T13:06:37. Seen mints 2071. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50059919037
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 337 | 135 | 202 | -2.93% | $79.54 | -20.46% | 0 |
+| A | 338 | 135 | 203 | -3.11% | $78.52 | -21.48% | 0 |
 | B | 34 | 19 | 15 | +28.05% | $119.90 | +19.90% | 0 |
 
 Recent exits:
 
+- 2026-12-17T17:06:10 MEME arm A net -64.32%
 - 2026-12-17T16:31:34 IQS arm A net +6.47%
 - 2026-12-17T16:15:04 TAMA arm A net +27.01%
 - 2026-12-17T16:07:23 George arm A net +37.44%
@@ -52,7 +53,6 @@ Recent exits:
 - 2026-12-17T15:55:42 George arm A net +55.20%
 - 2026-12-17T15:54:38 George arm A net +188.00%
 - 2026-12-17T15:54:17 human arm A net -73.40%
-- 2026-12-17T15:20:26 404 arm B net +138.31%
 
 ## Trend
 
