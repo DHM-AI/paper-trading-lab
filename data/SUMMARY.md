@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-17T21:22:34Z UTC.
+Generated 2026-12-17T21:25:14Z UTC.
 
 ## Corki
 
@@ -34,25 +34,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-17T18:53:44, ended 2026-12-17T18:52:41. Seen mints 2114. Open holds 0.
+Last run started 2026-12-17T18:53:44, ended 2026-12-17T18:52:41. Seen mints 2122. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50131313477
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 361 | 141 | 220 | -4.48% | $69.97 | -30.03% | 0 |
-| B | 38 | 20 | 18 | +25.66% | $120.39 | +20.39% | 0 |
+| A | 365 | 141 | 224 | -4.94% | $67.42 | -32.58% | 0 |
+| B | 39 | 20 | 19 | +23.22% | $118.72 | +18.72% | 0 |
 
 Recent exits:
 
+- 2026-12-17T21:22:26 Crimecoin arm B net -69.47%
+- 2026-12-17T21:19:40 MOUSE arm A net -10.01%
+- 2026-12-17T21:05:51 SBLXI arm A net -10.87%
+- 2026-12-17T21:04:07 PENI arm A net -94.40%
 - 2026-12-17T20:52:49 line arm A net +16.07%
 - 2026-12-17T20:51:06 POPDOG arm A net -86.67%
 - 2026-12-17T20:40:22 WISP arm A net -79.74%
 - 2026-12-17T20:38:39 absorb arm A net -86.75%
-- 2026-12-17T20:19:21 YPM arm A net -71.82%
-- 2026-12-17T20:18:19 Tard arm A net -70.20%
-- 2026-12-17T20:17:17 Spider arm A net -92.11%
-- 2026-12-17T20:06:54 Claude arm A net -33.20%
 
 ## Trend
 
