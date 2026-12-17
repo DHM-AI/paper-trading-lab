@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:46:40Z",
+  "generated_at": "2026-12-17T06:08:00Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,49 +113,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-17T01:35:16",
     "last_run_ended": "2026-12-17T01:34:26",
-    "seen": 1983,
+    "seen": 1986,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 310,
-        "wins": 121,
+        "trades": 312,
+        "wins": 123,
         "losses": 189,
-        "mean_net_pct": -4.2326,
-        "equity_usd": 74.7007,
-        "net_pct": -25.2993,
+        "mean_net_pct": -4.0243,
+        "equity_usd": 75.5468,
+        "net_pct": -24.4532,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 31,
-        "wins": 16,
+        "trades": 32,
+        "wins": 17,
         "losses": 15,
-        "mean_net_pct": 23.7571,
-        "equity_usd": 114.8556,
-        "net_pct": 14.8556,
+        "mean_net_pct": 24.3847,
+        "equity_usd": 115.8626,
+        "net_pct": 15.8626,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "SWARMFINANCE",
-        "logged_at": "2026-12-17T04:19:29",
-        "net": 0.1526,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 314
-      },
-      {
-        "symbol": "Jmail",
-        "logged_at": "2026-12-17T04:32:44",
-        "net": -0.1055,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 314
-      },
       {
         "symbol": "ORDOK",
         "logged_at": "2026-12-17T04:45:45",
@@ -203,6 +187,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 313
+      },
+      {
+        "symbol": "TOYS",
+        "logged_at": "2026-12-17T05:52:59",
+        "net": 0.4384,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "GENOME",
+        "logged_at": "2026-12-17T06:00:55",
+        "net": 0.1268,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49951809095"
