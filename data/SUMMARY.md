@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-17T20:20:45Z UTC.
+Generated 2026-12-17T20:24:48Z UTC.
 
 ## Corki
 
@@ -34,25 +34,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-17T18:53:44, ended 2026-12-17T18:52:41. Seen mints 2101. Open holds 1.
+Last run started 2026-12-17T18:53:44, ended 2026-12-17T18:52:41. Seen mints 2107. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50131313477
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 352 | 139 | 213 | -3.44% | $76.00 | -24.00% | 0 |
-| B | 37 | 19 | 18 | +23.75% | $118.12 | +18.12% | 0 |
+| A | 357 | 140 | 217 | -3.87% | $73.40 | -26.60% | 0 |
+| B | 38 | 20 | 18 | +25.66% | $120.39 | +20.39% | 0 |
 
 Recent exits:
 
+- 2026-12-17T20:19:21 YPM arm A net -71.82%
+- 2026-12-17T20:18:19 Tard arm A net -70.20%
+- 2026-12-17T20:17:17 Spider arm A net -92.11%
+- 2026-12-17T20:06:54 Claude arm A net -33.20%
+- 2026-12-17T19:58:15 POB arm B net +96.28%
 - 2026-12-17T19:52:11 Nikumaru arm B net -44.66%
 - 2026-12-17T19:42:51 NEKO arm A net -85.39%
 - 2026-12-17T19:35:15 NEMOCHONK arm B net -29.50%
-- 2026-12-17T19:06:21 AssCoin arm A net -38.30%
-- 2026-12-17T19:04:37 AssCoin arm A net +97.68%
-- 2026-12-17T18:36:55 Sol arm A net -39.47%
-- 2026-12-17T18:30:23 Dog arm A net +15.12%
-- 2026-12-17T18:27:38 DMM arm A net +56.02%
 
 ## Trend
 
