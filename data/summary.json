@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:38:46Z",
+  "generated_at": "2026-12-17T16:40:41Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-17T13:07:29",
     "last_run_ended": "2026-12-17T13:06:37",
-    "seen": 2062,
-    "open_trades": 1,
+    "seen": 2067,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 335,
-        "wins": 133,
+        "trades": 337,
+        "wins": 135,
         "losses": 202,
-        "mean_net_pct": -3.0476,
-        "equity_usd": 79.0103,
-        "net_pct": -20.9897,
+        "mean_net_pct": -2.9301,
+        "equity_usd": 79.54,
+        "net_pct": -20.46,
         "late_exits": 0
       },
       "B": {
@@ -140,22 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "raul",
-        "logged_at": "2026-12-17T15:12:51",
-        "net": -0.4101,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 318
-      },
-      {
-        "symbol": "SANTA",
-        "logged_at": "2026-12-17T15:18:22",
-        "net": -0.5597,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
       {
         "symbol": "404",
         "logged_at": "2026-12-17T15:20:26",
@@ -200,6 +184,22 @@
         "symbol": "George",
         "logged_at": "2026-12-17T16:07:23",
         "net": 0.3744,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
+      },
+      {
+        "symbol": "TAMA",
+        "logged_at": "2026-12-17T16:15:04",
+        "net": 0.2701,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 316
+      },
+      {
+        "symbol": "IQS",
+        "logged_at": "2026-12-17T16:31:34",
+        "net": 0.0647,
         "armB": false,
         "late_exit": false,
         "hold_s": 310
