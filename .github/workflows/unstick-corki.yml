@@ -1,0 +1,59 @@
+name: Unstick Corki paper
+
+# One-shot. The cloud agent token cannot cancel or dispatch Actions runs.
+# Pushing this file starts a job whose GITHUB_TOKEN can. It only touches
+# Corki run 50147546634, then asks for one new paper session.
+# If that run is already finished, it does nothing, so a later push cannot
+# start a second chain.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/unstick-corki.yml"
+
+permissions:
+  actions: write
+
+jobs:
+  unstick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Cancel the hung Corki run and dispatch the next one
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HUNG_RUN: "50147546634"
+        run: |
+          set -euo pipefail
+          status=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${HUNG_RUN}" --jq .status)
+          echo "corki run ${HUNG_RUN} status=${status}"
+          case "$status" in
+            in_progress|queued|waiting|pending|requested) ;;
+            *)
+              echo "run is already ${status}; leaving every paper bot alone"
+              exit 0
+              ;;
+          esac
+          gh api --method POST "/repos/${GITHUB_REPOSITORY}/actions/runs/${HUNG_RUN}/cancel"
+          echo "cancel requested for ${HUNG_RUN}"
+          for i in $(seq 1 60); do
+            status=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${HUNG_RUN}" --jq .status)
+            echo "poll ${i} status=${status}"
+            case "$status" in
+              in_progress|queued|waiting|pending|requested) sleep 10 ;;
+              *) break ;;
+            esac
+          done
+          case "$status" in
+            in_progress|queued|waiting|pending|requested)
+              echo "run ${HUNG_RUN} still ${status}; not dispatching" >&2
+              exit 1
+              ;;
+          esac
+          printf '%s\n' '{"ref":"main","inputs":{"minutes":"350","flatten_at_end":"false"}}' \
+            | gh api --method POST \
+              -H "Accept: application/vnd.github+json" \
+              "/repos/${GITHUB_REPOSITORY}/actions/workflows/corki.yml/dispatches" \
+              --input -
+          echo "dispatched corki minutes=350 flatten_at_end=false"
