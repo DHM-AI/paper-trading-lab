@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:51:38Z",
+  "generated_at": "2026-12-17T20:55:07Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-17T18:53:44",
     "last_run_ended": "2026-12-17T18:52:41",
-    "seen": 2107,
+    "seen": 2114,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 357,
-        "wins": 140,
-        "losses": 217,
-        "mean_net_pct": -3.8679,
-        "equity_usd": 73.4037,
-        "net_pct": -26.5963,
+        "trades": 361,
+        "wins": 141,
+        "losses": 220,
+        "mean_net_pct": -4.4818,
+        "equity_usd": 69.9737,
+        "net_pct": -30.0263,
         "late_exits": 0
       },
       "B": {
@@ -140,38 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "NEMOCHONK",
-        "logged_at": "2026-12-17T19:35:15",
-        "net": -0.295,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 311
-      },
-      {
-        "symbol": "NEKO",
-        "logged_at": "2026-12-17T19:42:51",
-        "net": -0.8539,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
-      {
-        "symbol": "Nikumaru",
-        "logged_at": "2026-12-17T19:52:11",
-        "net": -0.4466,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 311
-      },
-      {
-        "symbol": "POB",
-        "logged_at": "2026-12-17T19:58:15",
-        "net": 0.9628,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 302
-      },
       {
         "symbol": "Claude",
         "logged_at": "2026-12-17T20:06:54",
@@ -203,6 +171,38 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 312
+      },
+      {
+        "symbol": "absorb",
+        "logged_at": "2026-12-17T20:38:39",
+        "net": -0.8675,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 311
+      },
+      {
+        "symbol": "WISP",
+        "logged_at": "2026-12-17T20:40:22",
+        "net": -0.7974,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 311
+      },
+      {
+        "symbol": "POPDOG",
+        "logged_at": "2026-12-17T20:51:06",
+        "net": -0.8667,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 311
+      },
+      {
+        "symbol": "line",
+        "logged_at": "2026-12-17T20:52:49",
+        "net": 0.1607,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 311
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50131313477"
