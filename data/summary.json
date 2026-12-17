@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:53:34Z",
+  "generated_at": "2026-12-17T00:53:41Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-16T19:49:19",
     "last_run_ended": "2026-12-16T19:48:34",
-    "seen": 1907,
+    "seen": 1917,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 275,
-        "wins": 112,
-        "losses": 163,
-        "mean_net_pct": -1.4702,
-        "equity_usd": 89.7231,
-        "net_pct": -10.2769,
+        "trades": 284,
+        "wins": 113,
+        "losses": 171,
+        "mean_net_pct": -3.0226,
+        "equity_usd": 81.8644,
+        "net_pct": -18.1356,
         "late_exits": 0
       },
       "B": {
@@ -149,65 +149,65 @@
     },
     "recent_exits": [
       {
-        "symbol": "fuck",
-        "logged_at": "2026-12-16T23:46:15",
+        "symbol": "OUTBID",
+        "logged_at": "2026-12-17T00:28:47",
         "net": -1.0,
         "armB": false,
         "late_exit": false,
-        "hold_s": 310
+        "hold_s": 309
+      },
+      {
+        "symbol": "FNTG",
+        "logged_at": "2026-12-17T00:28:47",
+        "net": -1.0,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
       },
       {
         "symbol": "WIN",
-        "logged_at": "2026-12-16T23:52:07",
-        "net": -0.0856,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
-      {
-        "symbol": "AgenFork",
-        "logged_at": "2026-12-16T23:52:27",
-        "net": -0.0624,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
-      {
-        "symbol": "SIF",
-        "logged_at": "2026-12-16T23:58:23",
-        "net": -0.4548,
+        "logged_at": "2026-12-17T00:33:56",
+        "net": 0.016,
         "armB": false,
         "late_exit": false,
         "hold_s": 309
       },
       {
-        "symbol": "PGC",
-        "logged_at": "2026-12-16T23:58:43",
-        "net": 0.0031,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 309
-      },
-      {
-        "symbol": "AGEN/V2",
-        "logged_at": "2026-12-16T23:58:43",
+        "symbol": "lil",
+        "logged_at": "2026-12-17T00:33:56",
         "net": -1.0,
         "armB": false,
         "late_exit": false,
         "hold_s": 309
       },
       {
-        "symbol": "meme",
-        "logged_at": "2026-12-17T00:04:13",
-        "net": -0.1136,
+        "symbol": "TREE",
+        "logged_at": "2026-12-17T00:40:28",
+        "net": -0.3742,
         "armB": false,
         "late_exit": false,
         "hold_s": 309
       },
       {
-        "symbol": "e\u02e3",
-        "logged_at": "2026-12-17T00:16:35",
-        "net": 0.2839,
+        "symbol": "Jarhead",
+        "logged_at": "2026-12-17T00:45:36",
+        "net": -0.0576,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "Deadnet",
+        "logged_at": "2026-12-17T00:45:36",
+        "net": -1.0,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "INU",
+        "logged_at": "2026-12-17T00:45:57",
+        "net": -0.015,
         "armB": false,
         "late_exit": false,
         "hold_s": 309

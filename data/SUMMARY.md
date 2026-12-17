@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-17T00:53:34Z UTC.
+Generated 2026-12-17T00:53:41Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-16T19:49:19, ended 2026-12-16T19:48:34. Seen mints 1907. Open holds 0.
+Last run started 2026-12-16T19:49:19, ended 2026-12-16T19:48:34. Seen mints 1917. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49889035658
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 275 | 112 | 163 | -1.47% | $89.72 | -10.28% | 0 |
+| A | 284 | 113 | 171 | -3.02% | $81.86 | -18.14% | 0 |
 | B | 29 | 16 | 13 | +26.56% | $115.64 | +15.64% | 0 |
 
 Recent exits:
 
-- 2026-12-17T00:16:35 eˣ arm A net +28.39%
-- 2026-12-17T00:04:13 meme arm A net -11.36%
-- 2026-12-16T23:58:43 AGEN/V2 arm A net -100.00%
-- 2026-12-16T23:58:43 PGC arm B net +0.31%
-- 2026-12-16T23:58:23 SIF arm A net -45.48%
-- 2026-12-16T23:52:27 AgenFork arm A net -6.24%
-- 2026-12-16T23:52:07 WIN arm A net -8.56%
-- 2026-12-16T23:46:15 fuck arm A net -100.00%
+- 2026-12-17T00:45:57 INU arm A net -1.50%
+- 2026-12-17T00:45:36 Deadnet arm A net -100.00%
+- 2026-12-17T00:45:36 Jarhead arm A net -5.76%
+- 2026-12-17T00:40:28 TREE arm A net -37.42%
+- 2026-12-17T00:33:56 lil arm A net -100.00%
+- 2026-12-17T00:33:56 WIN arm A net +1.60%
+- 2026-12-17T00:28:47 FNTG arm A net -100.00%
+- 2026-12-17T00:28:47 OUTBID arm A net -100.00%
 
 ## Trend
 
