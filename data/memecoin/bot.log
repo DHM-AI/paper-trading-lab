@@ -2136,3 +2136,18 @@ ENTRY MEME age_s=19 armB=False
 heartbeat open=1 seen=2069
 EXIT MEME net=-0.6432 hold_s=309
 heartbeat open=0 seen=2071
+2026-12-17T17:11:12 checkpoint 0
+ENTRY SATOSHI age_s=9 armB=True
+heartbeat open=1 seen=2073
+ENTRY Sol age_s=89 armB=False
+EXIT SATOSHI net=-0.0054 hold_s=309
+ENTRY chick age_s=67 armB=False
+heartbeat open=2 seen=2075
+EXIT Sol net=-0.3502 hold_s=310
+EXIT chick net=-0.7690 hold_s=310
+heartbeat open=0 seen=2075
+heartbeat open=0 seen=2075
+ENTRY CLAUDE age_s=4 armB=False
+heartbeat open=1 seen=2076
+EXIT CLAUDE net=-0.7102 hold_s=309
+heartbeat open=0 seen=2076
