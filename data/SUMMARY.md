@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-17T07:50:27Z UTC.
+Generated 2026-12-17T07:52:04Z UTC.
 
 ## Corki
 
@@ -34,17 +34,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-17T07:21:34, ended 2026-12-17T07:20:40. Seen mints 1998. Open holds 0.
+Last run started 2026-12-17T07:21:34, ended 2026-12-17T07:20:40. Seen mints 2002. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49999893498
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 315 | 124 | 191 | -4.03% | $75.30 | -24.70% | 0 |
+| A | 316 | 124 | 192 | -4.27% | $74.14 | -25.86% | 0 |
 | B | 32 | 17 | 15 | +24.38% | $115.86 | +15.86% | 0 |
 
 Recent exits:
 
+- 2026-12-17T07:48:31 spcx arm A net -77.54%
 - 2026-12-17T07:20:20 SHARIA arm A net -63.43%
 - 2026-12-17T07:19:59 swarmed arm A net +51.50%
 - 2026-12-17T07:14:48 1nu arm A net -3.45%
@@ -52,7 +53,6 @@ Recent exits:
 - 2026-12-17T05:52:59 TOYS arm B net +43.84%
 - 2026-12-17T05:36:01 NEMO arm A net -40.27%
 - 2026-12-17T05:21:47 NEMOCHONK arm A net +9.27%
-- 2026-12-17T05:16:34 ALPHA arm A net -24.71%
 
 ## Trend
 
