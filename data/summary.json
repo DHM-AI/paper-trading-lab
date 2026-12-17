@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:03:42Z",
+  "generated_at": "2026-12-17T14:08:29Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,41 +113,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-17T13:07:29",
     "last_run_ended": "2026-12-17T13:06:37",
-    "seen": 2041,
-    "open_trades": 1,
+    "seen": 2042,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 324,
-        "wins": 125,
+        "trades": 325,
+        "wins": 126,
         "losses": 199,
-        "mean_net_pct": -4.5938,
-        "equity_usd": 72.0777,
-        "net_pct": -27.9223,
+        "mean_net_pct": -4.4721,
+        "equity_usd": 72.5816,
+        "net_pct": -27.4184,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 32,
-        "wins": 17,
+        "trades": 33,
+        "wins": 18,
         "losses": 15,
-        "mean_net_pct": 24.3847,
-        "equity_usd": 115.8626,
-        "net_pct": 15.8626,
+        "mean_net_pct": 24.7052,
+        "equity_usd": 116.6728,
+        "net_pct": 16.6728,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "WEE",
-        "logged_at": "2026-12-17T07:53:27",
-        "net": 0.5228,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 316
-      },
       {
         "symbol": "WEE",
         "logged_at": "2026-12-17T08:05:40",
@@ -203,6 +195,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 311
+      },
+      {
+        "symbol": "Lab",
+        "logged_at": "2026-12-17T13:38:37",
+        "net": 0.3496,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 326
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50059919037"

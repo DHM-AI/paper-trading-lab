@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-17T14:03:42Z UTC.
+Generated 2026-12-17T14:08:29Z UTC.
 
 ## Corki
 
@@ -34,17 +34,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-17T13:07:29, ended 2026-12-17T13:06:37. Seen mints 2041. Open holds 1.
+Last run started 2026-12-17T13:07:29, ended 2026-12-17T13:06:37. Seen mints 2042. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50059919037
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 324 | 125 | 199 | -4.59% | $72.08 | -27.92% | 0 |
-| B | 32 | 17 | 15 | +24.38% | $115.86 | +15.86% | 0 |
+| A | 325 | 126 | 199 | -4.47% | $72.58 | -27.42% | 0 |
+| B | 33 | 18 | 15 | +24.71% | $116.67 | +16.67% | 0 |
 
 Recent exits:
 
+- 2026-12-17T13:38:37 Lab arm B net +34.96%
 - 2026-12-17T13:25:37 Binu arm A net -3.48%
 - 2026-12-17T11:19:48 Snowball arm A net -35.11%
 - 2026-12-17T10:49:28 ZCAT arm A net -5.44%
@@ -52,7 +53,6 @@ Recent exits:
 - 2026-12-17T08:36:48 KlingAI arm A net -39.82%
 - 2026-12-17T08:30:21 AI arm A net -47.36%
 - 2026-12-17T08:05:40 WEE arm A net -32.70%
-- 2026-12-17T07:53:27 WEE arm A net +52.28%
 
 ## Trend
 
