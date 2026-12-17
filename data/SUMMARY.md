@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-17T01:27:16Z UTC.
+Generated 2026-12-17T01:34:32Z UTC.
 
 ## Corki
 
@@ -34,25 +34,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-16T19:49:19, ended 2026-12-16T19:48:34. Seen mints 1926. Open holds 2.
+Last run started 2026-12-16T19:49:19, ended 2026-12-17T01:34:26. Seen mints 1928. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49889035658
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 287 | 114 | 173 | -2.95% | $82.08 | -17.92% | 0 |
+| A | 290 | 115 | 175 | -3.32% | $80.14 | -19.86% | 0 |
 | B | 29 | 16 | 13 | +26.56% | $115.64 | +15.64% | 0 |
 
 Recent exits:
 
+- 2026-12-17T01:33:25 Joyride arm A net -75.40%
+- 2026-12-17T01:27:35 ZOL arm A net -53.42%
+- 2026-12-17T01:27:14 GTUBE arm A net +10.00%
 - 2026-12-17T01:15:24 Joyride arm A net +26.53%
 - 2026-12-17T01:09:33 RIKO arm A net -2.85%
 - 2026-12-17T01:03:21 MADNESS arm A net -10.55%
 - 2026-12-17T00:45:57 INU arm A net -1.50%
 - 2026-12-17T00:45:36 Deadnet arm A net -100.00%
-- 2026-12-17T00:45:36 Jarhead arm A net -5.76%
-- 2026-12-17T00:40:28 TREE arm A net -37.42%
-- 2026-12-17T00:33:56 lil arm A net -100.00%
 
 ## Trend
 
