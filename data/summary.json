@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:33:41Z",
+  "generated_at": "2026-12-17T03:36:29Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,57 +113,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-17T01:35:16",
     "last_run_ended": "2026-12-17T01:34:26",
-    "seen": 1954,
-    "open_trades": 2,
+    "seen": 1958,
+    "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 298,
+        "trades": 301,
         "wins": 118,
-        "losses": 180,
-        "mean_net_pct": -3.5058,
-        "equity_usd": 78.8346,
-        "net_pct": -21.1654,
+        "losses": 183,
+        "mean_net_pct": -3.881,
+        "equity_usd": 76.8976,
+        "net_pct": -23.1024,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 29,
+        "trades": 30,
         "wins": 16,
-        "losses": 13,
-        "mean_net_pct": 26.56,
-        "equity_usd": 115.6355,
-        "net_pct": 15.6355,
+        "losses": 14,
+        "mean_net_pct": 24.9007,
+        "equity_usd": 115.0984,
+        "net_pct": 15.0984,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "***",
-        "logged_at": "2026-12-17T01:48:16",
-        "net": -0.1868,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 312
-      },
-      {
-        "symbol": "Pablito",
-        "logged_at": "2026-12-17T01:57:55",
-        "net": 0.457,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
-      {
-        "symbol": "Pablito",
-        "logged_at": "2026-12-17T02:03:47",
-        "net": 0.1739,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
       {
         "symbol": "Offspring",
         "logged_at": "2026-12-17T02:07:42",
@@ -203,6 +179,30 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 317
+      },
+      {
+        "symbol": "PQC",
+        "logged_at": "2026-12-17T03:06:40",
+        "net": -0.9389,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 324
+      },
+      {
+        "symbol": "POICHONK",
+        "logged_at": "2026-12-17T03:10:52",
+        "net": -0.0633,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 303
+      },
+      {
+        "symbol": "QROK",
+        "logged_at": "2026-12-17T03:20:37",
+        "net": -0.2322,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 313
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/49951809095"

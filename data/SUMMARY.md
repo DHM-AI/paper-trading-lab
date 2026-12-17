@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-17T03:33:41Z UTC.
+Generated 2026-12-17T03:36:29Z UTC.
 
 ## Corki
 
@@ -34,25 +34,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-17T01:35:16, ended 2026-12-17T01:34:26. Seen mints 1954. Open holds 2.
+Last run started 2026-12-17T01:35:16, ended 2026-12-17T01:34:26. Seen mints 1958. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/49951809095
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 298 | 118 | 180 | -3.51% | $78.83 | -21.17% | 0 |
-| B | 29 | 16 | 13 | +26.56% | $115.64 | +15.64% | 0 |
+| A | 301 | 118 | 183 | -3.88% | $76.90 | -23.10% | 0 |
+| B | 30 | 16 | 14 | +24.90% | $115.10 | +15.10% | 0 |
 
 Recent exits:
 
+- 2026-12-17T03:20:37 QROK arm B net -23.22%
+- 2026-12-17T03:10:52 POICHONK arm A net -6.33%
+- 2026-12-17T03:06:40 PQC arm A net -93.89%
 - 2026-12-17T02:59:52 0772 arm A net +29.48%
 - 2026-12-17T02:51:48 LOUD arm A net -56.92%
 - 2026-12-17T02:19:26 Coin arm A net -0.21%
 - 2026-12-17T02:19:05 Pablo arm A net -74.02%
 - 2026-12-17T02:07:42 Offspring arm A net -23.36%
-- 2026-12-17T02:03:47 Pablito arm A net +17.39%
-- 2026-12-17T01:57:55 Pablito arm A net +45.70%
-- 2026-12-17T01:48:16 *** arm A net -18.68%
 
 ## Trend
 
