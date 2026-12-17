@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:24:31Z",
+  "generated_at": "2026-12-17T22:25:40Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-17T18:53:44",
     "last_run_ended": "2026-12-17T18:52:41",
-    "seen": 2130,
+    "seen": 2136,
     "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 370,
+        "trades": 372,
         "wins": 144,
-        "losses": 226,
-        "mean_net_pct": -5.0281,
-        "equity_usd": 66.6335,
-        "net_pct": -33.3665,
+        "losses": 228,
+        "mean_net_pct": -5.173,
+        "equity_usd": 65.7823,
+        "net_pct": -34.2177,
         "late_exits": 0
       },
       "B": {
@@ -140,22 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "SBLXI",
-        "logged_at": "2026-12-17T21:05:51",
-        "net": -0.1087,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
-      {
-        "symbol": "MOUSE",
-        "logged_at": "2026-12-17T21:19:40",
-        "net": -0.1001,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
       {
         "symbol": "Crimecoin",
         "logged_at": "2026-12-17T21:22:26",
@@ -200,6 +184,22 @@
         "symbol": "Andrew",
         "logged_at": "2026-12-17T21:42:31",
         "net": 0.0192,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 311
+      },
+      {
+        "symbol": "EARTH",
+        "logged_at": "2026-12-17T21:57:53",
+        "net": -0.1007,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 300
+      },
+      {
+        "symbol": "STEVE",
+        "logged_at": "2026-12-17T22:13:25",
+        "net": -0.5391,
         "armB": false,
         "late_exit": false,
         "hold_s": 311
