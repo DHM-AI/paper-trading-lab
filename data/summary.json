@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:53:35Z",
+  "generated_at": "2026-12-17T21:55:27Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-17T18:53:44",
     "last_run_ended": "2026-12-17T18:52:41",
-    "seen": 2122,
-    "open_trades": 0,
+    "seen": 2130,
+    "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 365,
-        "wins": 141,
-        "losses": 224,
-        "mean_net_pct": -4.9388,
-        "equity_usd": 67.4163,
-        "net_pct": -32.5837,
+        "trades": 370,
+        "wins": 144,
+        "losses": 226,
+        "mean_net_pct": -5.0281,
+        "equity_usd": 66.6335,
+        "net_pct": -33.3665,
         "late_exits": 0
       },
       "B": {
@@ -140,46 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "absorb",
-        "logged_at": "2026-12-17T20:38:39",
-        "net": -0.8675,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
-      {
-        "symbol": "WISP",
-        "logged_at": "2026-12-17T20:40:22",
-        "net": -0.7974,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
-      {
-        "symbol": "POPDOG",
-        "logged_at": "2026-12-17T20:51:06",
-        "net": -0.8667,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
-      {
-        "symbol": "line",
-        "logged_at": "2026-12-17T20:52:49",
-        "net": 0.1607,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
-      {
-        "symbol": "PENI",
-        "logged_at": "2026-12-17T21:04:07",
-        "net": -0.944,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
       {
         "symbol": "SBLXI",
         "logged_at": "2026-12-17T21:05:51",
@@ -201,6 +161,46 @@
         "logged_at": "2026-12-17T21:22:26",
         "net": -0.6947,
         "armB": true,
+        "late_exit": false,
+        "hold_s": 311
+      },
+      {
+        "symbol": "Crime",
+        "logged_at": "2026-12-17T21:30:46",
+        "net": -0.3806,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
+      },
+      {
+        "symbol": "KATAKANA",
+        "logged_at": "2026-12-17T21:37:40",
+        "net": 0.2934,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
+      },
+      {
+        "symbol": "katakana",
+        "logged_at": "2026-12-17T21:38:42",
+        "net": -0.6624,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
+      },
+      {
+        "symbol": "KATAKANA",
+        "logged_at": "2026-12-17T21:40:26",
+        "net": 0.1534,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 311
+      },
+      {
+        "symbol": "Andrew",
+        "logged_at": "2026-12-17T21:42:31",
+        "net": 0.0192,
+        "armB": false,
         "late_exit": false,
         "hold_s": 311
       }
