@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:11:43Z",
+  "generated_at": "2026-12-17T18:12:05Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-17T13:07:29",
     "last_run_ended": "2026-12-17T13:06:37",
-    "seen": 2076,
+    "seen": 2080,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 342,
-        "wins": 135,
-        "losses": 207,
-        "mean_net_pct": -3.6118,
-        "equity_usd": 75.6691,
-        "net_pct": -24.3309,
+        "trades": 344,
+        "wins": 136,
+        "losses": 208,
+        "mean_net_pct": -3.3177,
+        "equity_usd": 77.091,
+        "net_pct": -22.909,
         "late_exits": 0
       },
       "B": {
@@ -140,22 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "George",
-        "logged_at": "2026-12-17T16:07:23",
-        "net": 0.3744,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
-      {
-        "symbol": "TAMA",
-        "logged_at": "2026-12-17T16:15:04",
-        "net": 0.2701,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 316
-      },
       {
         "symbol": "IQS",
         "logged_at": "2026-12-17T16:31:34",
@@ -200,6 +184,22 @@
         "symbol": "CLAUDE",
         "logged_at": "2026-12-17T17:36:59",
         "net": -0.7102,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "SSPS",
+        "logged_at": "2026-12-17T18:09:08",
+        "net": 0.9419,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "INU",
+        "logged_at": "2026-12-17T18:11:12",
+        "net": -0.0023,
         "armB": false,
         "late_exit": false,
         "hold_s": 309
