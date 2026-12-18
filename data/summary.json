@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T15:49:37Z",
+  "generated_at": "2026-12-18T16:08:33Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 37.1966,
-    "net_pct": -53.5042,
+    "equity_usd": 37.1255,
+    "net_pct": -53.5931,
     "closed_trades": 110,
     "wins": 6,
     "losses": 104,
-    "open_trades": 0,
+    "open_trades": 1,
     "realized_pnl_usd": -42.8034,
     "fees_usd": 5.0714,
     "last_run_started": "2026-12-18T14:34:25Z",
@@ -25,23 +25,31 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-18T15:37:15Z"
+        "equity_ts": "2026-12-18T16:08:28Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 35.8992,
-        "net_pct": -10.252,
+        "equity_usd": 35.8281,
+        "net_pct": -10.4298,
         "closed_trades": 17,
         "wins": 2,
         "losses": 15,
-        "open_trades": 0,
+        "open_trades": 1,
         "realized_pnl_usd": -4.1008,
         "fees_usd": 0.7685,
-        "equity_ts": "2026-12-18T15:37:15Z"
+        "equity_ts": "2026-12-18T16:08:28Z"
       }
     },
-    "open_positions": [],
+    "open_positions": [
+      {
+        "book": "nov5",
+        "name": "USFF / SOL",
+        "mint": "d5uta73dmjDdqSkjXKtToxDhXNA1Vnvs5N1uyyZpump",
+        "entry_ts": "2026-12-18T16:02:27Z",
+        "size_usd": 1.4359688900023746
+      }
+    ],
     "recent_closes": [
       {
         "book": "nov5",
