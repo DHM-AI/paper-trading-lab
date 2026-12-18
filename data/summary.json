@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:34:23Z",
+  "generated_at": "2026-12-18T23:47:01Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -120,19 +120,19 @@
   },
   "memecoin_graduation": {
     "last_run_started": "2026-12-18T18:01:57",
-    "last_run_ended": "2026-12-18T18:00:50",
-    "seen": 2346,
-    "open_trades": 1,
+    "last_run_ended": "2026-12-18T23:47:00",
+    "seen": 2348,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 474,
-        "wins": 181,
+        "trades": 476,
+        "wins": 183,
         "losses": 293,
-        "mean_net_pct": -4.7896,
-        "equity_usd": 60.5374,
-        "net_pct": -39.4626,
+        "mean_net_pct": -4.499,
+        "equity_usd": 62.1017,
+        "net_pct": -37.8983,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "jesus",
-        "logged_at": "2026-12-18T22:30:31",
-        "net": 0.0449,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 303
-      },
-      {
-        "symbol": "ANIME",
-        "logged_at": "2026-12-18T22:42:46",
-        "net": -0.1315,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 304
-      },
       {
         "symbol": "VECTORX",
         "logged_at": "2026-12-18T22:47:50",
@@ -208,6 +192,22 @@
         "symbol": "e/meme",
         "logged_at": "2026-12-18T23:33:57",
         "net": -0.0933,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 303
+      },
+      {
+        "symbol": "Polly",
+        "logged_at": "2026-12-18T23:37:14",
+        "net": 1.0633,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 318
+      },
+      {
+        "symbol": "1B",
+        "logged_at": "2026-12-18T23:40:36",
+        "net": 0.2239,
         "armB": false,
         "late_exit": false,
         "hold_s": 303
