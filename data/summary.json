@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:13:33Z",
+  "generated_at": "2026-12-18T16:18:07Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-18T12:15:45",
     "last_run_ended": "2026-12-18T12:14:47",
-    "seen": 2265,
+    "seen": 2268,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 439,
-        "wins": 170,
-        "losses": 269,
-        "mean_net_pct": -5.6465,
-        "equity_usd": 58.6636,
-        "net_pct": -41.3364,
+        "trades": 441,
+        "wins": 171,
+        "losses": 270,
+        "mean_net_pct": -5.6209,
+        "equity_usd": 58.6529,
+        "net_pct": -41.3471,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "gitworth",
-        "logged_at": "2026-12-18T13:52:06",
-        "net": 0.3833,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
-      {
-        "symbol": "ROLLUP",
-        "logged_at": "2026-12-18T14:04:00",
-        "net": -0.5196,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 307
-      },
       {
         "symbol": "RTM",
         "logged_at": "2026-12-18T14:30:10",
@@ -211,6 +195,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 306
+      },
+      {
+        "symbol": "LUIGI",
+        "logged_at": "2026-12-18T16:01:01",
+        "net": -0.6765,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "CHEPE",
+        "logged_at": "2026-12-18T16:15:15",
+        "net": 0.6765,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50293149331"
