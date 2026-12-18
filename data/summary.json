@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18T16:18:07Z",
+  "generated_at": "2026-12-18T16:40:53Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 37.1255,
-    "net_pct": -53.5931,
-    "closed_trades": 110,
+    "equity_usd": 36.7212,
+    "net_pct": -54.0985,
+    "closed_trades": 111,
     "wins": 6,
-    "losses": 104,
+    "losses": 105,
     "open_trades": 1,
-    "realized_pnl_usd": -42.8034,
-    "fees_usd": 5.0714,
+    "realized_pnl_usd": -43.2431,
+    "fees_usd": 5.1168,
     "last_run_started": "2026-12-18T14:34:25Z",
     "last_run_ended": null,
     "books": {
@@ -25,20 +25,20 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-18T16:08:28Z"
+        "equity_ts": "2026-12-18T16:40:45Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 35.8281,
-        "net_pct": -10.4298,
-        "closed_trades": 17,
+        "equity_usd": 35.4238,
+        "net_pct": -11.4405,
+        "closed_trades": 18,
         "wins": 2,
-        "losses": 15,
+        "losses": 16,
         "open_trades": 1,
-        "realized_pnl_usd": -4.1008,
-        "fees_usd": 0.7685,
-        "equity_ts": "2026-12-18T16:08:28Z"
+        "realized_pnl_usd": -4.5405,
+        "fees_usd": 0.8139,
+        "equity_ts": "2026-12-18T16:40:45Z"
       }
     },
     "open_positions": [
@@ -51,6 +51,14 @@
       }
     ],
     "recent_closes": [
+      {
+        "book": "nov5",
+        "name": "CHADMAS / SOL",
+        "exit_ts": "2026-12-18T16:13:18Z",
+        "pnl_usd": -0.4396873762303046,
+        "pnl_pct": -31.916446340555083,
+        "exit_reason": "stop -6% hit (-30.3%)"
+      },
       {
         "book": "nov5",
         "name": "ABTC / SOL",
@@ -106,14 +114,6 @@
         "pnl_usd": -0.12163053381273539,
         "pnl_pct": -7.886390899498003,
         "exit_reason": "stop -6% hit (-6.4%)"
-      },
-      {
-        "book": "nov5",
-        "name": "Anthropig / SOL",
-        "exit_ts": "2026-12-15T22:59:10Z",
-        "pnl_usd": -0.1922995958067648,
-        "pnl_pct": -12.40661890533763,
-        "exit_reason": "stop -6% hit (-11.0%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50316586783"
