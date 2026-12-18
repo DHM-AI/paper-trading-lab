@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-18T02:06:26Z UTC.
+Generated 2026-12-18T02:13:08Z UTC.
 
 ## Corki
 
@@ -34,25 +34,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-18T00:41:51, ended 2026-12-18T00:41:03. Seen mints 2175. Open holds 0.
+Last run started 2026-12-18T00:41:51, ended 2026-12-18T00:41:03. Seen mints 2180. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50194585263
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 396 | 155 | 241 | -5.36% | $63.11 | -36.89% | 0 |
+| A | 399 | 156 | 243 | -5.57% | $61.85 | -38.15% | 0 |
 | B | 43 | 22 | 21 | +21.13% | $118.76 | +18.76% | 0 |
 
 Recent exits:
 
+- 2026-12-18T02:07:46 Polsia arm A net -70.91%
+- 2026-12-18T02:05:41 Scooter arm A net +55.29%
+- 2026-12-18T02:00:29 COGENT arm A net -83.70%
 - 2026-12-18T01:36:09 Ollie arm A net +4.63%
 - 2026-12-18T01:21:10 SAYLORMOON arm B net +68.15%
 - 2026-12-18T01:06:04 Memestonk arm B net -3.26%
 - 2026-12-18T01:02:39 edge arm A net +16.11%
 - 2026-12-18T00:51:05 笨笨 arm A net -29.58%
-- 2026-12-18T00:47:00 PQC arm A net +21.63%
-- 2026-12-18T00:40:43 QP arm A net +46.16%
-- 2026-12-18T00:39:03 qPEEPEE arm A net -71.36%
 
 ## Trend
 
