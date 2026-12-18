@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:31:14Z",
+  "generated_at": "2026-12-18T22:33:57Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-18T18:01:57",
     "last_run_ended": "2026-12-18T18:00:50",
-    "seen": 2328,
+    "seen": 2333,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 465,
-        "wins": 179,
-        "losses": 286,
-        "mean_net_pct": -4.4743,
-        "equity_usd": 62.9285,
-        "net_pct": -37.0715,
+        "trades": 467,
+        "wins": 180,
+        "losses": 287,
+        "mean_net_pct": -4.4728,
+        "equity_usd": 62.8244,
+        "net_pct": -37.1756,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "SILAS",
-        "logged_at": "2026-12-18T20:59:14",
-        "net": 0.2925,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 304
-      },
-      {
-        "symbol": "iSWARM",
-        "logged_at": "2026-12-18T21:00:35",
-        "net": -0.5132,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 304
-      },
       {
         "symbol": "AI",
         "logged_at": "2026-12-18T21:24:00",
@@ -211,6 +195,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 304
+      },
+      {
+        "symbol": "ATTENTION",
+        "logged_at": "2026-12-18T22:11:38",
+        "net": -0.1275,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 303
+      },
+      {
+        "symbol": "jesus",
+        "logged_at": "2026-12-18T22:30:31",
+        "net": 0.0449,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 303
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50355736003"
