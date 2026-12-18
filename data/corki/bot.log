@@ -1837,3 +1837,11 @@ pushed origin data (corki)
 2026-12-18T18:36:02Z heartbeat {'dec12': 1.3, 'nov5': 34.0} open {'dec12': 0, 'nov5': 1}
 2026-12-18T18:43:14Z heartbeat {'dec12': 1.3, 'nov5': 34.0} open {'dec12': 0, 'nov5': 1}
 2026-12-18T18:45:38Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
+2026-12-18T18:45:47Z checkpoint hook 0
+2026-12-18T18:50:34Z heartbeat {'dec12': 1.3, 'nov5': 34.0} open {'dec12': 0, 'nov5': 1}
+2026-12-18T18:57:46Z heartbeat {'dec12': 1.3, 'nov5': 34.0} open {'dec12': 0, 'nov5': 1}
+2026-12-18T19:00:17Z [nov5] BUY SI / SOL USD 2.72 score=72.2 info={'decimals': 6, 'roundtrip_pct': -1.99, 'real_top10_pct': 19.3, 'insider_pct': 0, 'dev_pct': 0.25, 'creator_launches': 50, 'creator_dead_last10': 0, 'chase_pct': -0.35, 'impact_pct': 0.94, 'ages_s': {'1_authority': 2.4, '2_sell_sim': 1.2, '3_liquidity': 0.8, '4_holders': 0.8, '5_creator': 0.8, '6_impact_chase': 0.0}}
+2026-12-18T19:02:24Z [nov5] SELL SI / SOL pnl USD -0.25 (-9.3%) stop -6% hit (-8.4%) bal=33.75
+2026-12-18T19:04:37Z heartbeat {'dec12': 1.3, 'nov5': 33.75} open {'dec12': 0, 'nov5': 1}
+2026-12-18T19:11:49Z heartbeat {'dec12': 1.3, 'nov5': 33.75} open {'dec12': 0, 'nov5': 1}
+2026-12-18T19:16:32Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
