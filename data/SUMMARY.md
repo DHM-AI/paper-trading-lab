@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-18T07:52:21Z UTC.
+Generated 2026-12-18T08:00:29Z UTC.
 
 ## Corki
 
@@ -34,25 +34,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-18T06:29:32, ended 2026-12-18T06:28:41. Seen mints 2216. Open holds 0.
+Last run started 2026-12-18T06:29:32, ended 2026-12-18T06:28:41. Seen mints 2223. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50240293404
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 414 | 160 | 254 | -6.04% | $58.47 | -41.53% | 0 |
+| A | 416 | 162 | 254 | -5.89% | $59.07 | -40.93% | 0 |
 | B | 46 | 23 | 23 | +19.67% | $118.68 | +18.68% | 0 |
 
 Recent exits:
 
+- 2026-12-18T07:51:12 PEERSWAP arm A net +37.19%
+- 2026-12-18T07:41:01 LOVEBENCH arm A net +13.94%
 - 2026-12-18T07:24:40 SEND arm A net -52.31%
 - 2026-12-18T07:01:57 SOMETHING arm A net -25.19%
 - 2026-12-18T06:28:21 Decider arm A net -18.57%
 - 2026-12-18T06:18:11 ANIME arm A net +6.22%
 - 2026-12-18T05:39:11 NETWORK arm A net -65.88%
 - 2026-12-18T05:37:09 NETWORK arm A net -82.58%
-- 2026-12-18T05:31:22 kit arm B net -11.77%
-- 2026-12-18T05:28:39 Ah-Dai arm B net +22.82%
 
 ## Trend
 
