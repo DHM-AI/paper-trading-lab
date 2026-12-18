@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:54:22Z",
+  "generated_at": "2026-12-18T09:01:06Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,49 +113,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-18T06:29:32",
     "last_run_ended": "2026-12-18T06:28:41",
-    "seen": 2225,
+    "seen": 2231,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 418,
-        "wins": 162,
-        "losses": 256,
-        "mean_net_pct": -5.9646,
-        "equity_usd": 58.558,
-        "net_pct": -41.442,
+        "trades": 420,
+        "wins": 163,
+        "losses": 257,
+        "mean_net_pct": -5.9552,
+        "equity_usd": 58.4645,
+        "net_pct": -41.5355,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 46,
+        "trades": 47,
         "wins": 23,
-        "losses": 23,
-        "mean_net_pct": 19.6737,
-        "equity_usd": 118.6767,
-        "net_pct": 18.6767,
+        "losses": 24,
+        "mean_net_pct": 19.0166,
+        "equity_usd": 118.4106,
+        "net_pct": 18.4106,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "ANIME",
-        "logged_at": "2026-12-18T06:18:11",
-        "net": 0.0622,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
-      {
-        "symbol": "Decider",
-        "logged_at": "2026-12-18T06:28:21",
-        "net": -0.1857,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 304
-      },
       {
         "symbol": "SOMETHING",
         "logged_at": "2026-12-18T07:01:57",
@@ -201,6 +185,22 @@
         "logged_at": "2026-12-18T08:12:24",
         "net": -0.2109,
         "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "GiGi",
+        "logged_at": "2026-12-18T08:50:05",
+        "net": 0.0323,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "Bob",
+        "logged_at": "2026-12-18T08:52:28",
+        "net": -0.1121,
+        "armB": true,
         "late_exit": false,
         "hold_s": 305
       }
