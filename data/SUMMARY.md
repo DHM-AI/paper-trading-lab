@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-18T23:02:02Z UTC.
+Generated 2026-12-18T23:04:12Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-18T18:01:57, ended 2026-12-18T18:00:50. Seen mints 2333. Open holds 0.
+Last run started 2026-12-18T18:01:57, ended 2026-12-18T18:00:50. Seen mints 2341. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50355736003
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 467 | 180 | 287 | -4.47% | $62.82 | -37.18% | 0 |
+| A | 470 | 180 | 290 | -4.75% | $61.04 | -38.96% | 0 |
 | B | 53 | 25 | 28 | +28.64% | $133.00 | +33.00% | 0 |
 
 Recent exits:
 
+- 2026-12-18T22:58:04 DecemBEAR arm A net -89.01%
+- 2026-12-18T22:47:50 VECTORX arm A net -40.72%
+- 2026-12-18T22:42:46 ANIME arm A net -13.15%
 - 2026-12-18T22:30:31 jesus arm A net +4.49%
 - 2026-12-18T22:11:38 ATTENTION arm A net -12.75%
 - 2026-12-18T22:00:58 AURA arm A net -59.85%
 - 2026-12-18T21:35:40 BABYPEPE arm A net -24.63%
 - 2026-12-18T21:33:58 AGI arm A net -1.50%
-- 2026-12-18T21:31:05 fungus arm B net -4.23%
-- 2026-12-18T21:25:41 AI arm A net +5.14%
-- 2026-12-18T21:24:00 AI arm A net +28.11%
 
 ## Trend
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:02:02Z",
+  "generated_at": "2026-12-18T23:04:12Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-18T18:01:57",
     "last_run_ended": "2026-12-18T18:00:50",
-    "seen": 2333,
-    "open_trades": 0,
+    "seen": 2341,
+    "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 467,
+        "trades": 470,
         "wins": 180,
-        "losses": 287,
-        "mean_net_pct": -4.4728,
-        "equity_usd": 62.8244,
-        "net_pct": -37.1756,
+        "losses": 290,
+        "mean_net_pct": -4.7483,
+        "equity_usd": 61.0425,
+        "net_pct": -38.9575,
         "late_exits": 0
       },
       "B": {
@@ -148,30 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "AI",
-        "logged_at": "2026-12-18T21:24:00",
-        "net": 0.2811,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 303
-      },
-      {
-        "symbol": "AI",
-        "logged_at": "2026-12-18T21:25:41",
-        "net": 0.0514,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 304
-      },
-      {
-        "symbol": "fungus",
-        "logged_at": "2026-12-18T21:31:05",
-        "net": -0.0423,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 304
-      },
       {
         "symbol": "AGI",
         "logged_at": "2026-12-18T21:33:58",
@@ -211,6 +187,30 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 303
+      },
+      {
+        "symbol": "ANIME",
+        "logged_at": "2026-12-18T22:42:46",
+        "net": -0.1315,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 304
+      },
+      {
+        "symbol": "VECTORX",
+        "logged_at": "2026-12-18T22:47:50",
+        "net": -0.4072,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 303
+      },
+      {
+        "symbol": "DecemBEAR",
+        "logged_at": "2026-12-18T22:58:04",
+        "net": -0.8901,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 306
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50355736003"
