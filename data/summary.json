@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:09:29Z",
+  "generated_at": "2026-12-18T14:16:56Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-18T12:15:45",
     "last_run_ended": "2026-12-18T12:14:47",
-    "seen": 2255,
+    "seen": 2257,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 431,
-        "wins": 166,
-        "losses": 265,
-        "mean_net_pct": -6.1051,
-        "equity_usd": 56.9488,
-        "net_pct": -43.0512,
+        "trades": 433,
+        "wins": 167,
+        "losses": 266,
+        "mean_net_pct": -6.1084,
+        "equity_usd": 56.789,
+        "net_pct": -43.211,
         "late_exits": 0
       },
       "B": {
@@ -140,22 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "RoboClaw",
-        "logged_at": "2026-12-18T11:31:53",
-        "net": 0.4683,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
-      {
-        "symbol": "RoboClaw",
-        "logged_at": "2026-12-18T11:36:46",
-        "net": -0.4572,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
       {
         "symbol": "Candle",
         "logged_at": "2026-12-18T12:10:02",
@@ -203,6 +187,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 305
+      },
+      {
+        "symbol": "gitworth",
+        "logged_at": "2026-12-18T13:52:06",
+        "net": 0.3833,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "ROLLUP",
+        "logged_at": "2026-12-18T14:04:00",
+        "net": -0.5196,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 307
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50293149331"
