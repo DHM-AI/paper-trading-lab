@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:17:36Z",
+  "generated_at": "2026-12-18T18:32:13Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-18T18:01:57",
     "last_run_ended": "2026-12-18T18:00:50",
-    "seen": 2283,
+    "seen": 2290,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 446,
-        "wins": 173,
-        "losses": 273,
-        "mean_net_pct": -4.0719,
-        "equity_usd": 66.3772,
-        "net_pct": -33.6228,
+        "trades": 448,
+        "wins": 174,
+        "losses": 274,
+        "mean_net_pct": -4.1159,
+        "equity_usd": 66.0002,
+        "net_pct": -33.9998,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "MULTIPOOL",
-        "logged_at": "2026-12-18T15:37:31",
-        "net": 1.6799,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
-      {
-        "symbol": "LUIGI",
-        "logged_at": "2026-12-18T16:01:01",
-        "net": -0.6765,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
       {
         "symbol": "CHEPE",
         "logged_at": "2026-12-18T16:15:15",
@@ -211,6 +195,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 305
+      },
+      {
+        "symbol": "PQCA",
+        "logged_at": "2026-12-18T18:13:33",
+        "net": -0.6749,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 304
+      },
+      {
+        "symbol": "vibe",
+        "logged_at": "2026-12-18T18:29:06",
+        "net": 0.3963,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 304
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50355736003"
