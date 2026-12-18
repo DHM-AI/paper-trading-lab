@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-18T11:29:22Z UTC.
+Generated 2026-12-18T11:32:40Z UTC.
 
 ## Corki
 
@@ -34,17 +34,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-18T06:29:32, ended 2026-12-18T06:28:41. Seen mints 2239. Open holds 0.
+Last run started 2026-12-18T06:29:32, ended 2026-12-18T06:28:41. Seen mints 2244. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50240293404
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 423 | 164 | 259 | -5.93% | $58.39 | -41.61% | 0 |
+| A | 424 | 165 | 259 | -5.80% | $58.93 | -41.07% | 0 |
 | B | 47 | 23 | 24 | +19.02% | $118.41 | +18.41% | 0 |
 
 Recent exits:
 
+- 2026-12-18T11:31:53 RoboClaw arm A net +46.83%
 - 2026-12-18T10:24:23 PEERSWAP arm A net +32.81%
 - 2026-12-18T09:44:41 Donut arm A net -32.52%
 - 2026-12-18T09:24:51 SAN arm A net -6.80%
@@ -52,7 +53,6 @@ Recent exits:
 - 2026-12-18T08:50:05 GiGi arm A net +3.23%
 - 2026-12-18T08:12:24 E arm A net -21.09%
 - 2026-12-18T08:02:14 豆豆 arm A net -22.13%
-- 2026-12-18T07:51:12 PEERSWAP arm A net +37.19%
 
 ## Trend
 
