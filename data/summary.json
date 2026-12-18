@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:31:23Z",
+  "generated_at": "2026-12-18T12:46:05Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,49 +113,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-18T12:15:45",
     "last_run_ended": "2026-12-18T12:14:47",
-    "seen": 2248,
+    "seen": 2251,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 426,
-        "wins": 165,
-        "losses": 261,
-        "mean_net_pct": -6.0073,
-        "equity_usd": 57.7804,
-        "net_pct": -42.2196,
+        "trades": 428,
+        "wins": 166,
+        "losses": 262,
+        "mean_net_pct": -5.9915,
+        "equity_usd": 57.7192,
+        "net_pct": -42.2808,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 47,
-        "wins": 23,
+        "trades": 48,
+        "wins": 24,
         "losses": 24,
-        "mean_net_pct": 19.0166,
-        "equity_usd": 118.4106,
-        "net_pct": 18.4106,
+        "mean_net_pct": 18.774,
+        "equity_usd": 118.5851,
+        "net_pct": 18.5851,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "GiGi",
-        "logged_at": "2026-12-18T08:50:05",
-        "net": 0.0323,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
-      {
-        "symbol": "Bob",
-        "logged_at": "2026-12-18T08:52:28",
-        "net": -0.1121,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 305
-      },
       {
         "symbol": "SAN",
         "logged_at": "2026-12-18T09:24:51",
@@ -200,6 +184,22 @@
         "symbol": "Candle",
         "logged_at": "2026-12-18T12:10:02",
         "net": -0.5252,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "HALO",
+        "logged_at": "2026-12-18T12:26:43",
+        "net": 0.0737,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "GRINCH",
+        "logged_at": "2026-12-18T12:33:09",
+        "net": -0.1265,
         "armB": false,
         "late_exit": false,
         "hold_s": 305
