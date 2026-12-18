@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:57:57Z",
+  "generated_at": "2026-12-18T21:03:20Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-18T18:01:57",
     "last_run_ended": "2026-12-18T18:00:50",
-    "seen": 2307,
+    "seen": 2314,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 456,
-        "wins": 176,
-        "losses": 280,
-        "mean_net_pct": -4.2917,
-        "equity_usd": 64.5163,
-        "net_pct": -35.4837,
+        "trades": 459,
+        "wins": 177,
+        "losses": 282,
+        "mean_net_pct": -4.4087,
+        "equity_usd": 63.6559,
+        "net_pct": -36.3441,
         "late_exits": 0
       },
       "B": {
@@ -148,30 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "FOLIO",
-        "logged_at": "2026-12-18T19:11:56",
-        "net": 0.0647,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 303
-      },
-      {
-        "symbol": "ZOO",
-        "logged_at": "2026-12-18T19:16:20",
-        "net": -0.223,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 304
-      },
-      {
-        "symbol": "LYX",
-        "logged_at": "2026-12-18T19:21:03",
-        "net": -0.154,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 304
-      },
       {
         "symbol": "20267",
         "logged_at": "2026-12-18T19:54:19",
@@ -211,6 +187,30 @@
         "armB": true,
         "late_exit": false,
         "hold_s": 303
+      },
+      {
+        "symbol": "nima",
+        "logged_at": "2026-12-18T20:40:21",
+        "net": -0.4451,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 304
+      },
+      {
+        "symbol": "SILAS",
+        "logged_at": "2026-12-18T20:59:14",
+        "net": 0.2925,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 304
+      },
+      {
+        "symbol": "iSWARM",
+        "logged_at": "2026-12-18T21:00:35",
+        "net": -0.5132,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 304
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50355736003"

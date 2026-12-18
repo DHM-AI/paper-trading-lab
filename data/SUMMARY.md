@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-18T20:57:57Z UTC.
+Generated 2026-12-18T21:03:20Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-18T18:01:57, ended 2026-12-18T18:00:50. Seen mints 2307. Open holds 0.
+Last run started 2026-12-18T18:01:57, ended 2026-12-18T18:00:50. Seen mints 2314. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50355736003
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 456 | 176 | 280 | -4.29% | $64.52 | -35.48% | 0 |
+| A | 459 | 177 | 282 | -4.41% | $63.66 | -36.34% | 0 |
 | B | 52 | 25 | 27 | +29.28% | $133.11 | +33.11% | 0 |
 
 Recent exits:
 
+- 2026-12-18T21:00:35 iSWARM arm A net -51.32%
+- 2026-12-18T20:59:14 SILAS arm A net +29.25%
+- 2026-12-18T20:40:21 nima arm A net -44.51%
 - 2026-12-18T20:30:49 TIME arm B net -23.29%
 - 2026-12-18T20:23:04 CHERNOBYL arm A net +31.58%
 - 2026-12-18T20:22:23 LOOP arm A net -54.56%
 - 2026-12-18T20:01:43 Grotlings arm A net -23.76%
 - 2026-12-18T19:54:19 20267 arm A net -11.84%
-- 2026-12-18T19:21:03 LYX arm A net -15.40%
-- 2026-12-18T19:16:20 ZOO arm A net -22.30%
-- 2026-12-18T19:11:56 FOLIO arm A net +6.47%
 
 ## Trend
 
