@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:24:49Z",
+  "generated_at": "2026-12-18T19:32:41Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-18T18:01:57",
     "last_run_ended": "2026-12-18T18:00:50",
-    "seen": 2291,
+    "seen": 2298,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 448,
-        "wins": 174,
-        "losses": 274,
-        "mean_net_pct": -4.1159,
-        "equity_usd": 66.0002,
-        "net_pct": -33.9998,
+        "trades": 451,
+        "wins": 175,
+        "losses": 276,
+        "mean_net_pct": -4.1577,
+        "equity_usd": 65.5882,
+        "net_pct": -34.4118,
         "late_exits": 0
       },
       "B": {
@@ -148,30 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "CHEPE",
-        "logged_at": "2026-12-18T16:15:15",
-        "net": 0.6765,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
-      {
-        "symbol": "INDEX",
-        "logged_at": "2026-12-18T16:47:18",
-        "net": -0.0189,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
-      {
-        "symbol": "Rattle",
-        "logged_at": "2026-12-18T17:05:22",
-        "net": 0.7137,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
       {
         "symbol": "PUMPDOG",
         "logged_at": "2026-12-18T17:32:37",
@@ -208,6 +184,30 @@
         "symbol": "vibe",
         "logged_at": "2026-12-18T18:29:06",
         "net": 0.3963,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 304
+      },
+      {
+        "symbol": "FOLIO",
+        "logged_at": "2026-12-18T19:11:56",
+        "net": 0.0647,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 303
+      },
+      {
+        "symbol": "ZOO",
+        "logged_at": "2026-12-18T19:16:20",
+        "net": -0.223,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 304
+      },
+      {
+        "symbol": "LYX",
+        "logged_at": "2026-12-18T19:21:03",
+        "net": -0.154,
         "armB": false,
         "late_exit": false,
         "hold_s": 304

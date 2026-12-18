@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-18T19:24:49Z UTC.
+Generated 2026-12-18T19:32:41Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-18T18:01:57, ended 2026-12-18T18:00:50. Seen mints 2291. Open holds 0.
+Last run started 2026-12-18T18:01:57, ended 2026-12-18T18:00:50. Seen mints 2298. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50355736003
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 448 | 174 | 274 | -4.12% | $66.00 | -34.00% | 0 |
+| A | 451 | 175 | 276 | -4.16% | $65.59 | -34.41% | 0 |
 | B | 51 | 25 | 26 | +30.31% | $133.74 | +33.74% | 0 |
 
 Recent exits:
 
+- 2026-12-18T19:21:03 LYX arm A net -15.40%
+- 2026-12-18T19:16:20 ZOO arm A net -22.30%
+- 2026-12-18T19:11:56 FOLIO arm A net +6.47%
 - 2026-12-18T18:29:06 vibe arm A net +39.63%
 - 2026-12-18T18:13:33 PQCA arm A net -67.49%
 - 2026-12-18T17:33:38 WALTER arm A net -24.21%
 - 2026-12-18T17:32:57 WALTER arm B net +686.06%
 - 2026-12-18T17:32:37 PUMPDOG arm A net -68.55%
-- 2026-12-18T17:05:22 Rattle arm A net +71.37%
-- 2026-12-18T16:47:18 INDEX arm A net -1.89%
-- 2026-12-18T16:15:15 CHEPE arm A net +67.65%
 
 ## Trend
 
