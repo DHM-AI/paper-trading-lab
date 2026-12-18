@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-18T17:15:29Z UTC.
+Generated 2026-12-18T17:18:36Z UTC.
 
 ## Corki
 
@@ -38,17 +38,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-18T12:15:45, ended 2026-12-18T12:14:47. Seen mints 2273. Open holds 0.
+Last run started 2026-12-18T12:15:45, ended 2026-12-18T12:14:47. Seen mints 2276. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50293149331
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 442 | 171 | 271 | -5.61% | $58.63 | -41.37% | 0 |
+| A | 443 | 172 | 271 | -5.44% | $59.47 | -40.53% | 0 |
 | B | 50 | 24 | 26 | +17.19% | $117.60 | +17.60% | 0 |
 
 Recent exits:
 
+- 2026-12-18T17:05:22 Rattle arm A net +71.37%
 - 2026-12-18T16:47:18 INDEX arm A net -1.89%
 - 2026-12-18T16:15:15 CHEPE arm A net +67.65%
 - 2026-12-18T16:01:01 LUIGI arm A net -67.65%
@@ -56,7 +57,6 @@ Recent exits:
 - 2026-12-18T15:33:27 Marin arm A net +47.49%
 - 2026-12-18T14:57:05 EDGE arm A net -38.97%
 - 2026-12-18T14:54:43 Solana arm A net -32.43%
-- 2026-12-18T14:32:35 AETHER arm B net -35.96%
 
 ## Trend
 
