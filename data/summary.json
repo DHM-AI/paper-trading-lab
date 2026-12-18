@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:35:25Z",
+  "generated_at": "2026-12-18T01:42:41Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,49 +113,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-18T00:41:51",
     "last_run_ended": "2026-12-18T00:41:03",
-    "seen": 2170,
+    "seen": 2175,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 394,
-        "wins": 153,
+        "trades": 396,
+        "wins": 155,
         "losses": 241,
-        "mean_net_pct": -5.575,
-        "equity_usd": 62.2064,
-        "net_pct": -37.7936,
+        "mean_net_pct": -5.363,
+        "equity_usd": 63.1127,
+        "net_pct": -36.8873,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 42,
-        "wins": 21,
+        "trades": 43,
+        "wins": 22,
         "losses": 21,
-        "mean_net_pct": 20.0093,
-        "equity_usd": 117.1661,
-        "net_pct": 17.1661,
+        "mean_net_pct": 21.1288,
+        "equity_usd": 118.763,
+        "net_pct": 18.763,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Ollie",
-        "logged_at": "2026-12-17T23:43:19",
-        "net": 0.0917,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 312
-      },
-      {
-        "symbol": "EDGE",
-        "logged_at": "2026-12-18T00:30:26",
-        "net": 0.2698,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 315
-      },
       {
         "symbol": "qPEEPEE",
         "logged_at": "2026-12-18T00:39:03",
@@ -201,6 +185,22 @@
         "logged_at": "2026-12-18T01:06:04",
         "net": -0.0326,
         "armB": true,
+        "late_exit": false,
+        "hold_s": 307
+      },
+      {
+        "symbol": "SAYLORMOON",
+        "logged_at": "2026-12-18T01:21:10",
+        "net": 0.6815,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 306
+      },
+      {
+        "symbol": "Ollie",
+        "logged_at": "2026-12-18T01:36:09",
+        "net": 0.0463,
+        "armB": false,
         "late_exit": false,
         "hold_s": 307
       }
