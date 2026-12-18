@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-18T03:39:22Z UTC.
+Generated 2026-12-18T03:43:54Z UTC.
 
 ## Corki
 
@@ -34,25 +34,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-18T00:41:51, ended 2026-12-18T00:41:03. Seen mints 2186. Open holds 0.
+Last run started 2026-12-18T00:41:51, ended 2026-12-18T00:41:03. Seen mints 2193. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50194585263
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 399 | 156 | 243 | -5.57% | $61.85 | -38.15% | 0 |
+| A | 402 | 157 | 245 | -5.68% | $61.11 | -38.89% | 0 |
 | B | 43 | 22 | 21 | +21.13% | $118.76 | +18.76% | 0 |
 
 Recent exits:
 
+- 2026-12-18T03:27:12 SINGULARITY arm A net +78.14%
+- 2026-12-18T03:25:28 LOVE arm A net -67.54%
+- 2026-12-18T03:19:55 SUMI arm A net -69.52%
 - 2026-12-18T02:07:46 Polsia arm A net -70.91%
 - 2026-12-18T02:05:41 Scooter arm A net +55.29%
 - 2026-12-18T02:00:29 COGENT arm A net -83.70%
 - 2026-12-18T01:36:09 Ollie arm A net +4.63%
 - 2026-12-18T01:21:10 SAYLORMOON arm B net +68.15%
-- 2026-12-18T01:06:04 Memestonk arm B net -3.26%
-- 2026-12-18T01:02:39 edge arm A net +16.11%
-- 2026-12-18T00:51:05 笨笨 arm A net -29.58%
 
 ## Trend
 
