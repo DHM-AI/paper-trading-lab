@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18T14:47:14Z",
+  "generated_at": "2026-12-18T15:06:10Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 37.4456,
-    "net_pct": -53.193,
-    "closed_trades": 108,
+    "equity_usd": 37.1966,
+    "net_pct": -53.5042,
+    "closed_trades": 110,
     "wins": 6,
-    "losses": 102,
+    "losses": 104,
     "open_trades": 0,
-    "realized_pnl_usd": -42.5544,
-    "fees_usd": 4.9818,
+    "realized_pnl_usd": -42.8034,
+    "fees_usd": 5.0714,
     "last_run_started": "2026-12-18T14:34:25Z",
     "last_run_ended": null,
     "books": {
@@ -25,24 +25,40 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-18T14:34:25Z"
+        "equity_ts": "2026-12-18T15:06:07Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 36.1482,
-        "net_pct": -9.6295,
-        "closed_trades": 15,
+        "equity_usd": 35.8992,
+        "net_pct": -10.252,
+        "closed_trades": 17,
         "wins": 2,
-        "losses": 13,
+        "losses": 15,
         "open_trades": 0,
-        "realized_pnl_usd": -3.8518,
-        "fees_usd": 0.6789,
-        "equity_ts": "2026-12-18T14:34:25Z"
+        "realized_pnl_usd": -4.1008,
+        "fees_usd": 0.7685,
+        "equity_ts": "2026-12-18T15:06:07Z"
       }
     },
     "open_positions": [],
     "recent_closes": [
+      {
+        "book": "nov5",
+        "name": "ABTC / SOL",
+        "exit_ts": "2026-12-18T15:03:44Z",
+        "pnl_usd": -0.11708970631465607,
+        "pnl_pct": -8.12754693321216,
+        "exit_reason": "stop -6% hit (-6.6%)"
+      },
+      {
+        "book": "nov5",
+        "name": "pixel / SOL",
+        "exit_ts": "2026-12-18T14:44:29Z",
+        "pnl_usd": -0.13185239345170413,
+        "pnl_pct": -9.118885828869194,
+        "exit_reason": "stop -6% hit (-7.6%)"
+      },
       {
         "book": "nov5",
         "name": "ULTIMA / SOL",
@@ -90,22 +106,6 @@
         "pnl_usd": -0.1922995958067648,
         "pnl_pct": -12.40661890533763,
         "exit_reason": "stop -6% hit (-11.0%)"
-      },
-      {
-        "book": "nov5",
-        "name": "DMR / SOL",
-        "exit_ts": "2026-12-15T21:51:50Z",
-        "pnl_usd": 0.22809789709416897,
-        "pnl_pct": 7.40168128000549,
-        "exit_reason": "trailing stop (peak 16.0%, now 8.1%)"
-      },
-      {
-        "book": "nov5",
-        "name": "LAST / SOL",
-        "exit_ts": "2026-12-15T15:41:32Z",
-        "pnl_usd": -0.13179779878060416,
-        "pnl_pct": -8.524401186994924,
-        "exit_reason": "stop -6% hit (-7.1%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50316586783"
