@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-18T05:43:27Z UTC.
+Generated 2026-12-18T05:45:25Z UTC.
 
 ## Corki
 
@@ -34,25 +34,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-18T00:41:51, ended 2026-12-18T00:41:03. Seen mints 2201. Open holds 0.
+Last run started 2026-12-18T00:41:51, ended 2026-12-18T00:41:03. Seen mints 2205. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50194585263
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 406 | 158 | 248 | -5.60% | $61.21 | -38.79% | 0 |
-| B | 44 | 22 | 22 | +20.32% | $118.42 | +18.42% | 0 |
+| A | 410 | 159 | 251 | -5.88% | $59.53 | -40.47% | 0 |
+| B | 46 | 23 | 23 | +19.67% | $118.68 | +18.68% | 0 |
 
 Recent exits:
 
+- 2026-12-18T05:39:11 NETWORK arm A net -65.88%
+- 2026-12-18T05:37:09 NETWORK arm A net -82.58%
+- 2026-12-18T05:31:22 kit arm B net -11.77%
+- 2026-12-18T05:28:39 Ah-Dai arm B net +22.82%
 - 2026-12-18T05:01:15 Zerocoin arm A net +38.74%
 - 2026-12-18T04:44:09 宮百萬 arm A net -8.67%
 - 2026-12-18T04:41:01 PS2FEEL arm B net -14.60%
 - 2026-12-18T04:06:10 Klein11 arm A net -7.32%
-- 2026-12-18T03:27:12 SINGULARITY arm A net +78.14%
-- 2026-12-18T03:25:28 LOVE arm A net -67.54%
-- 2026-12-18T03:19:55 SUMI arm A net -69.52%
-- 2026-12-18T02:07:46 Polsia arm A net -70.91%
 
 ## Trend
 

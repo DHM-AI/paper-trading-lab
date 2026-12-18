@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:43:27Z",
+  "generated_at": "2026-12-18T05:45:25Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,65 +113,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-18T00:41:51",
     "last_run_ended": "2026-12-18T00:41:03",
-    "seen": 2201,
+    "seen": 2205,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 406,
-        "wins": 158,
-        "losses": 248,
-        "mean_net_pct": -5.6006,
-        "equity_usd": 61.2064,
-        "net_pct": -38.7936,
+        "trades": 410,
+        "wins": 159,
+        "losses": 251,
+        "mean_net_pct": -5.8811,
+        "equity_usd": 59.533,
+        "net_pct": -40.467,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 44,
-        "wins": 22,
-        "losses": 22,
-        "mean_net_pct": 20.3168,
-        "equity_usd": 118.4162,
-        "net_pct": 18.4162,
+        "trades": 46,
+        "wins": 23,
+        "losses": 23,
+        "mean_net_pct": 19.6737,
+        "equity_usd": 118.6767,
+        "net_pct": 18.6767,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Polsia",
-        "logged_at": "2026-12-18T02:07:46",
-        "net": -0.7091,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
-      {
-        "symbol": "SUMI",
-        "logged_at": "2026-12-18T03:19:55",
-        "net": -0.6952,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 312
-      },
-      {
-        "symbol": "LOVE",
-        "logged_at": "2026-12-18T03:25:28",
-        "net": -0.6754,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 312
-      },
-      {
-        "symbol": "SINGULARITY",
-        "logged_at": "2026-12-18T03:27:12",
-        "net": 0.7814,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
       {
         "symbol": "Klein11",
         "logged_at": "2026-12-18T04:06:10",
@@ -200,6 +168,38 @@
         "symbol": "Zerocoin",
         "logged_at": "2026-12-18T05:01:15",
         "net": 0.3874,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 306
+      },
+      {
+        "symbol": "Ah-Dai",
+        "logged_at": "2026-12-18T05:28:39",
+        "net": 0.2282,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 307
+      },
+      {
+        "symbol": "kit",
+        "logged_at": "2026-12-18T05:31:22",
+        "net": -0.1177,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 306
+      },
+      {
+        "symbol": "NETWORK",
+        "logged_at": "2026-12-18T05:37:09",
+        "net": -0.8258,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 306
+      },
+      {
+        "symbol": "NETWORK",
+        "logged_at": "2026-12-18T05:39:11",
+        "net": -0.6588,
         "armB": false,
         "late_exit": false,
         "hold_s": 306
