@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:40:42Z",
+  "generated_at": "2026-12-18T14:47:14Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,49 +113,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-18T12:15:45",
     "last_run_ended": "2026-12-18T12:14:47",
-    "seen": 2257,
+    "seen": 2260,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 433,
-        "wins": 167,
-        "losses": 266,
-        "mean_net_pct": -6.1084,
-        "equity_usd": 56.789,
-        "net_pct": -43.211,
+        "trades": 435,
+        "wins": 168,
+        "losses": 267,
+        "mean_net_pct": -6.0297,
+        "equity_usd": 57.0343,
+        "net_pct": -42.9657,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 49,
+        "trades": 50,
         "wins": 24,
-        "losses": 25,
-        "mean_net_pct": 18.2761,
-        "equity_usd": 118.4518,
-        "net_pct": 18.4518,
+        "losses": 26,
+        "mean_net_pct": 17.1914,
+        "equity_usd": 117.5999,
+        "net_pct": 17.5999,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Candle",
-        "logged_at": "2026-12-18T12:10:02",
-        "net": -0.5252,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
-      {
-        "symbol": "HALO",
-        "logged_at": "2026-12-18T12:26:43",
-        "net": 0.0737,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 305
-      },
       {
         "symbol": "GRINCH",
         "logged_at": "2026-12-18T12:33:09",
@@ -201,6 +185,22 @@
         "logged_at": "2026-12-18T14:04:00",
         "net": -0.5196,
         "armB": false,
+        "late_exit": false,
+        "hold_s": 307
+      },
+      {
+        "symbol": "RTM",
+        "logged_at": "2026-12-18T14:30:10",
+        "net": 0.5797,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "AETHER",
+        "logged_at": "2026-12-18T14:32:35",
+        "net": -0.3596,
+        "armB": true,
         "late_exit": false,
         "hold_s": 307
       }

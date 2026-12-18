@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-18T14:40:42Z UTC.
+Generated 2026-12-18T14:47:14Z UTC.
 
 ## Corki
 
@@ -34,25 +34,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-18T12:15:45, ended 2026-12-18T12:14:47. Seen mints 2257. Open holds 0.
+Last run started 2026-12-18T12:15:45, ended 2026-12-18T12:14:47. Seen mints 2260. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50293149331
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 433 | 167 | 266 | -6.11% | $56.79 | -43.21% | 0 |
-| B | 49 | 24 | 25 | +18.28% | $118.45 | +18.45% | 0 |
+| A | 435 | 168 | 267 | -6.03% | $57.03 | -42.97% | 0 |
+| B | 50 | 24 | 26 | +17.19% | $117.60 | +17.60% | 0 |
 
 Recent exits:
 
+- 2026-12-18T14:32:35 AETHER arm B net -35.96%
+- 2026-12-18T14:30:10 RTM arm A net +57.97%
 - 2026-12-18T14:04:00 ROLLUP arm A net -51.96%
 - 2026-12-18T13:52:06 gitworth arm A net +38.33%
 - 2026-12-18T13:27:36 FOX arm A net -50.90%
 - 2026-12-18T13:20:09 GIGABART arm B net -5.62%
 - 2026-12-18T12:54:35 BALL arm A net -10.39%
 - 2026-12-18T12:33:09 GRINCH arm A net -12.65%
-- 2026-12-18T12:26:43 HALO arm B net +7.37%
-- 2026-12-18T12:10:02 Candle arm A net -52.52%
 
 ## Trend
 
