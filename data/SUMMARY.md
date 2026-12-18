@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-18T00:59:30Z UTC.
+Generated 2026-12-18T01:12:18Z UTC.
 
 ## Corki
 
@@ -34,25 +34,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-18T00:41:51, ended 2026-12-18T00:41:03. Seen mints 2165. Open holds 0.
+Last run started 2026-12-18T00:41:51, ended 2026-12-18T00:41:03. Seen mints 2170. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50194585263
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 390 | 151 | 239 | -5.64% | $62.15 | -37.85% | 0 |
-| B | 41 | 21 | 20 | +20.58% | $117.24 | +17.24% | 0 |
+| A | 394 | 153 | 241 | -5.58% | $62.21 | -37.79% | 0 |
+| B | 42 | 21 | 21 | +20.01% | $117.17 | +17.17% | 0 |
 
 Recent exits:
 
+- 2026-12-18T01:06:04 Memestonk arm B net -3.26%
+- 2026-12-18T01:02:39 edge arm A net +16.11%
+- 2026-12-18T00:51:05 笨笨 arm A net -29.58%
+- 2026-12-18T00:47:00 PQC arm A net +21.63%
 - 2026-12-18T00:40:43 QP arm A net +46.16%
 - 2026-12-18T00:39:03 qPEEPEE arm A net -71.36%
 - 2026-12-18T00:30:26 EDGE arm A net +26.98%
 - 2026-12-17T23:43:19 Ollie arm A net +9.17%
-- 2026-12-17T23:31:13 Worgl arm A net +49.30%
-- 2026-12-17T23:27:24 EO arm A net -38.87%
-- 2026-12-17T23:24:29 E/OPT arm A net -80.24%
-- 2026-12-17T23:24:09 e/opt arm A net +158.41%
 
 ## Trend
 
