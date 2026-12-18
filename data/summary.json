@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:00:29Z",
+  "generated_at": "2026-12-18T12:02:53Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-18T06:29:32",
     "last_run_ended": "2026-12-18T06:28:41",
-    "seen": 2244,
-    "open_trades": 1,
+    "seen": 2246,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 424,
+        "trades": 425,
         "wins": 165,
-        "losses": 259,
-        "mean_net_pct": -5.8039,
-        "equity_usd": 58.9327,
-        "net_pct": -41.0673,
+        "losses": 260,
+        "mean_net_pct": -5.8978,
+        "equity_usd": 58.3938,
+        "net_pct": -41.6062,
         "late_exits": 0
       },
       "B": {
@@ -140,14 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "\u8c46\u8c46",
-        "logged_at": "2026-12-18T08:02:14",
-        "net": -0.2213,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 317
-      },
       {
         "symbol": "E",
         "logged_at": "2026-12-18T08:12:24",
@@ -203,6 +195,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 305
+      },
+      {
+        "symbol": "RoboClaw",
+        "logged_at": "2026-12-18T11:36:46",
+        "net": -0.4572,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50240293404"
