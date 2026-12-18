@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-18T13:07:29Z UTC.
+Generated 2026-12-18T13:16:25Z UTC.
 
 ## Corki
 
@@ -34,17 +34,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-18T12:15:45, ended 2026-12-18T12:14:47. Seen mints 2251. Open holds 0.
+Last run started 2026-12-18T12:15:45, ended 2026-12-18T12:14:47. Seen mints 2254. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50293149331
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 428 | 166 | 262 | -5.99% | $57.72 | -42.28% | 0 |
+| A | 429 | 166 | 263 | -6.00% | $57.60 | -42.40% | 0 |
 | B | 48 | 24 | 24 | +18.77% | $118.59 | +18.59% | 0 |
 
 Recent exits:
 
+- 2026-12-18T12:54:35 BALL arm A net -10.39%
 - 2026-12-18T12:33:09 GRINCH arm A net -12.65%
 - 2026-12-18T12:26:43 HALO arm B net +7.37%
 - 2026-12-18T12:10:02 Candle arm A net -52.52%
@@ -52,7 +53,6 @@ Recent exits:
 - 2026-12-18T11:31:53 RoboClaw arm A net +46.83%
 - 2026-12-18T10:24:23 PEERSWAP arm A net +32.81%
 - 2026-12-18T09:44:41 Donut arm A net -32.52%
-- 2026-12-18T09:24:51 SAN arm A net -6.80%
 
 ## Trend
 
