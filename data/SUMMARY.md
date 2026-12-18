@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-18T15:42:32Z UTC.
+Generated 2026-12-18T15:47:47Z UTC.
 
 ## Corki
 
@@ -34,25 +34,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-18T12:15:45, ended 2026-12-18T12:14:47. Seen mints 2262. Open holds 0.
+Last run started 2026-12-18T12:15:45, ended 2026-12-18T12:14:47. Seen mints 2265. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50293149331
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 437 | 168 | 269 | -6.17% | $56.22 | -43.78% | 0 |
+| A | 439 | 170 | 269 | -5.65% | $58.66 | -41.34% | 0 |
 | B | 50 | 24 | 26 | +17.19% | $117.60 | +17.60% | 0 |
 
 Recent exits:
 
+- 2026-12-18T15:37:31 MULTIPOOL arm A net +167.99%
+- 2026-12-18T15:33:27 Marin arm A net +47.49%
 - 2026-12-18T14:57:05 EDGE arm A net -38.97%
 - 2026-12-18T14:54:43 Solana arm A net -32.43%
 - 2026-12-18T14:32:35 AETHER arm B net -35.96%
 - 2026-12-18T14:30:10 RTM arm A net +57.97%
 - 2026-12-18T14:04:00 ROLLUP arm A net -51.96%
 - 2026-12-18T13:52:06 gitworth arm A net +38.33%
-- 2026-12-18T13:27:36 FOX arm A net -50.90%
-- 2026-12-18T13:20:09 GIGABART arm B net -5.62%
 
 ## Trend
 
