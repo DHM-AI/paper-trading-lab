@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:23:26Z",
+  "generated_at": "2026-12-18T08:30:45Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -113,18 +113,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-18T06:29:32",
     "last_run_ended": "2026-12-18T06:28:41",
-    "seen": 2223,
-    "open_trades": 1,
+    "seen": 2225,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 416,
+        "trades": 418,
         "wins": 162,
-        "losses": 254,
-        "mean_net_pct": -5.8894,
-        "equity_usd": 59.0675,
-        "net_pct": -40.9325,
+        "losses": 256,
+        "mean_net_pct": -5.9646,
+        "equity_usd": 58.558,
+        "net_pct": -41.442,
         "late_exits": 0
       },
       "B": {
@@ -140,22 +140,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "NETWORK",
-        "logged_at": "2026-12-18T05:37:09",
-        "net": -0.8258,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
-      {
-        "symbol": "NETWORK",
-        "logged_at": "2026-12-18T05:39:11",
-        "net": -0.6588,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
       {
         "symbol": "ANIME",
         "logged_at": "2026-12-18T06:18:11",
@@ -200,6 +184,22 @@
         "symbol": "PEERSWAP",
         "logged_at": "2026-12-18T07:51:12",
         "net": 0.3719,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "\u8c46\u8c46",
+        "logged_at": "2026-12-18T08:02:14",
+        "net": -0.2213,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 317
+      },
+      {
+        "symbol": "E",
+        "logged_at": "2026-12-18T08:12:24",
+        "net": -0.2109,
         "armB": false,
         "late_exit": false,
         "hold_s": 305
