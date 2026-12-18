@@ -99,6 +99,8 @@ overlay() {
   if [ "$bot" = "corki" ] || [ "$bot" = "all" ]; then
     if [ -f "$ROOT/bots/corki/data/paper.db" ]; then
       backup_sqlite "$ROOT/bots/corki/data/paper.db" "$WT/data/corki/paper.db"
+      # GitHub rejects the push once this file passes 100MB. Trim the copy only.
+      python3 "$ROOT/scripts/shrink_corki_db.py" "$WT/data/corki/paper.db"
     fi
     copy_file "$ROOT/bots/corki/data/bot.log" "$WT/data/corki/bot.log"
     copy_file "$ROOT/bots/corki/data/checkpoint.json" "$WT/data/corki/checkpoint.json"
