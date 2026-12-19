@@ -2215,3 +2215,12 @@ pushed origin data (corki)
 2026-12-19T19:55:07Z restored nov5 balance USD 33.13 open 1 entered 44
 2026-12-19T19:55:07Z PAPER run 26 for 350.0 min; books=['dec12', 'nov5']; resumed=True; flatten=False
 2026-12-19T19:55:07Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
+2026-12-19T19:55:19Z checkpoint hook 0
+2026-12-19T19:56:01Z pools err 429
+2026-12-19T20:01:07Z [nov5] BUY BAWK / SOL USD 1.33 score=75.6 info={'decimals': 6, 'roundtrip_pct': -0.19, 'real_top10_pct': 20.1, 'insider_pct': 0, 'dev_pct': 0.25, 'creator_history': 'none -> half size', 'chase_pct': 0.22, 'impact_pct': 0.16, 'ages_s': {'1_authority': 2.4, '2_sell_sim': 1.2, '3_liquidity': 0.9, '4_holders': 0.9, '5_creator': 0.9, '6_impact_chase': 0.0}}
+2026-12-19T20:02:16Z [nov5] SELL BAWK / SOL pnl USD -0.13 (-9.9%) stop -6% hit (-8.0%) bal=33.00
+2026-12-19T20:02:16Z heartbeat {'dec12': 1.3, 'nov5': 33.0} open {'dec12': 0, 'nov5': 1}
+2026-12-19T20:09:32Z heartbeat {'dec12': 1.3, 'nov5': 33.0} open {'dec12': 0, 'nov5': 1}
+2026-12-19T20:16:44Z heartbeat {'dec12': 1.3, 'nov5': 33.0} open {'dec12': 0, 'nov5': 1}
+2026-12-19T20:23:56Z heartbeat {'dec12': 1.3, 'nov5': 33.0} open {'dec12': 0, 'nov5': 1}
+2026-12-19T20:26:15Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
