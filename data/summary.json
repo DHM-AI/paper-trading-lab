@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:30:22Z",
+  "generated_at": "2026-12-19T18:37:39Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T17:07:14",
     "last_run_ended": "2026-12-19T17:05:48",
-    "seen": 2492,
+    "seen": 2493,
     "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 532,
+        "trades": 533,
         "wins": 204,
-        "losses": 328,
-        "mean_net_pct": -4.2921,
-        "equity_usd": 60.2037,
-        "net_pct": -39.7963,
+        "losses": 329,
+        "mean_net_pct": -4.4667,
+        "equity_usd": 59.0314,
+        "net_pct": -40.9686,
         "late_exits": 0
       },
       "B": {
@@ -148,14 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Banthropic",
-        "logged_at": "2026-12-19T14:48:45",
-        "net": -0.1269,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
       {
         "symbol": "NR",
         "logged_at": "2026-12-19T15:25:06",
@@ -211,6 +203,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 310
+      },
+      {
+        "symbol": "Tony",
+        "logged_at": "2026-12-19T18:12:43",
+        "net": -0.9736,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 316
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50515043619"
@@ -14013,107 +14013,5 @@
     "fee_note": "Rate and exponent come from each Polymarket market's feeSchedule. BTC 15-minute markets were rate 0.05 on 2026-12-16 (1.25c per share at 50c). Other crypto up/down markets were rate 0.01. An older crypto schedule used rate 0.07, which is 1.75c per share at 50c. Kalshi quotes are logged and not scored.",
     "kalshi_errors": [],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50487009224"
-  },
-  "stocks": {
-    "last_run_at": "2026-12-19T17:58:22Z",
-    "last_bar_date": "2026-12-18",
-    "irx_pct": 4.289999961853027,
-    "signals": {
-      "SPY": {
-        "close": 727.3900146484375,
-        "adj_close": 727.3900146484375,
-        "rsi2": 91.7386388351039,
-        "sma200": 735.8845495605469,
-        "sma5": 705.7360107421875,
-        "enter": false,
-        "exit": true
-      },
-      "QQQ": {
-        "close": 677.9000244140625,
-        "adj_close": 677.9000244140625,
-        "rsi2": 94.70073809707081,
-        "sma200": 687.1411004638671,
-        "sma5": 648.51201171875,
-        "enter": false,
-        "exit": true
-      },
-      "IWM": {
-        "close": 266.80999755859375,
-        "adj_close": 266.80999755859375,
-        "rsi2": 86.66370688530486,
-        "sma200": 280.09360130310057,
-        "sma5": 261.5520080566406,
-        "enter": false,
-        "exit": true
-      }
-    },
-    "arms": {
-      "rsi2_spy": {
-        "start_usd": 10000.0,
-        "equity_usd": 10001.1509,
-        "net_pct": 0.0115,
-        "trades": 0,
-        "wins": 0,
-        "losses": 0,
-        "fees_usd": 0.0,
-        "positions": {
-          "SPY": "cash"
-        }
-      },
-      "rsi2_3etf": {
-        "start_usd": 10000.0,
-        "equity_usd": 10001.1509,
-        "net_pct": 0.0115,
-        "trades": 0,
-        "wins": 0,
-        "losses": 0,
-        "fees_usd": 0.0,
-        "positions": {
-          "SPY": "cash",
-          "QQQ": "cash",
-          "IWM": "cash"
-        }
-      },
-      "spy_bh": {
-        "start_usd": 10000.0,
-        "equity_usd": 9996.1503,
-        "net_pct": -0.0385,
-        "trades": 1,
-        "wins": 0,
-        "losses": 0,
-        "fees_usd": 5.0006,
-        "positions": {
-          "SPY": "long"
-        }
-      }
-    },
-    "paper_only": true,
-    "actions_run_url": null
-  },
-  "options": {
-    "last_run_at": "2026-12-19T17:58:44Z",
-    "last_signal_bar": "2026-12-18",
-    "start_usd": 100000.0,
-    "equity_usd": 100000.0,
-    "cash": 100000.0,
-    "net_pct": 0.0,
-    "trades": 0,
-    "wins": 0,
-    "losses": 0,
-    "fees_usd": 0.0,
-    "realized_pnl_usd": 0.0,
-    "position": null,
-    "pending": null,
-    "preview": {
-      "expiry": "2027-01-15",
-      "dte": 27,
-      "spot": 727.3900146484375,
-      "debit_per_share": 6.420000000000001,
-      "long_strike": 730.0,
-      "short_strike": 743.0
-    },
-    "arm": "debit_rsi2",
-    "paper_only": true,
-    "actions_run_url": null
   }
 }
