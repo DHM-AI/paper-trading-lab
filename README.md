@@ -1,6 +1,6 @@
 # Paper trading lab
 
-Five paper books run on GitHub Actions. They do not place orders, hold a wallet, sign anything, or use an API key. Prices come from public endpoints that do not need a key: Jupiter's lite API, GeckoTerminal, RugCheck, the public Solana RPC, Coinbase Exchange candles, OKX funding history (Binance or Bybit if OKX does not answer), and the Polymarket and Kalshi public market APIs. Nothing in this repo is a recommendation to trade.
+Seven paper books run on GitHub Actions. They do not place orders, hold a wallet, sign anything, or use an API key. Prices come from public endpoints that do not need a key: Jupiter's lite API, GeckoTerminal, RugCheck, the public Solana RPC, Coinbase Exchange candles, OKX funding history (Binance or Bybit if OKX does not answer), the Polymarket and Kalshi public market APIs, and Yahoo Finance daily bars and the SPY option chain. Nothing in this repo is a recommendation to trade.
 
 The machines these bots used to run on would sleep, which froze the paper books and made the results useless. Here each bot is a workflow that runs for just under six hours, writes its state to the `data` branch, and the next run picks that state up. GitHub's job limit is six hours, so a run stops itself around 5h50m (Corki) or 5h45m plus the last 5-minute holds (memecoin graduation) and the following cron starts the next one. There is a gap of about ten minutes between runs, plus whatever delay GitHub adds to the schedule.
 
@@ -20,6 +20,8 @@ After the first run, read:
 - `data/trend/backtest.json` for the 2022-01-01 daily trend backtest, and `data/trend/state.json` for the live $100 book
 - `data/carry/result.json` for current annualized funding and the replay of the public funding history
 - `data/predmarket/snapshots.jsonl` for each minute of up/down books, and `data/predmarket/rules.json` for the two paper rules
+- `data/stocks/stocks_state.json`, `data/stocks/stocks_log.jsonl`, and `data/stocks/stocks_equity.csv` for the three $10,000 ETF books
+- `data/options/options_state.json`, `data/options/options_log.jsonl`, and `data/options/options_equity.csv` for the $100,000 SPY debit-spread book
 
 `SUMMARY.md` is rewritten at every checkpoint (about every 30 minutes for the long jobs, and at the end of every short job) and again when the job exits.
 
@@ -56,6 +58,14 @@ Exits more than 90 seconds late are flagged `late_exit`. That happens when a job
 
 [bots/predmarket](bots/predmarket) logs active 15-minute and 1-hour BTC and ETH up/down markets on Polymarket, and Kalshi's public 15-minute markets when that API answers without a key. Once a minute it records the best bid, ask, and mid, the time left, and the Coinbase spot. After a market resolves it stores the outcome. Two rules are then scored on the Polymarket rows, filled at the ask, with that market's taker fee (`shares * rate * price * (1 - price)` from `feeSchedule`). One buys the side priced above 0.85 with under two minutes left. The other buys the side the last five minutes of Coinbase spot favors when that side is priced below 0.60. Kalshi quotes are logged and not scored. The job runs about 5h45m and then queues the next one, same as the memecoin job.
 
+### Stocks
+
+[bots/stocks](bots/stocks) paper-trades three $10,000 books on Yahoo Finance daily bars. `rsi2_spy` buys SPY at the close when Wilder RSI(2) is below 10 and the close is above the 200-day average, and sells at the close when the close is above the 5-day average. RSI(2) uses `ewm(alpha=1/2, adjust=False)`. `rsi2_3etf` runs the same rule on SPY, QQQ, and IWM, one third of equity per sleeve. `spy_bh` buys SPY once and holds. Indicators use split-adjusted Close. Marks use dividend-adjusted Adj Close. Each fill pays 5 bps. Idle cash earns the ^IRX T-bill yield. The weekday jobs run at 21:40 and 23:40 UTC, after the US cash close. A completed daily bar is acted on once.
+
+### Options
+
+[bots/options](bots/options) paper-trades one $100,000 book, `debit_rsi2`. The signal is the same Connors RSI(2) rule on the official SPY daily close. A post-close signal is queued as pending and filled on the next run inside 9:45–15:45 America/New_York. The spread buys the live SPY call nearest 0.50 delta and sells a higher-strike call nearest 0.30 delta, with expiry 20–45 DTE nearest 30. Implied vol and delta come from Black-Scholes (`brentq` on the mid, `q=0.011`, `^IRX` as the rate). Size is `floor(5% of equity / (debit × 100))`, or one contract if that debit is at most 10% of equity. Fills buy the ask and sell the bid, plus $0.65 per contract per leg, and only when quotes are fresh. Outside that window the job marks, evaluates the close, and logs a preview. There is no put-credit arm.
+
 ## How a run stays under six hours
 
 | Workflow | Backup cron (UTC) | Default length | Concurrency group |
@@ -65,8 +75,10 @@ Exits more than 90 seconds late are flagged `late_exit`. That happens when a job
 | [Trend paper](.github/workflows/trend.yml) | minute 17, every hour | one daily decision, a few minutes | `trend-paper` |
 | [Carry paper](.github/workflows/carry.yml) | minute 17, every hour | one funding pass, a few minutes | `carry-paper` |
 | [Prediction market paper](.github/workflows/predmarket.yml) | minute 17, every 6 hours | 345 min | `predmarket-paper` |
+| [Stocks paper](.github/workflows/stocks-paper.yml) | 21:40 and 23:40 UTC, weekdays | one daily decision, a few minutes | `stocks-paper` |
+| [Options paper](.github/workflows/options-paper.yml) | 15:05, 17:05, 19:05, and 21:35 UTC, weekdays | one chain pass, a few minutes | `options-paper` |
 
-The cron is only a backup for the three long jobs. GitHub created no `schedule` runs for the first copy of the Corki and memecoin workflows. Those two, and the prediction-market logger, ask GitHub to queue the next run when the paper step finishes a normal session, or any session that lasted at least 30 minutes. That request uses the job's `GITHUB_TOKEN` (`actions: write`). A commit made with that token, including every commit on the `data` branch, does not start `on.push` workflows, so the paper books cannot loop by saving state. The concurrency group holds the queued run until the current one exits. Trend and carry are short hourly jobs. They do not queue a follow-up, because a dispatch at the end would start the next pass immediately.
+The cron is only a backup for the three long jobs. GitHub created no `schedule` runs for the first copy of the Corki and memecoin workflows. Those two, and the prediction-market logger, ask GitHub to queue the next run when the paper step finishes a normal session, or any session that lasted at least 30 minutes. That request uses the job's `GITHUB_TOKEN` (`actions: write`). A commit made with that token, including every commit on the `data` branch, does not start `on.push` workflows, so the paper books cannot loop by saving state. The concurrency group holds the queued run until the current one exits. Trend, carry, stocks, and options are short jobs. They do not queue a follow-up, because a dispatch at the end would start the next pass immediately.
 
 Pushing a change to a workflow file on `main` also starts that bot. The Actions button can start one too. The minutes field on the long jobs is capped so a manual run stays under the 6-hour job limit. `cancel-in-progress` is false.
 
@@ -82,6 +94,10 @@ python3 bots/trend/backtest.py
 python3 bots/trend/live_paper.py
 python3 bots/carry/live_paper.py
 python3 bots/predmarket/live_paper.py --minutes 2
+pip install -r bots/stocks/requirements.txt
+python3 bots/stocks/live_paper.py --dry-run
+pip install -r bots/options/requirements.txt
+python3 bots/options/live_paper.py --dry-run
 python3 -m unittest discover -s tests -v
 ```
 

@@ -255,6 +255,8 @@ class SummaryTest(unittest.TestCase):
         self.assertIn("## Trend", text)
         self.assertIn("## Carry", text)
         self.assertIn("## Prediction markets", text)
+        self.assertIn("## Stocks", text)
+        self.assertIn("## Options", text)
         self.assertIn("+12.50%", text)
         self.assertIn("$150.00", text)
         self.assertIn("okx", text)
