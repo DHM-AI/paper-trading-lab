@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:30:20Z",
+  "generated_at": "2026-12-19T07:35:00Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T05:34:15",
     "last_run_ended": "2026-12-19T05:33:12",
-    "seen": 2420,
+    "seen": 2424,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 505,
+        "trades": 506,
         "wins": 192,
-        "losses": 313,
-        "mean_net_pct": -5.1604,
-        "equity_usd": 56.5042,
-        "net_pct": -43.4958,
+        "losses": 314,
+        "mean_net_pct": -5.1776,
+        "equity_usd": 56.3478,
+        "net_pct": -43.6522,
         "late_exits": 0
       },
       "B": {
@@ -148,14 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Jesus",
-        "logged_at": "2026-12-19T05:08:56",
-        "net": -0.0027,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
       {
         "symbol": "GOFUNDME",
         "logged_at": "2026-12-19T05:17:54",
@@ -211,6 +203,14 @@
         "armB": true,
         "late_exit": false,
         "hold_s": 314
+      },
+      {
+        "symbol": "TOGI",
+        "logged_at": "2026-12-19T07:15:45",
+        "net": -0.1384,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 306
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50449477955"
