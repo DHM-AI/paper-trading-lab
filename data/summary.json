@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:37:42Z",
+  "generated_at": "2026-12-19T22:38:51Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T17:07:14",
     "last_run_ended": "2026-12-19T17:05:48",
-    "seen": 2524,
-    "open_trades": 0,
+    "seen": 2528,
+    "open_trades": 2,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 546,
-        "wins": 211,
-        "losses": 335,
-        "mean_net_pct": -4.2611,
-        "equity_usd": 59.6577,
-        "net_pct": -40.3423,
+        "trades": 548,
+        "wins": 212,
+        "losses": 336,
+        "mean_net_pct": -4.3288,
+        "equity_usd": 59.1109,
+        "net_pct": -40.8891,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "RatX",
-        "logged_at": "2026-12-19T19:58:15",
-        "net": -0.4515,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
-      {
-        "symbol": "Ape",
-        "logged_at": "2026-12-19T20:24:16",
-        "net": 0.2062,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
       {
         "symbol": "AppuBot",
         "logged_at": "2026-12-19T20:42:46",
@@ -211,6 +195,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 310
+      },
+      {
+        "symbol": "COAL",
+        "logged_at": "2026-12-19T22:16:00",
+        "net": 0.1709,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 311
+      },
+      {
+        "symbol": "rovers",
+        "logged_at": "2026-12-19T22:36:01",
+        "net": -0.627,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 311
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50515043619"
