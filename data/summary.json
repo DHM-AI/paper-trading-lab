@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:35:48Z",
+  "generated_at": "2026-12-19T21:38:35Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T17:07:14",
     "last_run_ended": "2026-12-19T17:05:48",
-    "seen": 2516,
+    "seen": 2520,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 543,
+        "trades": 544,
         "wins": 209,
-        "losses": 334,
-        "mean_net_pct": -4.3086,
-        "equity_usd": 59.5033,
-        "net_pct": -40.4967,
+        "losses": 335,
+        "mean_net_pct": -4.3047,
+        "equity_usd": 59.477,
+        "net_pct": -40.523,
         "late_exits": 0
       },
       "B": {
@@ -148,14 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "INSTAR",
-        "logged_at": "2026-12-19T18:53:35",
-        "net": 0.3495,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
       {
         "symbol": "WEWO",
         "logged_at": "2026-12-19T19:01:31",
@@ -211,6 +203,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 311
+      },
+      {
+        "symbol": "BASISSOL",
+        "logged_at": "2026-12-19T21:25:46",
+        "net": -0.0221,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 312
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50515043619"
