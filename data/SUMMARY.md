@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-19T20:57:51Z UTC.
+Generated 2026-12-19T21:04:46Z UTC.
 
 ## Corki
 
@@ -93,7 +93,7 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/505
 
 Read-only log of active BTC and ETH up/down markets on Polymarket (15-minute and 1-hour) and on Kalshi when the public API answers. Each minute records the best bid, ask, and mid, the time left, and the Coinbase spot. Two paper rules are scored after resolution on Polymarket, filled at the ask. The taker fee is shares times the market's feeSchedule rate times price times (1 minus price). Kalshi rows are logged and not scored.
 
-Snapshots 46079. Markets found 1394.
+Snapshots 46388. Markets found 1404.
 
 Markets:
 
@@ -109,43 +109,15 @@ Markets:
 - kalshi ETH 15m ETH price up in next 15 mins?
 - polymarket BTC 15m Bitcoin Up or Down - December 16, 10:15AM-10:30AM ET
 - polymarket BTC 1h Bitcoin Up or Down - December 16, 11:00AM-12:00PM ET
-- and 1382 more
+- and 1392 more
 
 | Rule | Sample | Unresolved | Hit rate | Avg PnL per $1 |
 | --- | ---: | ---: | ---: | ---: |
-| Favorite, under 2 min, price above 0.85 | 367 | 0 | +97.00% | +0.001154 |
-| 5-min spot momentum, price below 0.60 | 760 | 8 | +49.08% | -0.038829 |
+| Favorite, under 2 min, price above 0.85 | 370 | 0 | +97.03% | +0.001252 |
+| 5-min spot momentum, price below 0.60 | 766 | 8 | +48.83% | -0.043810 |
 
 Rate and exponent come from each Polymarket market's feeSchedule. BTC 15-minute markets were rate 0.05 on 2026-12-16 (1.25c per share at 50c). Other crypto up/down markets were rate 0.01. An older crypto schedule used rate 0.07, which is 1.75c per share at 50c. Kalshi quotes are logged and not scored.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50487009224
 
-## Stocks
-
-Three $10,000 paper books on public Yahoo Finance daily bars. `rsi2_spy` buys SPY at the close when Wilder RSI(2) is below 10 and the close is above the 200-day average, and sells at the close when the close is above the 5-day average. `rsi2_3etf` runs the same rule on SPY, QQQ, and IWM, one third of equity per sleeve. `spy_bh` buys SPY once and holds. Indicators use split-adjusted Close. Marks use dividend-adjusted Adj Close. Each fill pays 5 bps. Idle cash earns the ^IRX T-bill yield. A completed daily bar is acted on once.
-
-Last run 2026-12-19T17:58:22Z using the close of 2026-12-18. ^IRX 4.289999961853027.
-
-| Arm | Start | Equity | Net | Trades | Wins | Losses | Fees | Positions |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| rsi2_spy | $10,000.00 | $10,001.15 | +0.01% | 0 | 0 | 0 | $0.00 | {'SPY': 'cash'} |
-| rsi2_3etf | $10,000.00 | $10,001.15 | +0.01% | 0 | 0 | 0 | $0.00 | {'SPY': 'cash', 'QQQ': 'cash', 'IWM': 'cash'} |
-| spy_bh | $10,000.00 | $9,996.15 | -0.04% | 1 | 0 | 0 | $5.00 | {'SPY': 'long'} |
-
-Latest RSI(2) readings:
-
-- SPY close 727.3900146484375 RSI(2) 91.74 SMA200 735.8845495605469 SMA5 705.7360107421875 enter False exit True
-- QQQ close 677.9000244140625 RSI(2) 94.70 SMA200 687.1411004638671 SMA5 648.51201171875 enter False exit True
-- IWM close 266.80999755859375 RSI(2) 86.66 SMA200 280.09360130310057 SMA5 261.5520080566406 enter False exit True
-
-## Options
-
-One $100,000 paper book, `debit_rsi2`. The signal is Connors RSI(2) on the official SPY daily close: enter when RSI(2) is below 10 and the close is above the 200-day average, exit when the close is above the 5-day average. A post-close signal is queued and filled on the next run inside 9:45–15:45 America/New_York. The spread buys the SPY call nearest 0.50 delta and sells a higher-strike call nearest 0.30 delta, 20–45 DTE nearest 30. Fills pay the full quoted bid/ask plus $0.65 per contract per leg. Size is 5% of equity, or one contract if that debit is at most 10% of equity. Outside the window the job only marks, evaluates the close, and logs a preview.
-
-Last run 2026-12-19T17:58:44Z using the close of 2026-12-18. Equity $100,000.00 from $100,000.00 (+0.00%). Cash $100,000.00. Trades 0 (wins 0, losses 0). Fees $0.00.
-
-No open spread.
-
-Preview 2027-01-15 (27 DTE) 730.0/743.0 debit 6.420000000000001 at spot 727.3900146484375.
-
-Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`, `data/trend/backtest.json`, `data/trend/state.json`, `data/carry/result.json`, `data/predmarket/snapshots.jsonl`, `data/predmarket/rules.json`, `data/stocks/stocks_state.json`, `data/stocks/stocks_log.jsonl`, `data/stocks/stocks_equity.csv`, `data/options/options_state.json`, `data/options/options_log.jsonl`, `data/options/options_equity.csv`.
+Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`, `data/trend/backtest.json`, `data/trend/state.json`, `data/carry/result.json`, `data/predmarket/snapshots.jsonl`, `data/predmarket/rules.json`.
