@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-19T23:45:05Z UTC.
+Generated 2026-12-19T23:55:58Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-19T22:55:07, ended 2026-12-19T22:53:39. Seen mints 2534. Open holds 0.
+Last run started 2026-12-19T22:55:07, ended 2026-12-19T22:53:39. Seen mints 2537. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50550427888
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 551 | 214 | 337 | -3.93% | $61.56 | -38.44% | 0 |
+| A | 554 | 215 | 339 | -4.08% | $60.40 | -39.60% | 0 |
 | B | 63 | 32 | 31 | +27.73% | $139.16 | +39.16% | 0 |
 
 Recent exits:
 
+- 2026-12-19T23:51:05 GNOYD arm A net +24.87%
+- 2026-12-19T23:38:33 MEMEPLOYED arm A net -59.29%
+- 2026-12-19T23:31:26 ETCHY BALL arm A net -60.01%
 - 2026-12-19T22:53:19 OSTR arm A net +244.85%
 - 2026-12-19T22:43:22 ANTG arm B net +6.38%
 - 2026-12-19T22:41:59 SATL arm A net -42.41%
 - 2026-12-19T22:36:01 rovers arm A net -62.70%
 - 2026-12-19T22:16:00 COAL arm A net +17.09%
-- 2026-12-19T22:08:16 DECLAUDE arm A net +8.57%
-- 2026-12-19T21:53:06 goldcoin arm A net +6.61%
-- 2026-12-19T21:25:46 BASISSOL arm A net -2.21%
 
 ## Trend
 
