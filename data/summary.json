@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:02:47Z",
+  "generated_at": "2026-12-19T20:08:03Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T17:07:14",
     "last_run_ended": "2026-12-19T17:05:48",
-    "seen": 2500,
-    "open_trades": 1,
+    "seen": 2505,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 537,
+        "trades": 539,
         "wins": 207,
-        "losses": 330,
-        "mean_net_pct": -4.2269,
-        "equity_usd": 60.3497,
-        "net_pct": -39.6503,
+        "losses": 332,
+        "mean_net_pct": -4.3048,
+        "equity_usd": 59.7414,
+        "net_pct": -40.2586,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "catmas",
-        "logged_at": "2026-12-19T17:40:11",
-        "net": -0.8276,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 316
-      },
-      {
-        "symbol": "ape",
-        "logged_at": "2026-12-19T17:59:30",
-        "net": -0.1115,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
       {
         "symbol": "SixM",
         "logged_at": "2026-12-19T18:03:39",
@@ -209,6 +193,22 @@
         "logged_at": "2026-12-19T19:01:31",
         "net": 0.5113,
         "armB": true,
+        "late_exit": false,
+        "hold_s": 311
+      },
+      {
+        "symbol": "Quinn",
+        "logged_at": "2026-12-19T19:39:36",
+        "net": -0.053,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 314
+      },
+      {
+        "symbol": "RatX",
+        "logged_at": "2026-12-19T19:58:15",
+        "net": -0.4515,
+        "armB": false,
         "late_exit": false,
         "hold_s": 311
       }
