@@ -3311,3 +3311,11 @@ heartbeat open=1 seen=2526
 EXIT rovers net=-0.6270 hold_s=311
 ENTRY SATL age_s=304 armB=False
 ENTRY ANTG age_s=7 armB=True
+2026-12-19T22:38:53 checkpoint 0
+heartbeat open=2 seen=2528
+EXIT SATL net=-0.4241 hold_s=317
+EXIT ANTG net=0.0638 hold_s=317
+heartbeat open=0 seen=2528
+ENTRY OSTR age_s=58 armB=False
+heartbeat open=1 seen=2529
+EXIT OSTR net=2.4485 hold_s=308

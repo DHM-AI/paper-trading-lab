@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:38:51Z",
+  "generated_at": "2026-12-19T22:53:42Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -120,58 +120,34 @@
   },
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T17:07:14",
-    "last_run_ended": "2026-12-19T17:05:48",
-    "seen": 2528,
-    "open_trades": 2,
+    "last_run_ended": "2026-12-19T22:53:39",
+    "seen": 2529,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 548,
-        "wins": 212,
-        "losses": 336,
-        "mean_net_pct": -4.3288,
-        "equity_usd": 59.1109,
-        "net_pct": -40.8891,
+        "trades": 551,
+        "wins": 214,
+        "losses": 337,
+        "mean_net_pct": -3.9263,
+        "equity_usd": 61.5581,
+        "net_pct": -38.4419,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 62,
-        "wins": 31,
+        "trades": 63,
+        "wins": 32,
         "losses": 31,
-        "mean_net_pct": 28.0745,
-        "equity_usd": 138.9805,
-        "net_pct": 38.9805,
+        "mean_net_pct": 27.7302,
+        "equity_usd": 139.1578,
+        "net_pct": 39.1578,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "AppuBot",
-        "logged_at": "2026-12-19T20:42:46",
-        "net": -0.4224,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 302
-      },
-      {
-        "symbol": "X2",
-        "logged_at": "2026-12-19T20:45:32",
-        "net": 0.5136,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
-      {
-        "symbol": "Pincer1",
-        "logged_at": "2026-12-19T20:52:47",
-        "net": -0.4898,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
       {
         "symbol": "BASISSOL",
         "logged_at": "2026-12-19T21:25:46",
@@ -211,6 +187,30 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 311
+      },
+      {
+        "symbol": "SATL",
+        "logged_at": "2026-12-19T22:41:59",
+        "net": -0.4241,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 317
+      },
+      {
+        "symbol": "ANTG",
+        "logged_at": "2026-12-19T22:43:22",
+        "net": 0.0638,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 317
+      },
+      {
+        "symbol": "OSTR",
+        "logged_at": "2026-12-19T22:53:19",
+        "net": 2.4485,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 308
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50515043619"
