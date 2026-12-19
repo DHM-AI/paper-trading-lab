@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Restore or publish paper state on the orphan `data` branch.
 # Usage: sync_data_branch.sh restore
-#        sync_data_branch.sh commit corki|memecoin|trend|carry|predmarket|all
+#        sync_data_branch.sh commit corki|memecoin|trend|carry|predmarket|stocks|options|all
 set -euo pipefail
 
 ROOT=$(git rev-parse --show-toplevel)
@@ -95,7 +95,8 @@ prepare_worktree() {
 
 overlay() {
   local bot="$1"
-  mkdir -p "$WT/data/corki" "$WT/data/memecoin" "$WT/data/trend" "$WT/data/carry" "$WT/data/predmarket"
+  mkdir -p "$WT/data/corki" "$WT/data/memecoin" "$WT/data/trend" "$WT/data/carry" "$WT/data/predmarket" \
+    "$WT/data/stocks" "$WT/data/options"
   if [ "$bot" = "corki" ] || [ "$bot" = "all" ]; then
     if [ -f "$ROOT/bots/corki/data/paper.db" ]; then
       backup_sqlite "$ROOT/bots/corki/data/paper.db" "$WT/data/corki/paper.db"
@@ -128,6 +129,18 @@ overlay() {
     copy_file "$ROOT/bots/predmarket/data/state.json" "$WT/data/predmarket/state.json"
     copy_file "$ROOT/bots/predmarket/data/bot.log" "$WT/data/predmarket/bot.log"
   fi
+  if [ "$bot" = "stocks" ] || [ "$bot" = "all" ]; then
+    copy_file "$ROOT/bots/stocks/data/stocks_state.json" "$WT/data/stocks/stocks_state.json"
+    copy_file "$ROOT/bots/stocks/data/stocks_log.jsonl" "$WT/data/stocks/stocks_log.jsonl"
+    copy_file "$ROOT/bots/stocks/data/stocks_equity.csv" "$WT/data/stocks/stocks_equity.csv"
+    copy_file "$ROOT/bots/stocks/data/bot.log" "$WT/data/stocks/bot.log"
+  fi
+  if [ "$bot" = "options" ] || [ "$bot" = "all" ]; then
+    copy_file "$ROOT/bots/options/data/options_state.json" "$WT/data/options/options_state.json"
+    copy_file "$ROOT/bots/options/data/options_log.jsonl" "$WT/data/options/options_log.jsonl"
+    copy_file "$ROOT/bots/options/data/options_equity.csv" "$WT/data/options/options_equity.csv"
+    copy_file "$ROOT/bots/options/data/bot.log" "$WT/data/options/bot.log"
+  fi
 }
 
 write_summary() {
@@ -142,13 +155,16 @@ write_summary() {
     --carry-result "$WT/data/carry/result.json" \
     --pred-rules "$WT/data/predmarket/rules.json" \
     --pred-state "$WT/data/predmarket/state.json" \
+    --stocks-state "$WT/data/stocks/stocks_state.json" \
+    --options-state "$WT/data/options/options_state.json" \
     --out-dir "$WT/data" \
     --bot "$bot"
 }
 
 cmd_restore() {
   mkdir -p "$ROOT/bots/corki/data" "$ROOT/bots/memecoin_graduation/data" \
-    "$ROOT/bots/trend/data" "$ROOT/bots/carry/data" "$ROOT/bots/predmarket/data"
+    "$ROOT/bots/trend/data" "$ROOT/bots/carry/data" "$ROOT/bots/predmarket/data" \
+    "$ROOT/bots/stocks/data" "$ROOT/bots/options/data"
   if ! prepare_worktree; then
     echo "no data branch yet; starting from empty paper state"
     return 0
@@ -170,14 +186,22 @@ cmd_restore() {
   copy_file "$WT/data/predmarket/rules.json" "$ROOT/bots/predmarket/data/rules.json"
   copy_file "$WT/data/predmarket/state.json" "$ROOT/bots/predmarket/data/state.json"
   copy_file "$WT/data/predmarket/bot.log" "$ROOT/bots/predmarket/data/bot.log"
+  copy_file "$WT/data/stocks/stocks_state.json" "$ROOT/bots/stocks/data/stocks_state.json"
+  copy_file "$WT/data/stocks/stocks_log.jsonl" "$ROOT/bots/stocks/data/stocks_log.jsonl"
+  copy_file "$WT/data/stocks/stocks_equity.csv" "$ROOT/bots/stocks/data/stocks_equity.csv"
+  copy_file "$WT/data/stocks/bot.log" "$ROOT/bots/stocks/data/bot.log"
+  copy_file "$WT/data/options/options_state.json" "$ROOT/bots/options/data/options_state.json"
+  copy_file "$WT/data/options/options_log.jsonl" "$ROOT/bots/options/data/options_log.jsonl"
+  copy_file "$WT/data/options/options_equity.csv" "$ROOT/bots/options/data/options_equity.csv"
+  copy_file "$WT/data/options/bot.log" "$ROOT/bots/options/data/bot.log"
   echo "restored paper state from ${REMOTE}/data"
 }
 
 cmd_commit() {
   local bot="$1" attempt msg
   case "$bot" in
-    corki|memecoin|trend|carry|predmarket|all) ;;
-    *) echo "bot must be corki, memecoin, trend, carry, predmarket, or all" >&2; return 2 ;;
+    corki|memecoin|trend|carry|predmarket|stocks|options|all) ;;
+    *) echo "bot must be corki, memecoin, trend, carry, predmarket, stocks, options, or all" >&2; return 2 ;;
   esac
   if [ -n "${GITHUB_ACTIONS:-}" ]; then
     sleep $((RANDOM % 10))
@@ -210,5 +234,5 @@ cmd_commit() {
 case "$MODE" in
   restore) cmd_restore ;;
   commit) cmd_commit "$BOT" ;;
-  *) echo "Usage: $0 restore|commit [corki|memecoin|trend|carry|predmarket|all]" >&2; exit 2 ;;
+  *) echo "Usage: $0 restore|commit [corki|memecoin|trend|carry|predmarket|stocks|options|all]" >&2; exit 2 ;;
 esac

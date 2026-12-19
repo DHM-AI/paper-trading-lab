@@ -228,6 +228,69 @@ def carry_stats(path):
     return load_json(path)
 
 
+def stocks_stats(path):
+    state = load_json(path) or {}
+    arms = {}
+    for name, arm in (state.get("arms") or {}).items():
+        start = float(arm.get("start_usd") or 10000)
+        equity = arm.get("equity_usd")
+        arms[name] = {
+            "start_usd": start,
+            "equity_usd": equity,
+            "net_pct": arm.get("net_pct") if arm.get("net_pct") is not None else (
+                None if equity is None or not start else round((float(equity) / start - 1) * 100, 4)
+            ),
+            "trades": arm.get("trades"),
+            "wins": arm.get("wins"),
+            "losses": arm.get("losses"),
+            "fees_usd": arm.get("fees_usd"),
+            "positions": arm.get("positions"),
+        }
+    return {
+        "last_run_at": state.get("last_run_at"),
+        "last_bar_date": state.get("last_bar_date") or state.get("latest_bar"),
+        "irx_pct": state.get("irx_pct"),
+        "signals": state.get("signals"),
+        "arms": arms,
+        "paper_only": True,
+    }
+
+
+def options_stats(path):
+    state = load_json(path) or {}
+    start = float(state.get("start_usd") or 100000)
+    equity = state.get("equity_usd")
+    preview = state.get("preview") or {}
+    spread = preview.get("spread") or {}
+    return {
+        "last_run_at": state.get("last_run_at"),
+        "last_signal_bar": state.get("last_signal_bar"),
+        "start_usd": start,
+        "equity_usd": equity,
+        "cash": state.get("cash"),
+        "net_pct": state.get("net_pct") if state.get("net_pct") is not None else (
+            None if equity is None or not start else round((float(equity) / start - 1) * 100, 4)
+        ),
+        "trades": state.get("trades"),
+        "wins": state.get("wins"),
+        "losses": state.get("losses"),
+        "fees_usd": state.get("fees_usd"),
+        "realized_pnl_usd": state.get("realized_pnl_usd"),
+        "position": state.get("position"),
+        "pending": state.get("pending"),
+        "preview": {
+            "expiry": preview.get("expiry"),
+            "dte": preview.get("dte"),
+            "spot": preview.get("spot"),
+            "debit_per_share": spread.get("debit_per_share"),
+            "long_strike": (spread.get("long") or {}).get("strike"),
+            "short_strike": (spread.get("short") or {}).get("strike"),
+        } if preview else None,
+        "arm": state.get("arm") or "debit_rsi2",
+        "paper_only": True,
+    }
+
+
 def predmarket_stats(rules_path, state_path):
     rules = load_json(rules_path) or {}
     state = load_json(state_path) or {}
@@ -327,8 +390,10 @@ def markdown(summary):
     lines += trend_markdown(summary.get("trend") or {})
     lines += carry_markdown(summary.get("carry") or {})
     lines += predmarket_markdown(summary.get("predmarket") or {})
+    lines += stocks_markdown(summary.get("stocks") or {})
+    lines += options_markdown(summary.get("options") or {})
     lines += [
-        "Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`, `data/trend/backtest.json`, `data/trend/state.json`, `data/carry/result.json`, `data/predmarket/snapshots.jsonl`, `data/predmarket/rules.json`.",
+        "Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`, `data/trend/backtest.json`, `data/trend/state.json`, `data/carry/result.json`, `data/predmarket/snapshots.jsonl`, `data/predmarket/rules.json`, `data/stocks/stocks_state.json`, `data/stocks/stocks_log.jsonl`, `data/stocks/stocks_equity.csv`, `data/options/options_state.json`, `data/options/options_log.jsonl`, `data/options/options_equity.csv`.",
         "",
     ]
     return "\n".join(lines)
@@ -489,6 +554,107 @@ def predmarket_markdown(pred):
         lines.append("")
     return lines
 
+
+def stocks_markdown(stocks):
+    lines = [
+        "## Stocks",
+        "",
+        "Three $10,000 paper books on public Yahoo Finance daily bars. `rsi2_spy` buys SPY at the close when Wilder RSI(2) is below 10 and the close is above the 200-day average, and sells at the close when the close is above the 5-day average. `rsi2_3etf` runs the same rule on SPY, QQQ, and IWM, one third of equity per sleeve. `spy_bh` buys SPY once and holds. Indicators use split-adjusted Close. Marks use dividend-adjusted Adj Close. Each fill pays 5 bps. Idle cash earns the ^IRX T-bill yield. A completed daily bar is acted on once.",
+        "",
+    ]
+    arms = stocks.get("arms") or {}
+    if not arms:
+        lines.append("No stocks book on this branch yet.")
+        lines.append("")
+    else:
+        lines.append(
+            f"Last run {stocks.get('last_run_at') or 'n/a'} using the close of {stocks.get('last_bar_date') or 'n/a'}. "
+            f"^IRX {stocks.get('irx_pct') if stocks.get('irx_pct') is not None else 'n/a'}."
+        )
+        lines.append("")
+        lines.append("| Arm | Start | Equity | Net | Trades | Wins | Losses | Fees | Positions |")
+        lines.append("| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |")
+        for name in ("rsi2_spy", "rsi2_3etf", "spy_bh"):
+            arm = arms.get(name) or {}
+            lines.append("| " + " | ".join([
+                name,
+                usd(arm.get("start_usd")),
+                usd(arm.get("equity_usd")),
+                pct(arm.get("net_pct")),
+                str(arm.get("trades") if arm.get("trades") is not None else "n/a"),
+                str(arm.get("wins") if arm.get("wins") is not None else "n/a"),
+                str(arm.get("losses") if arm.get("losses") is not None else "n/a"),
+                usd(arm.get("fees_usd")),
+                cell(arm.get("positions") or ""),
+            ]) + " |")
+        lines.append("")
+        signals = stocks.get("signals") or {}
+        if signals:
+            lines.append("Latest RSI(2) readings:")
+            lines.append("")
+            for ticker, row in signals.items():
+                rsi = row.get("rsi2")
+                rsi_txt = "n/a" if rsi is None else f"{rsi:.2f}"
+                lines.append(
+                    f"- {ticker} close {row.get('close')} RSI(2) {rsi_txt} "
+                    f"SMA200 {row.get('sma200')} SMA5 {row.get('sma5')} "
+                    f"enter {row.get('enter')} exit {row.get('exit')}"
+                )
+            lines.append("")
+    if stocks.get("actions_run_url"):
+        lines.append(f"Latest Actions run: {stocks['actions_run_url']}")
+        lines.append("")
+    return lines
+
+
+def options_markdown(options):
+    lines = [
+        "## Options",
+        "",
+        "One $100,000 paper book, `debit_rsi2`. The signal is Connors RSI(2) on the official SPY daily close: enter when RSI(2) is below 10 and the close is above the 200-day average, exit when the close is above the 5-day average. A post-close signal is queued and filled on the next run inside 9:45–15:45 America/New_York. The spread buys the SPY call nearest 0.50 delta and sells a higher-strike call nearest 0.30 delta, 20–45 DTE nearest 30. Fills pay the full quoted bid/ask plus $0.65 per contract per leg. Size is 5% of equity, or one contract if that debit is at most 10% of equity. Outside the window the job only marks, evaluates the close, and logs a preview.",
+        "",
+    ]
+    if not options or (options.get("equity_usd") is None and not options.get("last_run_at")):
+        lines.append("No options book on this branch yet.")
+        lines.append("")
+    else:
+        lines.append(
+            f"Last run {options.get('last_run_at') or 'n/a'} using the close of {options.get('last_signal_bar') or 'n/a'}. "
+            f"Equity {usd(options.get('equity_usd'))} from {usd(options.get('start_usd'))} ({pct(options.get('net_pct'))}). "
+            f"Cash {usd(options.get('cash'))}. Trades {options.get('trades') if options.get('trades') is not None else 'n/a'} "
+            f"(wins {options.get('wins') if options.get('wins') is not None else 'n/a'}, "
+            f"losses {options.get('losses') if options.get('losses') is not None else 'n/a'}). "
+            f"Fees {usd(options.get('fees_usd'))}."
+        )
+        lines.append("")
+        pos = options.get("position")
+        if pos:
+            lines.append(
+                f"Open spread {pos.get('contracts')} x {pos.get('expiry')} "
+                f"{pos.get('long_strike')}/{pos.get('short_strike')} debit {pos.get('entry_debit')}."
+            )
+            lines.append("")
+        else:
+            lines.append("No open spread.")
+            lines.append("")
+        pending = options.get("pending")
+        if pending:
+            lines.append(f"Pending {pending.get('action')} from the close of {pending.get('bar_date')}.")
+            lines.append("")
+        preview = options.get("preview") or {}
+        if preview.get("long_strike") is not None:
+            lines.append(
+                f"Preview {preview.get('expiry')} ({preview.get('dte')} DTE) "
+                f"{preview.get('long_strike')}/{preview.get('short_strike')} "
+                f"debit {preview.get('debit_per_share')} at spot {preview.get('spot')}."
+            )
+            lines.append("")
+    if options.get("actions_run_url"):
+        lines.append(f"Latest Actions run: {options['actions_run_url']}")
+        lines.append("")
+    return lines
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--corki-db", required=True)
@@ -500,8 +666,10 @@ def main():
     ap.add_argument("--carry-result", default="")
     ap.add_argument("--pred-rules", default="")
     ap.add_argument("--pred-state", default="")
+    ap.add_argument("--stocks-state", default="")
+    ap.add_argument("--options-state", default="")
     ap.add_argument("--out-dir", required=True)
-    ap.add_argument("--bot", choices=["corki", "memecoin", "trend", "carry", "predmarket", "all"], default="all")
+    ap.add_argument("--bot", choices=["corki", "memecoin", "trend", "carry", "predmarket", "stocks", "options", "all"], default="all")
     args = ap.parse_args()
     os.makedirs(args.out_dir, exist_ok=True)
     old = load_json(os.path.join(args.out_dir, "summary.json")) or {}
@@ -510,12 +678,22 @@ def main():
     trend = trend_stats(args.trend_backtest, args.trend_state)
     carry = carry_stats(args.carry_result) or {}
     pred = predmarket_stats(args.pred_rules, args.pred_state)
+    stocks = stocks_stats(args.stocks_state)
+    options = options_stats(args.options_state)
+    # A stocks or options job rewrites the summary from its own files. Keep the
+    # other new books from the previous summary when this run did not load them.
+    if args.bot not in ("stocks", "all") and not (stocks.get("arms") or {}):
+        stocks = old.get("stocks") or stocks
+    if args.bot not in ("options", "all") and options.get("equity_usd") is None and not options.get("last_run_at"):
+        options = old.get("options") or options
     sections = {
         "corki": corki,
         "memecoin_graduation": meme,
         "trend": trend,
         "carry": carry,
         "predmarket": pred,
+        "stocks": stocks,
+        "options": options,
     }
     fresh = run_url()
     names = {
@@ -524,6 +702,8 @@ def main():
         "trend": "trend",
         "carry": "carry",
         "predmarket": "predmarket",
+        "stocks": "stocks",
+        "options": "options",
     }
     for key, name in names.items():
         previous = (old.get(key) or {}).get("actions_run_url")
