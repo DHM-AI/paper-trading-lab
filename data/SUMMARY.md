@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-19T05:18:53Z UTC.
+Generated 2026-12-19T05:20:05Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-18T23:47:54, ended 2026-12-18T23:47:00. Seen mints 2402. Open holds 0.
+Last run started 2026-12-18T23:47:54, ended 2026-12-18T23:47:00. Seen mints 2406. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50413014633
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 497 | 188 | 309 | -5.21% | $56.73 | -43.27% | 0 |
+| A | 499 | 188 | 311 | -5.32% | $55.99 | -44.01% | 0 |
 | B | 57 | 27 | 30 | +27.46% | $134.22 | +34.22% | 0 |
 
 Recent exits:
 
+- 2026-12-19T05:17:54 GOFUNDME arm A net -64.52%
+- 2026-12-19T05:08:56 Jesus arm A net -0.27%
 - 2026-12-19T04:22:57 GRINCH arm A net -7.85%
 - 2026-12-19T03:44:37 SantaHat arm A net -47.69%
 - 2026-12-19T03:22:32 Santa arm A net -30.86%
 - 2026-12-19T03:14:26 POPCAT arm B net -13.96%
 - 2026-12-19T03:07:52 OATMEAL arm A net -28.63%
 - 2026-12-19T02:50:14 SCHLONG arm A net -28.01%
-- 2026-12-19T02:44:35 SANTA arm B net +68.69%
-- 2026-12-19T02:43:33 Stonkuals arm A net -6.53%
 
 ## Trend
 
