@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-19T02:12:56Z UTC.
+Generated 2026-12-19T02:16:54Z UTC.
 
 ## Corki
 
@@ -10,14 +10,14 @@ Two books share one SQLite file. Equity is cash plus the last marked value of op
 
 Combined equity $36.85 from $80.00 (-53.94%). Closed 112 (wins 6, losses 106), open 1. Realized PnL $-43.49. Fees $5.16.
 
-Last run started 2026-12-18T20:26:29Z, ended n/a.
+Last run started 2026-12-18T20:26:29Z, ended 2026-12-19T02:16:50Z.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50381468803
 
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | dec12 | $40.00 | $1.30 | -96.76% | 93 | 4 | 89 | 0 |
-| nov5 | $40.00 | $35.55 | -11.12% | 19 | 2 | 17 | 1 |
+| nov5 | $40.00 | $35.55 | -11.11% | 19 | 2 | 17 | 1 |
 
 Open paper positions:
 
