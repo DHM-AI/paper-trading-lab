@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T13:22:02Z",
+  "generated_at": "2026-12-19T13:24:22Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 36.6688,
-    "net_pct": -54.164,
+    "equity_usd": 36.6184,
+    "net_pct": -54.227,
     "closed_trades": 115,
     "wins": 6,
     "losses": 109,
-    "open_trades": 1,
+    "open_trades": 2,
     "realized_pnl_usd": -43.9358,
     "fees_usd": 5.3087,
     "last_run_started": "2026-12-19T08:10:12Z",
@@ -25,20 +25,20 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-19T12:52:51Z"
+        "equity_ts": "2026-12-19T13:24:16Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 35.3714,
-        "net_pct": -11.5715,
+        "equity_usd": 35.321,
+        "net_pct": -11.6975,
         "closed_trades": 22,
         "wins": 2,
         "losses": 20,
-        "open_trades": 1,
+        "open_trades": 2,
         "realized_pnl_usd": -5.2332,
         "fees_usd": 1.0058,
-        "equity_ts": "2026-12-19T12:52:51Z"
+        "equity_ts": "2026-12-19T13:24:16Z"
       }
     },
     "open_positions": [
@@ -48,6 +48,13 @@
         "mint": "d5uta73dmjDdqSkjXKtToxDhXNA1Vnvs5N1uyyZpump",
         "entry_ts": "2026-12-18T16:02:27Z",
         "size_usd": 1.4359688900023746
+      },
+      {
+        "book": "nov5",
+        "name": "RATTLE / SOL",
+        "mint": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
+        "entry_ts": "2026-12-19T13:21:49Z",
+        "size_usd": 1.332321381586941
       }
     ],
     "recent_closes": [
