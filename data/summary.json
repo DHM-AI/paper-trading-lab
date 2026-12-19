@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:01:11Z",
+  "generated_at": "2026-12-19T09:05:42Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,49 +121,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T05:34:15",
     "last_run_ended": "2026-12-19T05:33:12",
-    "seen": 2429,
-    "open_trades": 1,
+    "seen": 2434,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 507,
-        "wins": 193,
-        "losses": 314,
-        "mean_net_pct": -5.1321,
-        "equity_usd": 56.5496,
-        "net_pct": -43.4504,
+        "trades": 509,
+        "wins": 194,
+        "losses": 315,
+        "mean_net_pct": -5.0131,
+        "equity_usd": 57.1181,
+        "net_pct": -42.8819,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 58,
-        "wins": 28,
+        "trades": 59,
+        "wins": 29,
         "losses": 30,
-        "mean_net_pct": 28.1936,
-        "equity_usd": 136.0994,
-        "net_pct": 36.0994,
+        "mean_net_pct": 28.6015,
+        "equity_usd": 137.5219,
+        "net_pct": 37.5219,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "ABCDEFGHIJ",
-        "logged_at": "2026-12-19T05:40:52",
-        "net": -0.6251,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 307
-      },
-      {
-        "symbol": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
-        "logged_at": "2026-12-19T05:42:35",
-        "net": 0.6037,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 307
-      },
       {
         "symbol": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
         "logged_at": "2026-12-19T05:59:37",
@@ -211,6 +195,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 306
+      },
+      {
+        "symbol": "coal",
+        "logged_at": "2026-12-19T08:38:42",
+        "net": -0.0198,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "XQC",
+        "logged_at": "2026-12-19T09:00:33",
+        "net": 0.5226,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 307
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50449477955"
