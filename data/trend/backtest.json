@@ -10,8 +10,8 @@
   "start_usd": 100.0,
   "sleeve_usd": 33.333333,
   "start": "2022-01-01",
-  "end": "2026-12-18",
-  "priced_through": "2026-12-17",
+  "end": "2026-12-19",
+  "priced_through": "2026-12-18",
   "marked_to_market": true,
   "exit_fee_charged_only_when_sold": true,
   "rules": {
@@ -20,13 +20,13 @@
   },
   "arms": {
     "A": {
-      "cagr": 0.139364,
-      "cagr_pct": 13.9364,
+      "cagr": 0.139282,
+      "cagr_pct": 13.9282,
       "max_drawdown": -0.410088,
       "max_drawdown_pct": -41.0088,
       "end_equity_usd": 191.0299,
       "start_equity_usd": 100.0,
-      "days": 1812,
+      "days": 1813,
       "trades": 108,
       "fees_usd": 37.7299,
       "positions": {
@@ -35,13 +35,13 @@
         "SOL": "cash"
       },
       "buy_and_hold": {
-        "cagr": -0.110404,
-        "cagr_pct": -11.0404,
+        "cagr": -0.104966,
+        "cagr_pct": -10.4966,
         "max_drawdown": -0.771397,
         "max_drawdown_pct": -77.1397,
         "trades": 3,
         "fees_usd": 0.6,
-        "end_equity_usd": 55.9688,
+        "end_equity_usd": 57.6693,
         "positions": {
           "BTC": "long",
           "ETH": "long",
@@ -50,13 +50,13 @@
       }
     },
     "B": {
-      "cagr": 0.207561,
-      "cagr_pct": 20.7561,
+      "cagr": 0.207435,
+      "cagr_pct": 20.7435,
       "max_drawdown": -0.453083,
       "max_drawdown_pct": -45.3083,
       "end_equity_usd": 254.8878,
       "start_equity_usd": 100.0,
-      "days": 1812,
+      "days": 1813,
       "trades": 166,
       "fees_usd": 60.6152,
       "positions": {
@@ -65,13 +65,13 @@
         "SOL": "cash"
       },
       "buy_and_hold": {
-        "cagr": -0.110404,
-        "cagr_pct": -11.0404,
+        "cagr": -0.104966,
+        "cagr_pct": -10.4966,
         "max_drawdown": -0.771397,
         "max_drawdown_pct": -77.1397,
         "trades": 3,
         "fees_usd": 0.6,
-        "end_equity_usd": 55.9688,
+        "end_equity_usd": 57.6693,
         "positions": {
           "BTC": "long",
           "ETH": "long",
@@ -81,9 +81,9 @@
     }
   },
   "last_prices": {
-    "BTC": 44770.85,
-    "ETH": 1435.58,
-    "SOL": 56.03
+    "BTC": 45696.65,
+    "ETH": 1514.88,
+    "SOL": 57.68
   },
-  "generated_at": "2026-12-18T01:31:06Z"
+  "generated_at": "2026-12-19T00:34:50Z"
 }
