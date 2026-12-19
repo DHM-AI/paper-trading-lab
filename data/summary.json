@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19T20:38:15Z",
+  "generated_at": "2026-12-19T20:57:51Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 36.5251,
-    "net_pct": -54.3436,
-    "closed_trades": 117,
+    "equity_usd": 36.3651,
+    "net_pct": -54.5436,
+    "closed_trades": 118,
     "wins": 6,
-    "losses": 111,
+    "losses": 112,
     "open_trades": 1,
-    "realized_pnl_usd": -44.2483,
-    "fees_usd": 5.4058,
+    "realized_pnl_usd": -44.4249,
+    "fees_usd": 5.4543,
     "last_run_started": "2026-12-19T19:55:07Z",
     "last_run_ended": null,
     "books": {
@@ -25,20 +25,20 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-19T20:26:15Z"
+        "equity_ts": "2026-12-19T20:57:48Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 35.2277,
-        "net_pct": -11.9308,
-        "closed_trades": 24,
+        "equity_usd": 35.0677,
+        "net_pct": -12.3307,
+        "closed_trades": 25,
         "wins": 2,
-        "losses": 22,
+        "losses": 23,
         "open_trades": 1,
-        "realized_pnl_usd": -5.5457,
-        "fees_usd": 1.1029,
-        "equity_ts": "2026-12-19T20:26:15Z"
+        "realized_pnl_usd": -5.7223,
+        "fees_usd": 1.1514,
+        "equity_ts": "2026-12-19T20:57:48Z"
       }
     },
     "open_positions": [
@@ -51,6 +51,14 @@
       }
     ],
     "recent_closes": [
+      {
+        "book": "nov5",
+        "name": "PUMPTRACK / SOL",
+        "exit_ts": "2026-12-19T20:43:11Z",
+        "pnl_usd": -0.17657310227182424,
+        "pnl_pct": -13.378554448001163,
+        "exit_reason": "stop -6% hit (-11.5%)"
+      },
       {
         "book": "nov5",
         "name": "BAWK / SOL",
@@ -106,14 +114,6 @@
         "pnl_usd": -0.4396873762303046,
         "pnl_pct": -31.916446340555083,
         "exit_reason": "stop -6% hit (-30.3%)"
-      },
-      {
-        "book": "nov5",
-        "name": "ABTC / SOL",
-        "exit_ts": "2026-12-18T15:03:44Z",
-        "pnl_usd": -0.11708970631465607,
-        "pnl_pct": -8.12754693321216,
-        "exit_reason": "stop -6% hit (-6.6%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50532432485"
@@ -14413,5 +14413,107 @@
     "fee_note": "Rate and exponent come from each Polymarket market's feeSchedule. BTC 15-minute markets were rate 0.05 on 2026-12-16 (1.25c per share at 50c). Other crypto up/down markets were rate 0.01. An older crypto schedule used rate 0.07, which is 1.75c per share at 50c. Kalshi quotes are logged and not scored.",
     "kalshi_errors": [],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50487009224"
+  },
+  "stocks": {
+    "last_run_at": "2026-12-19T17:58:22Z",
+    "last_bar_date": "2026-12-18",
+    "irx_pct": 4.289999961853027,
+    "signals": {
+      "SPY": {
+        "close": 727.3900146484375,
+        "adj_close": 727.3900146484375,
+        "rsi2": 91.7386388351039,
+        "sma200": 735.8845495605469,
+        "sma5": 705.7360107421875,
+        "enter": false,
+        "exit": true
+      },
+      "QQQ": {
+        "close": 677.9000244140625,
+        "adj_close": 677.9000244140625,
+        "rsi2": 94.70073809707081,
+        "sma200": 687.1411004638671,
+        "sma5": 648.51201171875,
+        "enter": false,
+        "exit": true
+      },
+      "IWM": {
+        "close": 266.80999755859375,
+        "adj_close": 266.80999755859375,
+        "rsi2": 86.66370688530486,
+        "sma200": 280.09360130310057,
+        "sma5": 261.5520080566406,
+        "enter": false,
+        "exit": true
+      }
+    },
+    "arms": {
+      "rsi2_spy": {
+        "start_usd": 10000.0,
+        "equity_usd": 10001.1509,
+        "net_pct": 0.0115,
+        "trades": 0,
+        "wins": 0,
+        "losses": 0,
+        "fees_usd": 0.0,
+        "positions": {
+          "SPY": "cash"
+        }
+      },
+      "rsi2_3etf": {
+        "start_usd": 10000.0,
+        "equity_usd": 10001.1509,
+        "net_pct": 0.0115,
+        "trades": 0,
+        "wins": 0,
+        "losses": 0,
+        "fees_usd": 0.0,
+        "positions": {
+          "SPY": "cash",
+          "QQQ": "cash",
+          "IWM": "cash"
+        }
+      },
+      "spy_bh": {
+        "start_usd": 10000.0,
+        "equity_usd": 9996.1503,
+        "net_pct": -0.0385,
+        "trades": 1,
+        "wins": 0,
+        "losses": 0,
+        "fees_usd": 5.0006,
+        "positions": {
+          "SPY": "long"
+        }
+      }
+    },
+    "paper_only": true,
+    "actions_run_url": null
+  },
+  "options": {
+    "last_run_at": "2026-12-19T17:58:44Z",
+    "last_signal_bar": "2026-12-18",
+    "start_usd": 100000.0,
+    "equity_usd": 100000.0,
+    "cash": 100000.0,
+    "net_pct": 0.0,
+    "trades": 0,
+    "wins": 0,
+    "losses": 0,
+    "fees_usd": 0.0,
+    "realized_pnl_usd": 0.0,
+    "position": null,
+    "pending": null,
+    "preview": {
+      "expiry": "2027-01-15",
+      "dte": 27,
+      "spot": 727.3900146484375,
+      "debit_per_share": 6.420000000000001,
+      "long_strike": 730.0,
+      "short_strike": 743.0
+    },
+    "arm": "debit_rsi2",
+    "paper_only": true,
+    "actions_run_url": null
   }
 }
