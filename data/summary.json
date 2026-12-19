@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19T11:06:59Z",
+  "generated_at": "2026-12-19T11:18:27Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 36.7676,
-    "net_pct": -54.0405,
-    "closed_trades": 114,
+    "equity_usd": 36.6208,
+    "net_pct": -54.224,
+    "closed_trades": 115,
     "wins": 6,
-    "losses": 108,
+    "losses": 109,
     "open_trades": 1,
-    "realized_pnl_usd": -43.7798,
-    "fees_usd": 5.2601,
+    "realized_pnl_usd": -43.9358,
+    "fees_usd": 5.3087,
     "last_run_started": "2026-12-19T08:10:12Z",
     "last_run_ended": null,
     "books": {
@@ -25,20 +25,20 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-19T10:47:04Z"
+        "equity_ts": "2026-12-19T11:18:22Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 35.4702,
-        "net_pct": -11.3245,
-        "closed_trades": 21,
+        "equity_usd": 35.3234,
+        "net_pct": -11.6915,
+        "closed_trades": 22,
         "wins": 2,
-        "losses": 19,
+        "losses": 20,
         "open_trades": 1,
-        "realized_pnl_usd": -5.0772,
-        "fees_usd": 0.9572,
-        "equity_ts": "2026-12-19T10:47:04Z"
+        "realized_pnl_usd": -5.2332,
+        "fees_usd": 1.0058,
+        "equity_ts": "2026-12-19T11:18:22Z"
       }
     },
     "open_positions": [
@@ -51,6 +51,14 @@
       }
     ],
     "recent_closes": [
+      {
+        "book": "nov5",
+        "name": "SANTAMUS / SOL",
+        "exit_ts": "2026-12-19T11:06:18Z",
+        "pnl_usd": -0.15605559959759507,
+        "pnl_pct": -11.658437368842364,
+        "exit_reason": "stop -6% hit (-9.8%)"
+      },
       {
         "book": "nov5",
         "name": "CLAV / SOL",
@@ -106,14 +114,6 @@
         "pnl_usd": -1.573176510052125,
         "pnl_pct": -102.8610854153134,
         "exit_reason": "stop -6% hit (-101.4%)"
-      },
-      {
-        "book": "nov5",
-        "name": "BROKBTC / SOL",
-        "exit_ts": "2026-12-16T23:10:53Z",
-        "pnl_usd": -0.1308937197493627,
-        "pnl_pct": -9.014520656278572,
-        "exit_reason": "stop -6% hit (-7.5%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50463577124"
