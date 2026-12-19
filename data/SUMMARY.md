@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-19T13:52:29Z UTC.
+Generated 2026-12-19T13:56:24Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $36.62 from $80.00 (-54.23%). Closed 115 (wins 6, losses 109), open 2. Realized PnL $-43.94. Fees $5.31.
+Combined equity $36.52 from $80.00 (-54.36%). Closed 116 (wins 6, losses 110), open 1. Realized PnL $-44.12. Fees $5.36.
 
 Last run started 2026-12-19T08:10:12Z, ended n/a.
 
@@ -17,15 +17,15 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/504
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | dec12 | $40.00 | $1.30 | -96.76% | 93 | 4 | 89 | 0 |
-| nov5 | $40.00 | $35.32 | -11.70% | 22 | 2 | 20 | 2 |
+| nov5 | $40.00 | $35.22 | -11.96% | 23 | 2 | 21 | 1 |
 
 Open paper positions:
 
 - 2026-12-18T16:02:27Z nov5 USFF / SOL size $1.44
-- 2026-12-19T13:21:49Z nov5 RATTLE / SOL size $1.33
 
 Recent closes:
 
+- 2026-12-19T13:43:27Z nov5 RATTLE / SOL pnl $-0.18 (-13.64%) stop -6% hit (-11.8%)
 - 2026-12-19T11:06:18Z nov5 SANTAMUS / SOL pnl $-0.16 (-11.66%) stop -6% hit (-9.8%)
 - 2026-12-19T10:25:28Z nov5 CLAV / SOL pnl $-0.12 (-8.59%) stop -6% hit (-6.8%)
 - 2026-12-19T03:01:31Z nov5 tip / SOL pnl $-0.17 (-12.57%) stop -6% hit (-10.8%)
@@ -33,7 +33,6 @@ Recent closes:
 - 2026-12-18T16:13:18Z nov5 CHADMAS / SOL pnl $-0.44 (-31.92%) stop -6% hit (-30.3%)
 - 2026-12-18T15:03:44Z nov5 ABTC / SOL pnl $-0.12 (-8.13%) stop -6% hit (-6.6%)
 - 2026-12-18T14:44:29Z nov5 pixel / SOL pnl $-0.13 (-9.12%) stop -6% hit (-7.6%)
-- 2026-12-17T00:55:53Z nov5 ULTIMA / SOL pnl $-1.57 (-102.86%) stop -6% hit (-101.4%)
 
 ## Memecoin graduation
 
