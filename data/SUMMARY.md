@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-19T06:26:13Z UTC.
+Generated 2026-12-19T06:28:03Z UTC.
 
 ## Corki
 
@@ -17,7 +17,7 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/504
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | dec12 | $40.00 | $1.30 | -96.76% | 93 | 4 | 89 | 0 |
-| nov5 | $40.00 | $35.48 | -11.29% | 20 | 2 | 18 | 1 |
+| nov5 | $40.00 | $35.49 | -11.28% | 20 | 2 | 18 | 1 |
 
 Open paper positions:
 
