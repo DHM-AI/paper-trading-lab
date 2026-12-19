@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:21:08Z",
+  "generated_at": "2026-12-19T12:21:23Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T11:20:29",
     "last_run_ended": "2026-12-19T11:19:17",
-    "seen": 2446,
-    "open_trades": 1,
+    "seen": 2447,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 514,
-        "wins": 197,
-        "losses": 317,
-        "mean_net_pct": -4.6352,
-        "equity_usd": 59.0688,
-        "net_pct": -40.9312,
+        "trades": 516,
+        "wins": 198,
+        "losses": 318,
+        "mean_net_pct": -4.542,
+        "equity_usd": 59.5219,
+        "net_pct": -40.4781,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Q48",
-        "logged_at": "2026-12-19T07:53:05",
-        "net": 0.1791,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
-      {
-        "symbol": "coal",
-        "logged_at": "2026-12-19T08:38:42",
-        "net": -0.0198,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
       {
         "symbol": "XQC",
         "logged_at": "2026-12-19T09:00:33",
@@ -211,6 +195,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 307
+      },
+      {
+        "symbol": "SOICHI",
+        "logged_at": "2026-12-19T11:55:08",
+        "net": -0.322,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 319
+      },
+      {
+        "symbol": "INUTILITY",
+        "logged_at": "2026-12-19T12:03:43",
+        "net": 0.7101,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50480995753"

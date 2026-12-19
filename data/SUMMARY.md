@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-19T12:21:08Z UTC.
+Generated 2026-12-19T12:21:23Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-19T11:20:29, ended 2026-12-19T11:19:17. Seen mints 2446. Open holds 1.
+Last run started 2026-12-19T11:20:29, ended 2026-12-19T11:19:17. Seen mints 2447. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50480995753
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 514 | 197 | 317 | -4.64% | $59.07 | -40.93% | 0 |
+| A | 516 | 198 | 318 | -4.54% | $59.52 | -40.48% | 0 |
 | B | 59 | 29 | 30 | +28.60% | $137.52 | +37.52% | 0 |
 
 Recent exits:
 
+- 2026-12-19T12:03:43 INUTILITY arm A net +71.01%
+- 2026-12-19T11:55:08 SOICHI arm A net -32.20%
 - 2026-12-19T10:46:51 WHOSRIGHT arm A net +30.37%
 - 2026-12-19T10:16:27 FINNBAGS arm A net -5.89%
 - 2026-12-19T09:49:06 SPEED arm A net +84.18%
 - 2026-12-19T09:13:13 ADINROSS arm A net -8.45%
 - 2026-12-19T09:12:11 Collective arm A net +68.98%
 - 2026-12-19T09:00:33 XQC arm B net +52.26%
-- 2026-12-19T08:38:42 coal arm A net -1.98%
-- 2026-12-19T07:53:05 Q48 arm A net +17.91%
 
 ## Trend
 
