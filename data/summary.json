@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:32:09Z",
+  "generated_at": "2026-12-19T09:36:07Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T05:34:15",
     "last_run_ended": "2026-12-19T05:33:12",
-    "seen": 2434,
+    "seen": 2437,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 509,
-        "wins": 194,
-        "losses": 315,
-        "mean_net_pct": -5.0131,
-        "equity_usd": 57.1181,
-        "net_pct": -42.8819,
+        "trades": 511,
+        "wins": 195,
+        "losses": 316,
+        "mean_net_pct": -4.875,
+        "equity_usd": 57.8082,
+        "net_pct": -42.1918,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
-        "logged_at": "2026-12-19T05:59:37",
-        "net": 0.3574,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
-      {
-        "symbol": "kling4.5",
-        "logged_at": "2026-12-19T06:00:39",
-        "net": 0.1572,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 307
-      },
       {
         "symbol": "CATEMAS",
         "logged_at": "2026-12-19T06:27:42",
@@ -211,6 +195,22 @@
         "armB": true,
         "late_exit": false,
         "hold_s": 307
+      },
+      {
+        "symbol": "Collective",
+        "logged_at": "2026-12-19T09:12:11",
+        "net": 0.6898,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 307
+      },
+      {
+        "symbol": "ADINROSS",
+        "logged_at": "2026-12-19T09:13:13",
+        "net": -0.0845,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 306
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50449477955"
