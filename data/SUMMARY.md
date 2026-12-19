@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-19T00:39:48Z UTC.
+Generated 2026-12-19T00:48:26Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-18T23:47:54, ended 2026-12-18T23:47:00. Seen mints 2351. Open holds 1.
+Last run started 2026-12-18T23:47:54, ended 2026-12-18T23:47:00. Seen mints 2356. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50413014633
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 476 | 183 | 293 | -4.50% | $62.10 | -37.90% | 0 |
+| A | 479 | 183 | 296 | -4.93% | $59.43 | -40.57% | 0 |
 | B | 53 | 25 | 28 | +28.64% | $133.00 | +33.00% | 0 |
 
 Recent exits:
 
+- 2026-12-19T00:44:56 Shonen arm A net -37.51%
+- 2026-12-19T00:37:40 BISCUIT arm A net -85.43%
+- 2026-12-19T00:18:56 T100 arm A net -95.25%
 - 2026-12-18T23:40:36 1B arm A net +22.39%
 - 2026-12-18T23:37:14 Polly arm A net +106.33%
 - 2026-12-18T23:33:57 e/meme arm A net -9.33%
 - 2026-12-18T23:17:46 e/opt arm A net -100.00%
 - 2026-12-18T23:17:46 KING arm A net -57.68%
-- 2026-12-18T23:05:35 FROG arm A net +128.45%
-- 2026-12-18T22:58:04 DecemBEAR arm A net -89.01%
-- 2026-12-18T22:47:50 VECTORX arm A net -40.72%
 
 ## Trend
 
