@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-19T16:50:56Z UTC.
+Generated 2026-12-19T16:54:47Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-19T11:20:29, ended 2026-12-19T11:19:17. Seen mints 2482. Open holds 0.
+Last run started 2026-12-19T11:20:29, ended 2026-12-19T11:19:17. Seen mints 2487. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50480995753
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 527 | 202 | 325 | -4.45% | $59.50 | -40.50% | 0 |
+| A | 529 | 203 | 326 | -4.40% | $59.68 | -40.32% | 0 |
 | B | 61 | 30 | 31 | +27.70% | $137.57 | +37.57% | 0 |
 
 Recent exits:
 
+- 2026-12-19T16:46:43 SQUATTERCOIN arm A net +21.16%
+- 2026-12-19T16:36:04 FIX6900 arm A net -5.84%
 - 2026-12-19T16:09:51 ANY arm B net +25.43%
 - 2026-12-19T15:25:06 NR arm A net +8.46%
 - 2026-12-19T14:48:45 Banthropic arm A net -12.69%
 - 2026-12-19T14:36:22 PQAI arm A net -8.79%
 - 2026-12-19T14:30:52 BOB arm B net -23.43%
 - 2026-12-19T14:17:37 PQAI arm A net +50.14%
-- 2026-12-19T14:07:18 COMPUTE arm A net -13.23%
-- 2026-12-19T13:37:11 SHRINK arm A net +31.60%
 
 ## Trend
 
