@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-19T06:28:03Z UTC.
+Generated 2026-12-19T06:34:38Z UTC.
 
 ## Corki
 
@@ -38,17 +38,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-19T05:34:15, ended 2026-12-19T05:33:12. Seen mints 2413. Open holds 0.
+Last run started 2026-12-19T05:34:15, ended 2026-12-19T05:33:12. Seen mints 2416. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50449477955
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 503 | 191 | 312 | -5.18% | $56.54 | -43.46% | 0 |
+| A | 504 | 191 | 313 | -5.31% | $55.72 | -44.28% | 0 |
 | B | 57 | 27 | 30 | +27.46% | $134.22 | +34.22% | 0 |
 
 Recent exits:
 
+- 2026-12-19T06:27:42 CATEMAS arm A net -72.03%
 - 2026-12-19T06:00:39 kling4.5 arm A net +15.72%
 - 2026-12-19T05:59:37 ABCDEFGHIJKLMNOPQRSTUVWXYZ arm A net +35.74%
 - 2026-12-19T05:42:35 ABCDEFGHIJKLMNOPQRSTUVWXYZ arm A net +60.37%
@@ -56,7 +57,6 @@ Recent exits:
 - 2026-12-19T05:17:54 GOFUNDME arm A net -64.52%
 - 2026-12-19T05:08:56 Jesus arm A net -0.27%
 - 2026-12-19T04:22:57 GRINCH arm A net -7.85%
-- 2026-12-19T03:44:37 SantaHat arm A net -47.69%
 
 ## Trend
 
