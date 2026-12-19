@@ -2974,3 +2974,17 @@ heartbeat open=0 seen=2407
 2026-12-19T05:33:22 checkpoint 0
 run complete
 PAPER graduation run 345.0 min; resumed_open=0 seen=2407
+2026-12-19T05:34:23 checkpoint 0
+ENTRY ABCDEFGHIJ age_s=69 armB=False
+ENTRY ABCDEFGHIJKLMNOPQRSTUVWXYZ age_s=162 armB=False
+heartbeat open=2 seen=2409
+EXIT ABCDEFGHIJ net=-0.6251 hold_s=307
+EXIT ABCDEFGHIJKLMNOPQRSTUVWXYZ net=0.6037 hold_s=307
+heartbeat open=0 seen=2411
+heartbeat open=0 seen=2411
+ENTRY ABCDEFGHIJKLMNOPQRSTUVWXYZ age_s=86 armB=False
+heartbeat open=1 seen=2412
+ENTRY kling4.5 age_s=12 armB=False
+EXIT ABCDEFGHIJKLMNOPQRSTUVWXYZ net=0.3574 hold_s=306
+heartbeat open=1 seen=2413
+EXIT kling4.5 net=0.1572 hold_s=307

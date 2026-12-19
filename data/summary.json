@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:56:46Z",
+  "generated_at": "2026-12-19T06:04:30Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T05:34:15",
     "last_run_ended": "2026-12-19T05:33:12",
-    "seen": 2407,
+    "seen": 2413,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 499,
-        "wins": 188,
-        "losses": 311,
-        "mean_net_pct": -5.3171,
-        "equity_usd": 55.9944,
-        "net_pct": -44.0056,
+        "trades": 503,
+        "wins": 191,
+        "losses": 312,
+        "mean_net_pct": -5.1768,
+        "equity_usd": 56.5392,
+        "net_pct": -43.4608,
         "late_exits": 0
       },
       "B": {
@@ -148,38 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "SCHLONG",
-        "logged_at": "2026-12-19T02:50:14",
-        "net": -0.2801,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 317
-      },
-      {
-        "symbol": "OATMEAL",
-        "logged_at": "2026-12-19T03:07:52",
-        "net": -0.2863,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 312
-      },
-      {
-        "symbol": "POPCAT",
-        "logged_at": "2026-12-19T03:14:26",
-        "net": -0.1396,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 311
-      },
-      {
-        "symbol": "Santa",
-        "logged_at": "2026-12-19T03:22:32",
-        "net": -0.3086,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 320
-      },
       {
         "symbol": "SantaHat",
         "logged_at": "2026-12-19T03:44:37",
@@ -211,6 +179,38 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 310
+      },
+      {
+        "symbol": "ABCDEFGHIJ",
+        "logged_at": "2026-12-19T05:40:52",
+        "net": -0.6251,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 307
+      },
+      {
+        "symbol": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "logged_at": "2026-12-19T05:42:35",
+        "net": 0.6037,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 307
+      },
+      {
+        "symbol": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+        "logged_at": "2026-12-19T05:59:37",
+        "net": 0.3574,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 306
+      },
+      {
+        "symbol": "kling4.5",
+        "logged_at": "2026-12-19T06:00:39",
+        "net": 0.1572,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 307
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50449477955"
