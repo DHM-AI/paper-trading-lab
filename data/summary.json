@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:59:05Z",
+  "generated_at": "2026-12-19T07:04:48Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,41 +121,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T05:34:15",
     "last_run_ended": "2026-12-19T05:33:12",
-    "seen": 2416,
-    "open_trades": 1,
+    "seen": 2420,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 504,
-        "wins": 191,
+        "trades": 505,
+        "wins": 192,
         "losses": 313,
-        "mean_net_pct": -5.3094,
-        "equity_usd": 55.7247,
-        "net_pct": -44.2753,
+        "mean_net_pct": -5.1604,
+        "equity_usd": 56.5042,
+        "net_pct": -43.4958,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 57,
-        "wins": 27,
+        "trades": 58,
+        "wins": 28,
         "losses": 30,
-        "mean_net_pct": 27.4612,
-        "equity_usd": 134.2219,
-        "net_pct": 34.2219,
+        "mean_net_pct": 28.1936,
+        "equity_usd": 136.0994,
+        "net_pct": 36.0994,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "GRINCH",
-        "logged_at": "2026-12-19T04:22:57",
-        "net": -0.0785,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 303
-      },
       {
         "symbol": "Jesus",
         "logged_at": "2026-12-19T05:08:56",
@@ -211,6 +203,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 307
+      },
+      {
+        "symbol": "CLAV",
+        "logged_at": "2026-12-19T06:37:03",
+        "net": 0.6994,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 314
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50449477955"
