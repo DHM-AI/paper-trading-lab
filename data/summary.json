@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T04:47:51Z",
+  "generated_at": "2026-12-19T04:49:55Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-18T23:47:54",
     "last_run_ended": "2026-12-18T23:47:00",
-    "seen": 2400,
-    "open_trades": 1,
+    "seen": 2402,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 496,
+        "trades": 497,
         "wins": 188,
-        "losses": 308,
-        "mean_net_pct": -5.2028,
-        "equity_usd": 56.8187,
-        "net_pct": -43.1813,
+        "losses": 309,
+        "mean_net_pct": -5.2082,
+        "equity_usd": 56.7295,
+        "net_pct": -43.2705,
         "late_exits": 0
       },
       "B": {
@@ -148,14 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "SONIA",
-        "logged_at": "2026-12-19T02:32:08",
-        "net": 0.0486,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
       {
         "symbol": "Stonkuals",
         "logged_at": "2026-12-19T02:43:33",
@@ -211,6 +203,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 310
+      },
+      {
+        "symbol": "GRINCH",
+        "logged_at": "2026-12-19T04:22:57",
+        "net": -0.0785,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 303
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50413014633"
