@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-19T22:06:43Z UTC.
+Generated 2026-12-19T22:08:44Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-19T17:07:14, ended 2026-12-19T17:05:48. Seen mints 2520. Open holds 0.
+Last run started 2026-12-19T17:07:14, ended 2026-12-19T17:05:48. Seen mints 2524. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50515043619
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 544 | 209 | 335 | -4.30% | $59.48 | -40.52% | 0 |
+| A | 546 | 211 | 335 | -4.26% | $59.66 | -40.34% | 0 |
 | B | 62 | 31 | 31 | +28.07% | $138.98 | +38.98% | 0 |
 
 Recent exits:
 
+- 2026-12-19T22:08:16 DECLAUDE arm A net +8.57%
+- 2026-12-19T21:53:06 goldcoin arm A net +6.61%
 - 2026-12-19T21:25:46 BASISSOL arm A net -2.21%
 - 2026-12-19T20:52:47 Pincer1 arm A net -48.98%
 - 2026-12-19T20:45:32 X2 arm A net +51.36%
 - 2026-12-19T20:42:46 AppuBot arm A net -42.24%
 - 2026-12-19T20:24:16 Ape arm A net +20.62%
 - 2026-12-19T19:58:15 RatX arm A net -45.15%
-- 2026-12-19T19:39:36 Quinn arm A net -5.30%
-- 2026-12-19T19:01:31 WEWO arm B net +51.13%
 
 ## Trend
 
