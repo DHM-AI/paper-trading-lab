@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:04:46Z",
+  "generated_at": "2026-12-19T21:08:27Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T17:07:14",
     "last_run_ended": "2026-12-19T17:05:48",
-    "seen": 2508,
-    "open_trades": 1,
+    "seen": 2516,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 540,
-        "wins": 208,
-        "losses": 332,
-        "mean_net_pct": -4.2587,
-        "equity_usd": 59.9877,
-        "net_pct": -40.0123,
+        "trades": 543,
+        "wins": 209,
+        "losses": 334,
+        "mean_net_pct": -4.3086,
+        "equity_usd": 59.5033,
+        "net_pct": -40.4967,
         "late_exits": 0
       },
       "B": {
@@ -148,30 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Tony",
-        "logged_at": "2026-12-19T18:12:43",
-        "net": -0.9736,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 316
-      },
-      {
-        "symbol": "Thor",
-        "logged_at": "2026-12-19T18:41:08",
-        "net": -0.0453,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 317
-      },
-      {
-        "symbol": "SixM",
-        "logged_at": "2026-12-19T18:47:21",
-        "net": 0.2935,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
       {
         "symbol": "INSTAR",
         "logged_at": "2026-12-19T18:53:35",
@@ -211,6 +187,30 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 310
+      },
+      {
+        "symbol": "AppuBot",
+        "logged_at": "2026-12-19T20:42:46",
+        "net": -0.4224,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 302
+      },
+      {
+        "symbol": "X2",
+        "logged_at": "2026-12-19T20:45:32",
+        "net": 0.5136,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 311
+      },
+      {
+        "symbol": "Pincer1",
+        "logged_at": "2026-12-19T20:52:47",
+        "net": -0.4898,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 311
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50515043619"
