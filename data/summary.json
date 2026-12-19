@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:47:26Z",
+  "generated_at": "2026-12-19T14:53:18Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,57 +121,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T11:20:29",
     "last_run_ended": "2026-12-19T11:19:17",
-    "seen": 2462,
+    "seen": 2469,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 522,
+        "trades": 525,
         "wins": 200,
-        "losses": 322,
-        "mean_net_pct": -4.4709,
-        "equity_usd": 59.6336,
-        "net_pct": -40.3664,
+        "losses": 325,
+        "mean_net_pct": -4.5309,
+        "equity_usd": 59.0995,
+        "net_pct": -40.9005,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 59,
+        "trades": 60,
         "wins": 29,
-        "losses": 30,
-        "mean_net_pct": 28.6015,
-        "equity_usd": 137.5219,
-        "net_pct": 37.5219,
+        "losses": 31,
+        "mean_net_pct": 27.7343,
+        "equity_usd": 136.8775,
+        "net_pct": 36.8775,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "SOICHI",
-        "logged_at": "2026-12-19T11:55:08",
-        "net": -0.322,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 319
-      },
-      {
-        "symbol": "INUTILITY",
-        "logged_at": "2026-12-19T12:03:43",
-        "net": 0.7101,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
-      {
-        "symbol": "PIKACHU",
-        "logged_at": "2026-12-19T12:32:03",
-        "net": -0.1745,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
       {
         "symbol": "RATTLESVM",
         "logged_at": "2026-12-19T13:18:11",
@@ -208,6 +184,30 @@
         "symbol": "PQAI",
         "logged_at": "2026-12-19T14:17:37",
         "net": 0.5014,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "BOB",
+        "logged_at": "2026-12-19T14:30:52",
+        "net": -0.2343,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "PQAI",
+        "logged_at": "2026-12-19T14:36:22",
+        "net": -0.0879,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 309
+      },
+      {
+        "symbol": "Banthropic",
+        "logged_at": "2026-12-19T14:48:45",
+        "net": -0.1269,
         "armB": false,
         "late_exit": false,
         "hold_s": 309
