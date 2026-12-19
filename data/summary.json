@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19T03:19:24Z",
+  "generated_at": "2026-12-19T03:20:46Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 36.853,
-    "net_pct": -53.9338,
-    "closed_trades": 112,
+    "equity_usd": 36.6966,
+    "net_pct": -54.1292,
+    "closed_trades": 113,
     "wins": 6,
-    "losses": 106,
+    "losses": 107,
     "open_trades": 1,
-    "realized_pnl_usd": -43.4947,
-    "fees_usd": 5.1636,
+    "realized_pnl_usd": -43.6645,
+    "fees_usd": 5.2116,
     "last_run_started": "2026-12-19T02:17:56Z",
     "last_run_ended": null,
     "books": {
@@ -25,20 +25,20 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-19T02:49:34Z"
+        "equity_ts": "2026-12-19T03:20:37Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 35.5556,
-        "net_pct": -11.111,
-        "closed_trades": 19,
+        "equity_usd": 35.3992,
+        "net_pct": -11.502,
+        "closed_trades": 20,
         "wins": 2,
-        "losses": 17,
+        "losses": 18,
         "open_trades": 1,
-        "realized_pnl_usd": -4.7921,
-        "fees_usd": 0.8607,
-        "equity_ts": "2026-12-19T02:49:34Z"
+        "realized_pnl_usd": -4.9619,
+        "fees_usd": 0.9087,
+        "equity_ts": "2026-12-19T03:20:37Z"
       }
     },
     "open_positions": [
@@ -51,6 +51,14 @@
       }
     ],
     "recent_closes": [
+      {
+        "book": "nov5",
+        "name": "tip / SOL",
+        "exit_ts": "2026-12-19T03:01:31Z",
+        "pnl_usd": -0.16975466181091092,
+        "pnl_pct": -12.574730449263411,
+        "exit_reason": "stop -6% hit (-10.8%)"
+      },
       {
         "book": "nov5",
         "name": "SI / SOL",
@@ -106,14 +114,6 @@
         "pnl_usd": -0.3832289025109863,
         "pnl_pct": -26.1168775594766,
         "exit_reason": "stop -6% hit (-24.6%)"
-      },
-      {
-        "book": "nov5",
-        "name": "Achi / SOL",
-        "exit_ts": "2026-12-16T08:59:37Z",
-        "pnl_usd": -0.20000243119499853,
-        "pnl_pct": -13.008976634105146,
-        "exit_reason": "stop -6% hit (-11.5%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50430628003"
