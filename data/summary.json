@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:41:52Z",
+  "generated_at": "2026-12-19T01:48:46Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,65 +121,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-18T23:47:54",
     "last_run_ended": "2026-12-18T23:47:00",
-    "seen": 2361,
-    "open_trades": 2,
+    "seen": 2367,
+    "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 482,
-        "wins": 183,
-        "losses": 299,
-        "mean_net_pct": -5.3451,
-        "equity_usd": 56.8906,
-        "net_pct": -43.1094,
+        "trades": 486,
+        "wins": 185,
+        "losses": 301,
+        "mean_net_pct": -5.1517,
+        "equity_usd": 57.714,
+        "net_pct": -42.286,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 54,
-        "wins": 25,
+        "trades": 55,
+        "wins": 26,
         "losses": 29,
-        "mean_net_pct": 26.7465,
-        "equity_usd": 131.0374,
-        "net_pct": 31.0374,
+        "mean_net_pct": 27.4647,
+        "equity_usd": 132.7737,
+        "net_pct": 32.7737,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Polly",
-        "logged_at": "2026-12-18T23:37:14",
-        "net": 1.0633,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 318
-      },
-      {
-        "symbol": "1B",
-        "logged_at": "2026-12-18T23:40:36",
-        "net": 0.2239,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 303
-      },
-      {
-        "symbol": "T100",
-        "logged_at": "2026-12-19T00:18:56",
-        "net": -0.9525,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 303
-      },
-      {
-        "symbol": "BISCUIT",
-        "logged_at": "2026-12-19T00:37:40",
-        "net": -0.8543,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
       {
         "symbol": "Shonen",
         "logged_at": "2026-12-19T00:44:56",
@@ -208,6 +176,38 @@
         "symbol": "Tuffy",
         "logged_at": "2026-12-19T01:10:56",
         "net": -0.6002,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
+      },
+      {
+        "symbol": "Sumida",
+        "logged_at": "2026-12-19T01:18:58",
+        "net": 0.452,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 316
+      },
+      {
+        "symbol": "Clavicular",
+        "logged_at": "2026-12-19T01:22:46",
+        "net": -0.081,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 317
+      },
+      {
+        "symbol": "SC",
+        "logged_at": "2026-12-19T01:35:33",
+        "net": 0.6625,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 310
+      },
+      {
+        "symbol": "RATTLESNAKE",
+        "logged_at": "2026-12-19T01:41:45",
+        "net": -0.3076,
         "armB": false,
         "late_exit": false,
         "hold_s": 310

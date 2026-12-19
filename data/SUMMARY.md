@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-19T01:41:52Z UTC.
+Generated 2026-12-19T01:48:46Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-18T23:47:54, ended 2026-12-18T23:47:00. Seen mints 2361. Open holds 2.
+Last run started 2026-12-18T23:47:54, ended 2026-12-18T23:47:00. Seen mints 2367. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50413014633
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 482 | 183 | 299 | -5.35% | $56.89 | -43.11% | 0 |
-| B | 54 | 25 | 29 | +26.75% | $131.04 | +31.04% | 0 |
+| A | 486 | 185 | 301 | -5.15% | $57.71 | -42.29% | 0 |
+| B | 55 | 26 | 29 | +27.46% | $132.77 | +32.77% | 0 |
 
 Recent exits:
 
+- 2026-12-19T01:41:45 RATTLESNAKE arm A net -30.76%
+- 2026-12-19T01:35:33 SC arm B net +66.25%
+- 2026-12-19T01:22:46 Clavicular arm A net -8.10%
+- 2026-12-19T01:18:58 Sumida arm A net +45.20%
 - 2026-12-19T01:10:56 Tuffy arm A net -60.02%
 - 2026-12-19T01:04:21 NEURON arm A net -82.80%
 - 2026-12-19T00:53:18 ORICA arm B net -73.80%
 - 2026-12-19T00:44:56 Shonen arm A net -37.51%
-- 2026-12-19T00:37:40 BISCUIT arm A net -85.43%
-- 2026-12-19T00:18:56 T100 arm A net -95.25%
-- 2026-12-18T23:40:36 1B arm A net +22.39%
-- 2026-12-18T23:37:14 Polly arm A net +106.33%
 
 ## Trend
 
