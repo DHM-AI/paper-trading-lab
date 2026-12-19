@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-19T03:14:48Z UTC.
+Generated 2026-12-19T03:19:24Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-18T23:47:54, ended 2026-12-18T23:47:00. Seen mints 2385. Open holds 1.
+Last run started 2026-12-18T23:47:54, ended 2026-12-18T23:47:00. Seen mints 2391. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50413014633
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 491 | 188 | 303 | -4.95% | $58.55 | -41.45% | 0 |
-| B | 56 | 27 | 29 | +28.20% | $134.60 | +34.60% | 0 |
+| A | 494 | 188 | 306 | -5.06% | $57.72 | -42.28% | 0 |
+| B | 57 | 27 | 30 | +27.46% | $134.22 | +34.22% | 0 |
 
 Recent exits:
 
+- 2026-12-19T03:14:26 POPCAT arm B net -13.96%
+- 2026-12-19T03:07:52 OATMEAL arm A net -28.63%
+- 2026-12-19T02:50:14 SCHLONG arm A net -28.01%
 - 2026-12-19T02:44:35 SANTA arm B net +68.69%
 - 2026-12-19T02:43:33 Stonkuals arm A net -6.53%
 - 2026-12-19T02:32:08 SONIA arm A net +4.86%
 - 2026-12-19T02:12:59 23ANDMEME arm A net -38.06%
 - 2026-12-19T01:50:11 bottom arm A net +43.33%
-- 2026-12-19T01:41:45 RATTLESNAKE arm A net -30.76%
-- 2026-12-19T01:35:33 SC arm B net +66.25%
-- 2026-12-19T01:22:46 Clavicular arm A net -8.10%
 
 ## Trend
 

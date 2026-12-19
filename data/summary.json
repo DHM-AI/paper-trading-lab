@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:14:48Z",
+  "generated_at": "2026-12-19T03:19:24Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,57 +121,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-18T23:47:54",
     "last_run_ended": "2026-12-18T23:47:00",
-    "seen": 2385,
+    "seen": 2391,
     "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 491,
+        "trades": 494,
         "wins": 188,
-        "losses": 303,
-        "mean_net_pct": -4.9521,
-        "equity_usd": 58.5451,
-        "net_pct": -41.4549,
+        "losses": 306,
+        "mean_net_pct": -5.0649,
+        "equity_usd": 57.7221,
+        "net_pct": -42.2779,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 56,
+        "trades": 57,
         "wins": 27,
-        "losses": 29,
-        "mean_net_pct": 28.2009,
-        "equity_usd": 134.5977,
-        "net_pct": 34.5977,
+        "losses": 30,
+        "mean_net_pct": 27.4612,
+        "equity_usd": 134.2219,
+        "net_pct": 34.2219,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Clavicular",
-        "logged_at": "2026-12-19T01:22:46",
-        "net": -0.081,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 317
-      },
-      {
-        "symbol": "SC",
-        "logged_at": "2026-12-19T01:35:33",
-        "net": 0.6625,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 310
-      },
-      {
-        "symbol": "RATTLESNAKE",
-        "logged_at": "2026-12-19T01:41:45",
-        "net": -0.3076,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
       {
         "symbol": "bottom",
         "logged_at": "2026-12-19T01:50:11",
@@ -208,6 +184,30 @@
         "symbol": "SANTA",
         "logged_at": "2026-12-19T02:44:35",
         "net": 0.6869,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 311
+      },
+      {
+        "symbol": "SCHLONG",
+        "logged_at": "2026-12-19T02:50:14",
+        "net": -0.2801,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 317
+      },
+      {
+        "symbol": "OATMEAL",
+        "logged_at": "2026-12-19T03:07:52",
+        "net": -0.2863,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 312
+      },
+      {
+        "symbol": "POPCAT",
+        "logged_at": "2026-12-19T03:14:26",
+        "net": -0.1396,
         "armB": true,
         "late_exit": false,
         "hold_s": 311
