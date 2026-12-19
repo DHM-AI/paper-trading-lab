@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:20:00Z",
+  "generated_at": "2026-12-19T16:24:21Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,41 +121,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T11:20:29",
     "last_run_ended": "2026-12-19T11:19:17",
-    "seen": 2478,
+    "seen": 2482,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 526,
-        "wins": 201,
+        "trades": 527,
+        "wins": 202,
         "losses": 325,
-        "mean_net_pct": -4.5062,
-        "equity_usd": 59.1995,
-        "net_pct": -40.8005,
+        "mean_net_pct": -4.4494,
+        "equity_usd": 59.5006,
+        "net_pct": -40.4994,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 60,
-        "wins": 29,
+        "trades": 61,
+        "wins": 30,
         "losses": 31,
-        "mean_net_pct": 27.7343,
-        "equity_usd": 136.8775,
-        "net_pct": 36.8775,
+        "mean_net_pct": 27.6966,
+        "equity_usd": 137.5736,
+        "net_pct": 37.5736,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "RATTLE",
-        "logged_at": "2026-12-19T13:35:49",
-        "net": -0.288,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 309
-      },
       {
         "symbol": "SHRINK",
         "logged_at": "2026-12-19T13:37:11",
@@ -211,6 +203,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 319
+      },
+      {
+        "symbol": "ANY",
+        "logged_at": "2026-12-19T16:09:51",
+        "net": 0.2543,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 309
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50480995753"
