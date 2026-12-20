@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-20T22:29:56Z UTC.
+Generated 2026-12-20T22:38:00Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-20T22:07:31, ended 2026-12-20T22:05:49. Seen mints 2679. Open holds 0.
+Last run started 2026-12-20T22:07:31, ended 2026-12-20T22:05:49. Seen mints 2684. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50683490388
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 630 | 243 | 387 | -4.71% | $52.17 | -47.83% | 0 |
-| B | 74 | 35 | 39 | +21.95% | $135.76 | +35.77% | 0 |
+| A | 634 | 245 | 389 | -4.63% | $52.51 | -47.49% | 0 |
+| B | 76 | 35 | 41 | +20.96% | $134.93 | +34.93% | 0 |
 
 Recent exits:
 
+- 2026-12-20T22:25:00 InkLaunch arm B net -11.93%
+- 2026-12-20T22:19:06 Wanwan arm A net +35.87%
+- 2026-12-20T22:18:24 GRANT arm A net +27.43%
+- 2026-12-20T22:12:51 FBI arm B net -18.70%
 - 2026-12-20T22:05:29 MATE arm A net -11.87%
 - 2026-12-20T22:01:47 cooked arm A net -11.34%
 - 2026-12-20T21:46:55 Ollie arm A net -86.20%
 - 2026-12-20T21:22:50 $DIMETHY arm A net +27.33%
-- 2026-12-20T20:57:21 ETHCH arm A net +82.67%
-- 2026-12-20T20:52:47 Hatchroom arm B net -17.57%
-- 2026-12-20T20:37:08 SATOSHI arm B net -9.21%
-- 2026-12-20T19:56:11 PROOF arm B net -17.95%
 
 ## Trend
 
