@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:29:02Z",
+  "generated_at": "2026-12-20T13:29:56Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-20T10:27:57",
     "last_run_ended": "2026-12-20T10:26:45",
-    "seen": 2609,
+    "seen": 2610,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 591,
+        "trades": 592,
         "wins": 230,
-        "losses": 361,
-        "mean_net_pct": -4.2409,
-        "equity_usd": 57.2998,
-        "net_pct": -42.7002,
+        "losses": 362,
+        "mean_net_pct": -4.2935,
+        "equity_usd": 56.8943,
+        "net_pct": -43.1057,
         "late_exits": 0
       },
       "B": {
@@ -148,14 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "WORK",
-        "logged_at": "2026-12-20T09:07:09",
-        "net": -0.7621,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 312
-      },
       {
         "symbol": "Z3R0",
         "logged_at": "2026-12-20T09:08:56",
@@ -208,6 +200,14 @@
         "symbol": "MUSK1000",
         "logged_at": "2026-12-20T12:09:52",
         "net": 1.0821,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 307
+      },
+      {
+        "symbol": "3301",
+        "logged_at": "2026-12-20T13:05:07",
+        "net": -0.3538,
         "armB": false,
         "late_exit": false,
         "hold_s": 307
