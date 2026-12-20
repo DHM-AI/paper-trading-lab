@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:39:24Z",
+  "generated_at": "2026-12-20T19:52:25Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-20T16:19:25",
     "last_run_ended": "2026-12-20T16:17:51",
-    "seen": 2657,
+    "seen": 2663,
     "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 619,
+        "trades": 622,
         "wins": 241,
-        "losses": 378,
-        "mean_net_pct": -4.4804,
-        "equity_usd": 54.2603,
-        "net_pct": -45.7397,
+        "losses": 381,
+        "mean_net_pct": -4.6998,
+        "equity_usd": 52.6471,
+        "net_pct": -47.3529,
         "late_exits": 0
       },
       "B": {
@@ -148,30 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "RATBRAIN",
-        "logged_at": "2026-12-20T18:21:06",
-        "net": -0.7794,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
-      {
-        "symbol": "Flywheel",
-        "logged_at": "2026-12-20T18:25:19",
-        "net": -0.7317,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 315
-      },
-      {
-        "symbol": "FROGBOY",
-        "logged_at": "2026-12-20T18:32:48",
-        "net": 0.6522,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
       {
         "symbol": "KISS",
         "logged_at": "2026-12-20T18:43:41",
@@ -208,6 +184,30 @@
         "symbol": "AUTONOMOUS",
         "logged_at": "2026-12-20T19:16:28",
         "net": -0.0863,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 306
+      },
+      {
+        "symbol": "CHEMO",
+        "logged_at": "2026-12-20T19:25:11",
+        "net": -0.4283,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 319
+      },
+      {
+        "symbol": "Asteroid",
+        "logged_at": "2026-12-20T19:40:49",
+        "net": -0.8729,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 306
+      },
+      {
+        "symbol": "MEMECOIN",
+        "logged_at": "2026-12-20T19:43:32",
+        "net": -0.1979,
         "armB": false,
         "late_exit": false,
         "hold_s": 306
