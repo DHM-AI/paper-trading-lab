@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-20T11:18:02Z UTC.
+Generated 2026-12-20T11:29:07Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-20T10:27:57, ended 2026-12-20T10:26:45. Seen mints 2601. Open holds 0.
+Last run started 2026-12-20T10:27:57, ended 2026-12-20T10:26:45. Seen mints 2604. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50613299672
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 587 | 228 | 359 | -4.35% | $56.76 | -43.24% | 0 |
+| A | 589 | 229 | 360 | -4.31% | $56.95 | -43.05% | 0 |
 | B | 65 | 33 | 32 | +26.54% | $138.55 | +38.55% | 0 |
 
 Recent exits:
 
+- 2026-12-20T11:22:48 FuckDario arm A net +60.41%
+- 2026-12-20T11:04:24 Glopsicle arm A net -43.72%
 - 2026-12-20T09:57:45 S&T arm A net +21.82%
 - 2026-12-20T09:39:15 総 arm B net +6.84%
 - 2026-12-20T09:08:56 Z3R0 arm A net -37.58%
 - 2026-12-20T09:07:09 WORK arm A net -76.21%
 - 2026-12-20T08:07:53 KISS arm B net -28.63%
 - 2026-12-20T07:41:35 RENTR arm A net +174.84%
-- 2026-12-20T06:52:08 POOP arm A net -6.45%
-- 2026-12-20T06:39:50 ROGENTS arm A net -19.71%
 
 ## Trend
 
