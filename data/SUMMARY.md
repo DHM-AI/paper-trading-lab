@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-20T06:02:17Z UTC.
+Generated 2026-12-20T06:12:44Z UTC.
 
 ## Corki
 
@@ -38,17 +38,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-20T04:41:40, ended 2026-12-20T04:40:10. Seen mints 2578. Open holds 1.
+Last run started 2026-12-20T04:41:40, ended 2026-12-20T04:40:10. Seen mints 2579. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50581942151
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 578 | 225 | 353 | -4.47% | $56.50 | -43.50% | 0 |
+| A | 579 | 225 | 354 | -4.47% | $56.41 | -43.59% | 0 |
 | B | 63 | 32 | 31 | +27.73% | $139.16 | +39.16% | 0 |
 
 Recent exits:
 
+- 2026-12-20T05:46:56 fibonacci arm A net -7.75%
 - 2026-12-20T05:40:13 Human arm A net -31.68%
 - 2026-12-20T05:38:49 AutoZone arm A net -20.97%
 - 2026-12-20T05:33:58 HUMAN arm A net -68.23%
@@ -56,7 +57,6 @@ Recent exits:
 - 2026-12-20T04:37:28 TPB arm A net +61.05%
 - 2026-12-20T04:15:43 ALVIS arm A net -90.22%
 - 2026-12-20T03:56:59 Nonce arm A net +24.70%
-- 2026-12-20T03:41:45 POPCAT arm A net -47.03%
 
 ## Trend
 
