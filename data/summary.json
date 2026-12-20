@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:16:09Z",
+  "generated_at": "2026-12-20T00:26:10Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T22:55:07",
     "last_run_ended": "2026-12-19T22:53:39",
-    "seen": 2537,
-    "open_trades": 0,
+    "seen": 2540,
+    "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 554,
-        "wins": 215,
+        "trades": 556,
+        "wins": 217,
         "losses": 339,
-        "mean_net_pct": -4.0755,
-        "equity_usd": 60.397,
-        "net_pct": -39.603,
+        "mean_net_pct": -3.8414,
+        "equity_usd": 61.878,
+        "net_pct": -38.122,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "COAL",
-        "logged_at": "2026-12-19T22:16:00",
-        "net": 0.1709,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
-      {
-        "symbol": "rovers",
-        "logged_at": "2026-12-19T22:36:01",
-        "net": -0.627,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
       {
         "symbol": "SATL",
         "logged_at": "2026-12-19T22:41:59",
@@ -208,6 +192,22 @@
         "symbol": "GNOYD",
         "logged_at": "2026-12-19T23:51:05",
         "net": 0.2487,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "FIDO",
+        "logged_at": "2026-12-20T00:07:10",
+        "net": 0.8724,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "COIL",
+        "logged_at": "2026-12-20T00:25:26",
+        "net": 0.3476,
         "armB": false,
         "late_exit": false,
         "hold_s": 305
