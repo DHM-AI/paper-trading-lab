@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:13:14Z",
+  "generated_at": "2026-12-20T09:14:55Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-20T04:41:40",
     "last_run_ended": "2026-12-20T04:40:10",
-    "seen": 2591,
+    "seen": 2595,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 583,
+        "trades": 585,
         "wins": 226,
-        "losses": 357,
-        "mean_net_pct": -4.2377,
-        "equity_usd": 57.7466,
-        "net_pct": -42.2534,
+        "losses": 359,
+        "mean_net_pct": -4.4177,
+        "equity_usd": 56.439,
+        "net_pct": -43.561,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "HUMAN",
-        "logged_at": "2026-12-20T05:33:58",
-        "net": -0.6823,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 312
-      },
-      {
-        "symbol": "AutoZone",
-        "logged_at": "2026-12-20T05:38:49",
-        "net": -0.2097,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 312
-      },
       {
         "symbol": "Human",
         "logged_at": "2026-12-20T05:40:13",
@@ -211,6 +195,22 @@
         "armB": true,
         "late_exit": false,
         "hold_s": 312
+      },
+      {
+        "symbol": "WORK",
+        "logged_at": "2026-12-20T09:07:09",
+        "net": -0.7621,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 312
+      },
+      {
+        "symbol": "Z3R0",
+        "logged_at": "2026-12-20T09:08:56",
+        "net": -0.3758,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 315
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50581942151"
