@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-20T00:55:33Z UTC.
+Generated 2026-12-20T00:56:27Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-19T22:55:07, ended 2026-12-19T22:53:39. Seen mints 2540. Open holds 1.
+Last run started 2026-12-19T22:55:07, ended 2026-12-19T22:53:39. Seen mints 2544. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50550427888
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 556 | 217 | 339 | -3.84% | $61.88 | -38.12% | 0 |
+| A | 560 | 218 | 342 | -3.89% | $61.35 | -38.65% | 0 |
 | B | 63 | 32 | 31 | +27.73% | $139.16 | +39.16% | 0 |
 
 Recent exits:
 
+- 2026-12-20T00:50:36 ataky arm A net -80.20%
+- 2026-12-20T00:44:30 KISS arm A net -17.54%
+- 2026-12-20T00:33:19 LIPREADER arm A net +96.82%
+- 2026-12-20T00:28:14 Leroy arm A net -40.41%
 - 2026-12-20T00:25:26 COIL arm A net +34.76%
 - 2026-12-20T00:07:10 FIDO arm A net +87.24%
 - 2026-12-19T23:51:05 GNOYD arm A net +24.87%
 - 2026-12-19T23:38:33 MEMEPLOYED arm A net -59.29%
-- 2026-12-19T23:31:26 ETCHY BALL arm A net -60.01%
-- 2026-12-19T22:53:19 OSTR arm A net +244.85%
-- 2026-12-19T22:43:22 ANTG arm B net +6.38%
-- 2026-12-19T22:41:59 SATL arm A net -42.41%
 
 ## Trend
 

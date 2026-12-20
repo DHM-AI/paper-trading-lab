@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:55:33Z",
+  "generated_at": "2026-12-20T00:56:27Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T22:55:07",
     "last_run_ended": "2026-12-19T22:53:39",
-    "seen": 2540,
+    "seen": 2544,
     "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 556,
-        "wins": 217,
-        "losses": 339,
-        "mean_net_pct": -3.8414,
-        "equity_usd": 61.878,
-        "net_pct": -38.122,
+        "trades": 560,
+        "wins": 218,
+        "losses": 342,
+        "mean_net_pct": -3.8877,
+        "equity_usd": 61.3469,
+        "net_pct": -38.6531,
         "late_exits": 0
       },
       "B": {
@@ -148,38 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "SATL",
-        "logged_at": "2026-12-19T22:41:59",
-        "net": -0.4241,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 317
-      },
-      {
-        "symbol": "ANTG",
-        "logged_at": "2026-12-19T22:43:22",
-        "net": 0.0638,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 317
-      },
-      {
-        "symbol": "OSTR",
-        "logged_at": "2026-12-19T22:53:19",
-        "net": 2.4485,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 308
-      },
-      {
-        "symbol": "ETCHY BALL",
-        "logged_at": "2026-12-19T23:31:26",
-        "net": -0.6001,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
       {
         "symbol": "MEMEPLOYED",
         "logged_at": "2026-12-19T23:38:33",
@@ -208,6 +176,38 @@
         "symbol": "COIL",
         "logged_at": "2026-12-20T00:25:26",
         "net": 0.3476,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "Leroy",
+        "logged_at": "2026-12-20T00:28:14",
+        "net": -0.4041,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
+      },
+      {
+        "symbol": "LIPREADER",
+        "logged_at": "2026-12-20T00:33:19",
+        "net": 0.9682,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "KISS",
+        "logged_at": "2026-12-20T00:44:30",
+        "net": -0.1754,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "ataky",
+        "logged_at": "2026-12-20T00:50:36",
+        "net": -0.802,
         "armB": false,
         "late_exit": false,
         "hold_s": 305
