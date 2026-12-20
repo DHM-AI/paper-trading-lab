@@ -2486,3 +2486,12 @@ pushed origin data (corki)
 2026-12-20T13:30:19Z restored nov5 balance USD 32.02 open 1 entered 55
 2026-12-20T13:30:19Z PAPER run 29 for 350.0 min; books=['dec12', 'nov5']; resumed=True; flatten=False
 2026-12-20T13:30:19Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
+2026-12-20T13:30:29Z checkpoint hook 0
+2026-12-20T13:31:11Z pools err 429
+2026-12-20T13:35:56Z [nov5] BUY OS / SOL USD 1.28 score=71.5 info={'decimals': 6, 'roundtrip_pct': -1.99, 'real_top10_pct': 12.5, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': 5.57, 'impact_pct': 2.16, 'ages_s': {'1_authority': 2.4, '2_sell_sim': 1.2, '3_liquidity': 0.7, '4_holders': 0.7, '5_creator': 0.7, '6_impact_chase': 0.0}}
+2026-12-20T13:37:10Z heartbeat {'dec12': 1.3, 'nov5': 30.72} open {'dec12': 0, 'nov5': 2}
+2026-12-20T13:39:29Z [nov5] SELL OS / SOL pnl USD -0.11 (-8.9%) stop -6% hit (-7.0%) bal=31.91
+2026-12-20T13:44:21Z heartbeat {'dec12': 1.3, 'nov5': 31.91} open {'dec12': 0, 'nov5': 1}
+2026-12-20T13:50:19Z heartbeat {'dec12': 1.3, 'nov5': 31.91} open {'dec12': 0, 'nov5': 1}
+2026-12-20T13:56:11Z heartbeat {'dec12': 1.3, 'nov5': 31.91} open {'dec12': 0, 'nov5': 1}
+2026-12-20T14:00:39Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
