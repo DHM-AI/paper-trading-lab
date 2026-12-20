@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-20T14:23:40Z UTC.
+Generated 2026-12-20T14:30:19Z UTC.
 
 ## Corki
 
@@ -38,17 +38,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-20T10:27:57, ended 2026-12-20T10:26:45. Seen mints 2614. Open holds 1.
+Last run started 2026-12-20T10:27:57, ended 2026-12-20T10:26:45. Seen mints 2614. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50613299672
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 594 | 231 | 363 | -4.25% | $57.10 | -42.90% | 0 |
+| A | 595 | 232 | 363 | -4.22% | $57.25 | -42.75% | 0 |
 | B | 65 | 33 | 32 | +26.54% | $138.55 | +38.55% | 0 |
 
 Recent exits:
 
+- 2026-12-20T14:02:09 KIN3TIQ arm A net +12.57%
 - 2026-12-20T13:38:16 BOB arm A net -44.67%
 - 2026-12-20T13:35:29 hamburger arm A net +63.51%
 - 2026-12-20T13:05:07 3301 arm A net -35.38%
@@ -56,7 +57,6 @@ Recent exits:
 - 2026-12-20T12:08:30 TSLA1000 arm A net -75.54%
 - 2026-12-20T11:22:48 FuckDario arm A net +60.41%
 - 2026-12-20T11:04:24 Glopsicle arm A net -43.72%
-- 2026-12-20T09:57:45 S&T arm A net +21.82%
 
 ## Trend
 

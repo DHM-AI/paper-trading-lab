@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:23:40Z",
+  "generated_at": "2026-12-20T14:30:19Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -122,17 +122,17 @@
     "last_run_started": "2026-12-20T10:27:57",
     "last_run_ended": "2026-12-20T10:26:45",
     "seen": 2614,
-    "open_trades": 1,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 594,
-        "wins": 231,
+        "trades": 595,
+        "wins": 232,
         "losses": 363,
-        "mean_net_pct": -4.2473,
-        "equity_usd": 57.1023,
-        "net_pct": -42.8977,
+        "mean_net_pct": -4.219,
+        "equity_usd": 57.2458,
+        "net_pct": -42.7542,
         "late_exits": 0
       },
       "B": {
@@ -148,14 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "S&T",
-        "logged_at": "2026-12-20T09:57:45",
-        "net": 0.2182,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 312
-      },
       {
         "symbol": "Glopsicle",
         "logged_at": "2026-12-20T11:04:24",
@@ -208,6 +200,14 @@
         "symbol": "BOB",
         "logged_at": "2026-12-20T13:38:16",
         "net": -0.4467,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "KIN3TIQ",
+        "logged_at": "2026-12-20T14:02:09",
+        "net": 0.1257,
         "armB": false,
         "late_exit": false,
         "hold_s": 313
