@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:10:00Z",
+  "generated_at": "2026-12-20T17:20:20Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-20T16:19:25",
     "last_run_ended": "2026-12-20T16:17:51",
-    "seen": 2633,
+    "seen": 2636,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 605,
-        "wins": 236,
+        "trades": 606,
+        "wins": 237,
         "losses": 369,
-        "mean_net_pct": -4.3265,
-        "equity_usd": 56.0121,
-        "net_pct": -43.9879,
+        "mean_net_pct": -4.3154,
+        "equity_usd": 56.0388,
+        "net_pct": -43.9612,
         "late_exits": 0
       },
       "B": {
@@ -148,14 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "NISEAI",
-        "logged_at": "2026-12-20T15:09:23",
-        "net": 0.6051,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 307
-      },
       {
         "symbol": "Battles",
         "logged_at": "2026-12-20T15:12:07",
@@ -209,6 +201,14 @@
         "logged_at": "2026-12-20T16:27:44",
         "net": 0.1231,
         "armB": true,
+        "late_exit": false,
+        "hold_s": 306
+      },
+      {
+        "symbol": "SI",
+        "logged_at": "2026-12-20T17:04:16",
+        "net": 0.0238,
+        "armB": false,
         "late_exit": false,
         "hold_s": 306
       }
