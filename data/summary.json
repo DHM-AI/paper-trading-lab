@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:42:32Z",
+  "generated_at": "2026-12-20T18:51:34Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,65 +121,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-20T16:19:25",
     "last_run_ended": "2026-12-20T16:17:51",
-    "seen": 2646,
-    "open_trades": 1,
+    "seen": 2651,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 612,
-        "wins": 238,
-        "losses": 374,
-        "mean_net_pct": -4.6444,
-        "equity_usd": 53.5337,
-        "net_pct": -46.4663,
+        "trades": 616,
+        "wins": 239,
+        "losses": 377,
+        "mean_net_pct": -4.6574,
+        "equity_usd": 53.239,
+        "net_pct": -46.761,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 70,
+        "trades": 71,
         "wins": 35,
-        "losses": 35,
-        "mean_net_pct": 23.889,
-        "equity_usd": 137.0841,
-        "net_pct": 37.0841,
+        "losses": 36,
+        "mean_net_pct": 23.5027,
+        "equity_usd": 136.987,
+        "net_pct": 36.987,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "mew",
-        "logged_at": "2026-12-20T16:27:44",
-        "net": 0.1231,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 306
-      },
-      {
-        "symbol": "SI",
-        "logged_at": "2026-12-20T17:04:16",
-        "net": 0.0238,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
-      {
-        "symbol": "RUNES",
-        "logged_at": "2026-12-20T17:27:51",
-        "net": -0.1687,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 306
-      },
-      {
-        "symbol": "Timoth\u00e9e",
-        "logged_at": "2026-12-20T17:31:15",
-        "net": -0.6382,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
       {
         "symbol": "MIMIC",
         "logged_at": "2026-12-20T17:35:40",
@@ -209,6 +177,38 @@
         "logged_at": "2026-12-20T18:21:06",
         "net": -0.7794,
         "armB": false,
+        "late_exit": false,
+        "hold_s": 306
+      },
+      {
+        "symbol": "Flywheel",
+        "logged_at": "2026-12-20T18:25:19",
+        "net": -0.7317,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 315
+      },
+      {
+        "symbol": "FROGBOY",
+        "logged_at": "2026-12-20T18:32:48",
+        "net": 0.6522,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 306
+      },
+      {
+        "symbol": "KISS",
+        "logged_at": "2026-12-20T18:43:41",
+        "net": -0.1512,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 306
+      },
+      {
+        "symbol": "NEKO",
+        "logged_at": "2026-12-20T18:48:27",
+        "net": -0.0354,
+        "armB": true,
         "late_exit": false,
         "hold_s": 306
       }
