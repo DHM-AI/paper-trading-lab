@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-20T04:55:03Z UTC.
+Generated 2026-12-20T05:12:05Z UTC.
 
 ## Corki
 
@@ -38,17 +38,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-20T04:41:40, ended 2026-12-20T04:40:10. Seen mints 2569. Open holds 0.
+Last run started 2026-12-20T04:41:40, ended 2026-12-20T04:40:10. Seen mints 2572. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50581942151
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 574 | 224 | 350 | -4.42% | $57.01 | -42.99% | 0 |
+| A | 575 | 225 | 350 | -4.28% | $57.89 | -42.11% | 0 |
 | B | 63 | 32 | 31 | +27.73% | $139.16 | +39.16% | 0 |
 
 Recent exits:
 
+- 2026-12-20T04:54:56 NOSAAS arm A net +76.73%
 - 2026-12-20T04:37:28 TPB arm A net +61.05%
 - 2026-12-20T04:15:43 ALVIS arm A net -90.22%
 - 2026-12-20T03:56:59 Nonce arm A net +24.70%
@@ -56,7 +57,6 @@ Recent exits:
 - 2026-12-20T03:17:51 DOGEMAS arm A net +23.91%
 - 2026-12-20T03:05:18 e/coin arm A net -65.26%
 - 2026-12-20T02:20:06 NIKUMARU arm A net +33.31%
-- 2026-12-20T02:17:23 NULL403 arm A net -13.32%
 
 ## Trend
 
