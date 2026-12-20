@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:53:03Z",
+  "generated_at": "2026-12-20T03:58:05Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T22:55:07",
     "last_run_ended": "2026-12-19T22:53:39",
-    "seen": 2562,
+    "seen": 2565,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 570,
-        "wins": 222,
-        "losses": 348,
-        "mean_net_pct": -4.3636,
-        "equity_usd": 57.6213,
-        "net_pct": -42.3787,
+        "trades": 572,
+        "wins": 223,
+        "losses": 349,
+        "mean_net_pct": -4.3873,
+        "equity_usd": 57.3613,
+        "net_pct": -42.6387,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Imagine",
-        "logged_at": "2026-12-20T01:39:20",
-        "net": 0.1475,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
-      {
-        "symbol": "$EVOL",
-        "logged_at": "2026-12-20T01:50:50",
-        "net": -0.9318,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 304
-      },
       {
         "symbol": "TFD",
         "logged_at": "2026-12-20T01:59:06",
@@ -211,6 +195,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 304
+      },
+      {
+        "symbol": "POPCAT",
+        "logged_at": "2026-12-20T03:41:45",
+        "net": -0.4703,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "Nonce",
+        "logged_at": "2026-12-20T03:56:59",
+        "net": 0.247,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50550427888"
