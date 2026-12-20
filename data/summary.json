@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:22:03Z",
+  "generated_at": "2026-12-20T03:27:50Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T22:55:07",
     "last_run_ended": "2026-12-19T22:53:39",
-    "seen": 2560,
+    "seen": 2562,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 568,
-        "wins": 221,
-        "losses": 347,
-        "mean_net_pct": -4.3061,
-        "equity_usd": 58.1055,
-        "net_pct": -41.8945,
+        "trades": 570,
+        "wins": 222,
+        "losses": 348,
+        "mean_net_pct": -4.3636,
+        "equity_usd": 57.6213,
+        "net_pct": -42.3787,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Chairo-cha",
-        "logged_at": "2026-12-20T00:57:09",
-        "net": -0.896,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 312
-      },
-      {
-        "symbol": "copy",
-        "logged_at": "2026-12-20T01:03:55",
-        "net": -0.6288,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
       {
         "symbol": "Imagine",
         "logged_at": "2026-12-20T01:39:20",
@@ -211,6 +195,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 305
+      },
+      {
+        "symbol": "e/coin",
+        "logged_at": "2026-12-20T03:05:18",
+        "net": -0.6526,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "DOGEMAS",
+        "logged_at": "2026-12-20T03:17:51",
+        "net": 0.2391,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 304
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50550427888"
