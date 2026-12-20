@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-20T07:38:29Z UTC.
+Generated 2026-12-20T07:43:54Z UTC.
 
 ## Corki
 
@@ -38,17 +38,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-20T04:41:40, ended 2026-12-20T04:40:10. Seen mints 2585. Open holds 0.
+Last run started 2026-12-20T04:41:40, ended 2026-12-20T04:40:10. Seen mints 2588. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50581942151
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 581 | 225 | 356 | -4.50% | $56.12 | -43.88% | 0 |
+| A | 582 | 226 | 356 | -4.20% | $58.08 | -41.92% | 0 |
 | B | 63 | 32 | 31 | +27.73% | $139.16 | +39.16% | 0 |
 
 Recent exits:
 
+- 2026-12-20T07:41:35 RENTR arm A net +174.84%
 - 2026-12-20T06:52:08 POOP arm A net -6.45%
 - 2026-12-20T06:39:50 ROGENTS arm A net -19.71%
 - 2026-12-20T05:46:56 fibonacci arm A net -7.75%
@@ -56,7 +57,6 @@ Recent exits:
 - 2026-12-20T05:38:49 AutoZone arm A net -20.97%
 - 2026-12-20T05:33:58 HUMAN arm A net -68.23%
 - 2026-12-20T04:54:56 NOSAAS arm A net +76.73%
-- 2026-12-20T04:37:28 TPB arm A net +61.05%
 
 ## Trend
 
