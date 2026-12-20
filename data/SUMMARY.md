@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-20T16:07:19Z UTC.
+Generated 2026-12-20T16:17:58Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-20T10:27:57, ended 2026-12-20T10:26:45. Seen mints 2627. Open holds 0.
+Last run started 2026-12-20T10:27:57, ended 2026-12-20T16:17:51. Seen mints 2630. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50613299672
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 602 | 234 | 368 | -4.36% | $55.95 | -44.05% | 0 |
+| A | 604 | 235 | 369 | -4.35% | $55.87 | -44.13% | 0 |
 | B | 67 | 34 | 33 | +25.62% | $138.32 | +38.32% | 0 |
 
 Recent exits:
 
+- 2026-12-20T16:17:30 SI arm A net +50.18%
+- 2026-12-20T16:09:26 Maomi arm A net -55.98%
 - 2026-12-20T15:48:58 CLEAR arm A net -30.79%
 - 2026-12-20T15:45:34 NoThanks arm A net -26.92%
 - 2026-12-20T15:22:20 LOLCAT arm B net +1.37%
 - 2026-12-20T15:12:07 Battles arm B net -9.80%
 - 2026-12-20T15:09:23 NISEAI arm A net +60.51%
 - 2026-12-20T15:05:38 ROOTBIT arm A net -41.40%
-- 2026-12-20T15:01:12 STC arm A net -66.67%
-- 2026-12-20T14:02:09 KIN3TIQ arm A net +12.57%
 
 ## Trend
 

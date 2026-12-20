@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:07:19Z",
+  "generated_at": "2026-12-20T16:17:58Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -120,19 +120,19 @@
   },
   "memecoin_graduation": {
     "last_run_started": "2026-12-20T10:27:57",
-    "last_run_ended": "2026-12-20T10:26:45",
-    "seen": 2627,
+    "last_run_ended": "2026-12-20T16:17:51",
+    "seen": 2630,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 602,
-        "wins": 234,
-        "losses": 368,
-        "mean_net_pct": -4.3588,
-        "equity_usd": 55.9457,
-        "net_pct": -44.0543,
+        "trades": 604,
+        "wins": 235,
+        "losses": 369,
+        "mean_net_pct": -4.354,
+        "equity_usd": 55.8746,
+        "net_pct": -44.1254,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "KIN3TIQ",
-        "logged_at": "2026-12-20T14:02:09",
-        "net": 0.1257,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
-      {
-        "symbol": "STC",
-        "logged_at": "2026-12-20T15:01:12",
-        "net": -0.6667,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 319
-      },
       {
         "symbol": "ROOTBIT",
         "logged_at": "2026-12-20T15:05:38",
@@ -211,6 +195,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 306
+      },
+      {
+        "symbol": "Maomi",
+        "logged_at": "2026-12-20T16:09:26",
+        "net": -0.5598,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 306
+      },
+      {
+        "symbol": "SI",
+        "logged_at": "2026-12-20T16:17:30",
+        "net": 0.5018,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 301
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50613299672"
