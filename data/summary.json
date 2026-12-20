@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:58:49Z",
+  "generated_at": "2026-12-20T22:05:56Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -120,19 +120,19 @@
   },
   "memecoin_graduation": {
     "last_run_started": "2026-12-20T16:19:25",
-    "last_run_ended": "2026-12-20T16:17:51",
-    "seen": 2676,
+    "last_run_ended": "2026-12-20T22:05:49",
+    "seen": 2679,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 628,
+        "trades": 630,
         "wins": 243,
-        "losses": 385,
-        "mean_net_pct": -4.6883,
-        "equity_usd": 52.4107,
-        "net_pct": -47.5893,
+        "losses": 387,
+        "mean_net_pct": -4.7102,
+        "equity_usd": 52.1677,
+        "net_pct": -47.8323,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Asteroid",
-        "logged_at": "2026-12-20T19:40:49",
-        "net": -0.8729,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
-      {
-        "symbol": "MEMECOIN",
-        "logged_at": "2026-12-20T19:43:32",
-        "net": -0.1979,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
       {
         "symbol": "PROOF",
         "logged_at": "2026-12-20T19:56:11",
@@ -211,6 +195,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 309
+      },
+      {
+        "symbol": "cooked",
+        "logged_at": "2026-12-20T22:01:47",
+        "net": -0.1134,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 308
+      },
+      {
+        "symbol": "MATE",
+        "logged_at": "2026-12-20T22:05:29",
+        "net": -0.1187,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50649271134"
