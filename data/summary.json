@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:18:02Z",
+  "generated_at": "2026-12-20T01:26:46Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T22:55:07",
     "last_run_ended": "2026-12-19T22:53:39",
-    "seen": 2544,
-    "open_trades": 1,
+    "seen": 2546,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 560,
+        "trades": 562,
         "wins": 218,
-        "losses": 342,
-        "mean_net_pct": -3.8877,
-        "equity_usd": 61.3469,
-        "net_pct": -38.6531,
+        "losses": 344,
+        "mean_net_pct": -4.1452,
+        "equity_usd": 59.4899,
+        "net_pct": -40.5101,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "MEMEPLOYED",
-        "logged_at": "2026-12-19T23:38:33",
-        "net": -0.5929,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
-      {
-        "symbol": "GNOYD",
-        "logged_at": "2026-12-19T23:51:05",
-        "net": 0.2487,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
       {
         "symbol": "FIDO",
         "logged_at": "2026-12-20T00:07:10",
@@ -208,6 +192,22 @@
         "symbol": "ataky",
         "logged_at": "2026-12-20T00:50:36",
         "net": -0.802,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "Chairo-cha",
+        "logged_at": "2026-12-20T00:57:09",
+        "net": -0.896,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 312
+      },
+      {
+        "symbol": "copy",
+        "logged_at": "2026-12-20T01:03:55",
+        "net": -0.6288,
         "armB": false,
         "late_exit": false,
         "hold_s": 305
