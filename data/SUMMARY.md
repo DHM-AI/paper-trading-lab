@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-20T21:43:09Z UTC.
+Generated 2026-12-20T21:54:12Z UTC.
 
 ## Corki
 
@@ -38,17 +38,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-20T16:19:25, ended 2026-12-20T16:17:51. Seen mints 2673. Open holds 0.
+Last run started 2026-12-20T16:19:25, ended 2026-12-20T16:17:51. Seen mints 2676. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50649271134
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 627 | 243 | 384 | -4.56% | $53.33 | -46.67% | 0 |
+| A | 628 | 243 | 385 | -4.69% | $52.41 | -47.59% | 0 |
 | B | 74 | 35 | 39 | +21.95% | $135.76 | +35.77% | 0 |
 
 Recent exits:
 
+- 2026-12-20T21:46:55 Ollie arm A net -86.20%
 - 2026-12-20T21:22:50 $DIMETHY arm A net +27.33%
 - 2026-12-20T20:57:21 ETHCH arm A net +82.67%
 - 2026-12-20T20:52:47 Hatchroom arm B net -17.57%
@@ -56,7 +57,6 @@ Recent exits:
 - 2026-12-20T19:56:11 PROOF arm B net -17.95%
 - 2026-12-20T19:43:32 MEMECOIN arm A net -19.79%
 - 2026-12-20T19:40:49 Asteroid arm A net -87.29%
-- 2026-12-20T19:25:11 CHEMO arm A net -42.83%
 
 ## Trend
 
