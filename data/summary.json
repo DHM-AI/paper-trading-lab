@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20T12:19:34Z",
+  "generated_at": "2026-12-20T12:20:33Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 36.1079,
-    "net_pct": -54.8651,
-    "closed_trades": 121,
+    "equity_usd": 35.9652,
+    "net_pct": -55.0435,
+    "closed_trades": 122,
     "wins": 6,
-    "losses": 115,
+    "losses": 116,
     "open_trades": 1,
-    "realized_pnl_usd": -45.0657,
-    "fees_usd": 5.5997,
+    "realized_pnl_usd": -45.2213,
+    "fees_usd": 5.6481,
     "last_run_started": "2026-12-20T07:38:26Z",
     "last_run_ended": null,
     "books": {
@@ -25,20 +25,20 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-20T11:49:08Z"
+        "equity_ts": "2026-12-20T12:20:30Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 34.8105,
-        "net_pct": -12.9738,
-        "closed_trades": 28,
+        "equity_usd": 34.6678,
+        "net_pct": -13.3305,
+        "closed_trades": 29,
         "wins": 2,
-        "losses": 26,
+        "losses": 27,
         "open_trades": 1,
-        "realized_pnl_usd": -6.3631,
-        "fees_usd": 1.2968,
-        "equity_ts": "2026-12-20T11:49:08Z"
+        "realized_pnl_usd": -6.5187,
+        "fees_usd": 1.3452,
+        "equity_ts": "2026-12-20T12:20:30Z"
       }
     },
     "open_positions": [
@@ -51,6 +51,14 @@
       }
     ],
     "recent_closes": [
+      {
+        "book": "nov5",
+        "name": "e/opt / SOL",
+        "exit_ts": "2026-12-20T12:20:30Z",
+        "pnl_usd": -0.1556037021934525,
+        "pnl_pct": -12.089235729025033,
+        "exit_reason": "stop -6% hit (-10.2%)"
+      },
       {
         "book": "nov5",
         "name": "Claudn't / SOL",
@@ -106,14 +114,6 @@
         "pnl_usd": -0.15605559959759507,
         "pnl_pct": -11.658437368842364,
         "exit_reason": "stop -6% hit (-9.8%)"
-      },
-      {
-        "book": "nov5",
-        "name": "CLAV / SOL",
-        "exit_ts": "2026-12-19T10:25:28Z",
-        "pnl_usd": -0.11532033924402854,
-        "pnl_pct": -8.585643523865096,
-        "exit_reason": "stop -6% hit (-6.8%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50597328990"
