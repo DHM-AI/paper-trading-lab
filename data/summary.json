@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:10:57Z",
+  "generated_at": "2026-12-20T18:21:12Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-20T16:19:25",
     "last_run_ended": "2026-12-20T16:17:51",
-    "seen": 2642,
-    "open_trades": 0,
+    "seen": 2646,
+    "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 610,
+        "trades": 612,
         "wins": 238,
-        "losses": 372,
-        "mean_net_pct": -4.4577,
-        "equity_usd": 54.8776,
-        "net_pct": -45.1224,
+        "losses": 374,
+        "mean_net_pct": -4.6444,
+        "equity_usd": 53.5337,
+        "net_pct": -46.4663,
         "late_exits": 0
       },
       "B": {
@@ -148,22 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Maomi",
-        "logged_at": "2026-12-20T16:09:26",
-        "net": -0.5598,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 306
-      },
-      {
-        "symbol": "SI",
-        "logged_at": "2026-12-20T16:17:30",
-        "net": 0.5018,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 301
-      },
       {
         "symbol": "mew",
         "logged_at": "2026-12-20T16:27:44",
@@ -209,6 +193,22 @@
         "logged_at": "2026-12-20T17:38:23",
         "net": -0.3999,
         "armB": true,
+        "late_exit": false,
+        "hold_s": 306
+      },
+      {
+        "symbol": "Simulations",
+        "logged_at": "2026-12-20T17:59:40",
+        "net": -0.4521,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 308
+      },
+      {
+        "symbol": "RATBRAIN",
+        "logged_at": "2026-12-20T18:21:06",
+        "net": -0.7794,
+        "armB": false,
         "late_exit": false,
         "hold_s": 306
       }
