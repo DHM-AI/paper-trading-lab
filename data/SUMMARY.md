@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-20T02:20:09Z UTC.
+Generated 2026-12-20T02:27:16Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-19T22:55:07, ended 2026-12-19T22:53:39. Seen mints 2551. Open holds 1.
+Last run started 2026-12-19T22:55:07, ended 2026-12-19T22:53:39. Seen mints 2554. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50550427888
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 564 | 219 | 345 | -4.27% | $58.55 | -41.45% | 0 |
+| A | 568 | 221 | 347 | -4.31% | $58.11 | -41.89% | 0 |
 | B | 63 | 32 | 31 | +27.73% | $139.16 | +39.16% | 0 |
 
 Recent exits:
 
+- 2026-12-20T02:20:06 NIKUMARU arm A net +33.31%
+- 2026-12-20T02:17:23 NULL403 arm A net -13.32%
+- 2026-12-20T02:11:58 DECLAUDE arm A net +7.38%
+- 2026-12-20T01:59:06 TFD arm A net -65.21%
 - 2026-12-20T01:50:50 $EVOL arm A net -93.18%
 - 2026-12-20T01:39:20 Imagine arm A net +14.75%
 - 2026-12-20T01:03:55 copy arm A net -62.88%
 - 2026-12-20T00:57:09 Chairo-cha arm A net -89.60%
-- 2026-12-20T00:50:36 ataky arm A net -80.20%
-- 2026-12-20T00:44:30 KISS arm A net -17.54%
-- 2026-12-20T00:33:19 LIPREADER arm A net +96.82%
-- 2026-12-20T00:28:14 Leroy arm A net -40.41%
 
 ## Trend
 

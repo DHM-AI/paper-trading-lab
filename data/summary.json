@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T02:20:09Z",
+  "generated_at": "2026-12-20T02:27:16Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-19T22:55:07",
     "last_run_ended": "2026-12-19T22:53:39",
-    "seen": 2551,
-    "open_trades": 1,
+    "seen": 2554,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 564,
-        "wins": 219,
-        "losses": 345,
-        "mean_net_pct": -4.2696,
-        "equity_usd": 58.5535,
-        "net_pct": -41.4465,
+        "trades": 568,
+        "wins": 221,
+        "losses": 347,
+        "mean_net_pct": -4.3061,
+        "equity_usd": 58.1055,
+        "net_pct": -41.8945,
         "late_exits": 0
       },
       "B": {
@@ -148,38 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "Leroy",
-        "logged_at": "2026-12-20T00:28:14",
-        "net": -0.4041,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
-      {
-        "symbol": "LIPREADER",
-        "logged_at": "2026-12-20T00:33:19",
-        "net": 0.9682,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
-      {
-        "symbol": "KISS",
-        "logged_at": "2026-12-20T00:44:30",
-        "net": -0.1754,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
-      {
-        "symbol": "ataky",
-        "logged_at": "2026-12-20T00:50:36",
-        "net": -0.802,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
       {
         "symbol": "Chairo-cha",
         "logged_at": "2026-12-20T00:57:09",
@@ -211,6 +179,38 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 304
+      },
+      {
+        "symbol": "TFD",
+        "logged_at": "2026-12-20T01:59:06",
+        "net": -0.6521,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "DECLAUDE",
+        "logged_at": "2026-12-20T02:11:58",
+        "net": 0.0738,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "NULL403",
+        "logged_at": "2026-12-20T02:17:23",
+        "net": -0.1332,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
+      },
+      {
+        "symbol": "NIKUMARU",
+        "logged_at": "2026-12-20T02:20:06",
+        "net": 0.3331,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 305
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50550427888"
