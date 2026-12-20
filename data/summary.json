@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:10:49Z",
+  "generated_at": "2026-12-20T08:14:13Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,41 +121,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-20T04:41:40",
     "last_run_ended": "2026-12-20T04:40:10",
-    "seen": 2588,
+    "seen": 2590,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 582,
+        "trades": 583,
         "wins": 226,
-        "losses": 356,
-        "mean_net_pct": -4.1958,
-        "equity_usd": 58.0792,
-        "net_pct": -41.9208,
+        "losses": 357,
+        "mean_net_pct": -4.2377,
+        "equity_usd": 57.7466,
+        "net_pct": -42.2534,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 63,
+        "trades": 64,
         "wins": 32,
-        "losses": 31,
-        "mean_net_pct": 27.7302,
-        "equity_usd": 139.1578,
-        "net_pct": 39.1578,
+        "losses": 32,
+        "mean_net_pct": 26.8495,
+        "equity_usd": 138.361,
+        "net_pct": 38.361,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "NOSAAS",
-        "logged_at": "2026-12-20T04:54:56",
-        "net": 0.7673,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 312
-      },
       {
         "symbol": "HUMAN",
         "logged_at": "2026-12-20T05:33:58",
@@ -209,6 +201,14 @@
         "logged_at": "2026-12-20T07:41:35",
         "net": 1.7484,
         "armB": false,
+        "late_exit": false,
+        "hold_s": 312
+      },
+      {
+        "symbol": "KISS",
+        "logged_at": "2026-12-20T08:07:53",
+        "net": -0.2863,
+        "armB": true,
         "late_exit": false,
         "hold_s": 312
       }
