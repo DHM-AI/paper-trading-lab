@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:04:17Z",
+  "generated_at": "2026-12-20T07:13:28Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-20T04:41:40",
     "last_run_ended": "2026-12-20T04:40:10",
-    "seen": 2581,
+    "seen": 2585,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 580,
+        "trades": 581,
         "wins": 225,
-        "losses": 355,
-        "mean_net_pct": -4.5006,
-        "equity_usd": 56.1893,
-        "net_pct": -43.8107,
+        "losses": 356,
+        "mean_net_pct": -4.5039,
+        "equity_usd": 56.1169,
+        "net_pct": -43.8831,
         "late_exits": 0
       },
       "B": {
@@ -148,14 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "ALVIS",
-        "logged_at": "2026-12-20T04:15:43",
-        "net": -0.9022,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 305
-      },
       {
         "symbol": "TPB",
         "logged_at": "2026-12-20T04:37:28",
@@ -208,6 +200,14 @@
         "symbol": "ROGENTS",
         "logged_at": "2026-12-20T06:39:50",
         "net": -0.1971,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 312
+      },
+      {
+        "symbol": "POOP",
+        "logged_at": "2026-12-20T06:52:08",
+        "net": -0.0645,
         "armB": false,
         "late_exit": false,
         "hold_s": 312
