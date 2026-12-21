@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-21T06:25:57Z UTC.
+Generated 2026-12-21T06:26:51Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $35.79 from $80.00 (-55.26%). Closed 125 (wins 6, losses 119), open 2. Realized PnL $-45.83. Fees $5.79.
+Combined equity $35.59 from $80.00 (-55.51%). Closed 126 (wins 6, losses 120), open 1. Realized PnL $-46.09. Fees $5.84.
 
 Last run started 2026-12-21T01:14:07Z, ended n/a.
 
@@ -17,15 +17,15 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/507
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | dec12 | $40.00 | $1.30 | -96.76% | 93 | 4 | 89 | 0 |
-| nov5 | $40.00 | $34.49 | -13.76% | 32 | 2 | 30 | 2 |
+| nov5 | $40.00 | $34.29 | -14.26% | 33 | 2 | 31 | 1 |
 
 Open paper positions:
 
 - 2026-12-18T16:02:27Z nov5 USFF / SOL size $1.44
-- 2026-12-21T05:24:28Z nov5 SOLC / SOL size $1.26
 
 Recent closes:
 
+- 2026-12-21T06:24:36Z nov5 SOLC / SOL pnl $-0.26 (-20.90%) stop -6% hit (-19.0%)
 - 2026-12-21T02:04:44Z nov5 Dariowa / SOL pnl $-0.16 (-12.84%) stop -6% hit (-11.0%)
 - 2026-12-21T01:01:19Z nov5 SCLAUDE / SOL pnl $-0.33 (-25.69%) stop -6% hit (-23.8%)
 - 2026-12-20T13:39:29Z nov5 OS / SOL pnl $-0.11 (-8.94%) stop -6% hit (-7.0%)
@@ -33,7 +33,6 @@ Recent closes:
 - 2026-12-20T03:29:54Z nov5 Claudn't / SOL pnl $-0.29 (-22.39%) stop -6% hit (-20.5%)
 - 2026-12-19T23:06:39Z nov5 SixM / SOL pnl $-0.21 (-15.85%) stop -6% hit (-14.0%)
 - 2026-12-19T21:22:09Z nov5 INSTAR / SOL pnl $-0.14 (-10.88%) stop -6% hit (-9.0%)
-- 2026-12-19T20:43:11Z nov5 PUMPTRACK / SOL pnl $-0.18 (-13.38%) stop -6% hit (-11.5%)
 
 ## Memecoin graduation
 

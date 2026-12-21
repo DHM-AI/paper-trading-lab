@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-21T06:25:57Z",
+  "generated_at": "2026-12-21T06:26:51Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 35.7919,
-    "net_pct": -55.2601,
-    "closed_trades": 125,
+    "equity_usd": 35.5919,
+    "net_pct": -55.5101,
+    "closed_trades": 126,
     "wins": 6,
-    "losses": 119,
-    "open_trades": 2,
-    "realized_pnl_usd": -45.8259,
-    "fees_usd": 5.7931,
+    "losses": 120,
+    "open_trades": 1,
+    "realized_pnl_usd": -46.0885,
+    "fees_usd": 5.841,
     "last_run_started": "2026-12-21T01:14:07Z",
     "last_run_ended": null,
     "books": {
@@ -25,20 +25,20 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-21T05:55:42Z"
+        "equity_ts": "2026-12-21T06:26:49Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 34.4945,
-        "net_pct": -13.7637,
-        "closed_trades": 32,
+        "equity_usd": 34.2945,
+        "net_pct": -14.2637,
+        "closed_trades": 33,
         "wins": 2,
-        "losses": 30,
-        "open_trades": 2,
-        "realized_pnl_usd": -7.1233,
-        "fees_usd": 1.4902,
-        "equity_ts": "2026-12-21T05:55:42Z"
+        "losses": 31,
+        "open_trades": 1,
+        "realized_pnl_usd": -7.3859,
+        "fees_usd": 1.5381,
+        "equity_ts": "2026-12-21T06:26:49Z"
       }
     },
     "open_positions": [
@@ -48,16 +48,17 @@
         "mint": "d5uta73dmjDdqSkjXKtToxDhXNA1Vnvs5N1uyyZpump",
         "entry_ts": "2026-12-18T16:02:27Z",
         "size_usd": 1.4359688900023746
-      },
-      {
-        "book": "nov5",
-        "name": "SOLC / SOL",
-        "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-        "entry_ts": "2026-12-21T05:24:28Z",
-        "size_usd": 1.256719972051637
       }
     ],
     "recent_closes": [
+      {
+        "book": "nov5",
+        "name": "SOLC / SOL",
+        "exit_ts": "2026-12-21T06:24:36Z",
+        "pnl_usd": -0.2626500316658317,
+        "pnl_pct": -20.899646500966064,
+        "exit_reason": "stop -6% hit (-19.0%)"
+      },
       {
         "book": "nov5",
         "name": "Dariowa / SOL",
@@ -113,14 +114,6 @@
         "pnl_usd": -0.1428512195782143,
         "pnl_pct": -10.881754643833098,
         "exit_reason": "stop -6% hit (-9.0%)"
-      },
-      {
-        "book": "nov5",
-        "name": "PUMPTRACK / SOL",
-        "exit_ts": "2026-12-19T20:43:11Z",
-        "pnl_usd": -0.17657310227182424,
-        "pnl_pct": -13.378554448001163,
-        "exit_reason": "stop -6% hit (-11.5%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50705969775"
