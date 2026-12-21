@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:24:37Z",
+  "generated_at": "2026-12-21T05:25:25Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -128,18 +128,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-21T03:54:02",
     "last_run_ended": "2026-12-21T03:52:43",
-    "seen": 2739,
-    "open_trades": 1,
+    "seen": 2740,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 668,
-        "wins": 260,
+        "trades": 669,
+        "wins": 261,
         "losses": 408,
-        "mean_net_pct": -4.6323,
-        "equity_usd": 50.7577,
-        "net_pct": -49.2423,
+        "mean_net_pct": -4.288,
+        "equity_usd": 53.049,
+        "net_pct": -46.951,
         "late_exits": 0
       },
       "B": {
@@ -155,14 +155,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "SATOSHI",
-        "logged_at": "2026-12-21T02:09:55",
-        "net": 0.0272,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 312
-      },
       {
         "symbol": "Cyborg",
         "logged_at": "2026-12-21T02:28:33",
@@ -218,6 +210,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 310
+      },
+      {
+        "symbol": "OFFICENOUN",
+        "logged_at": "2026-12-21T04:57:00",
+        "net": 2.2571,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 321
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50724174284"
