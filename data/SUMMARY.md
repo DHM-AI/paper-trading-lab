@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-21T12:58:30Z UTC.
+Generated 2026-12-21T13:12:52Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-21T09:40:55, ended 2026-12-21T09:39:05. Seen mints 2778. Open holds 0.
+Last run started 2026-12-21T09:40:55, ended 2026-12-21T09:39:05. Seen mints 2781. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50772058211
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 688 | 268 | 420 | -4.03% | $54.02 | -45.98% | 0 |
+| A | 691 | 269 | 422 | -4.16% | $52.93 | -47.07% | 0 |
 | B | 82 | 39 | 43 | +20.79% | $137.95 | +37.95% | 0 |
 
 Recent exits:
 
+- 2026-12-21T13:04:52 ROBODATA arm A net -100.00%
+- 2026-12-21T13:04:52 Goonman arm A net -9.35%
+- 2026-12-21T13:01:07 Patience arm A net +8.66%
 - 2026-12-21T12:42:31 Pochi arm B net +22.38%
 - 2026-12-21T12:36:43 ASSEMBLY arm A net -49.31%
 - 2026-12-21T12:09:21 WoW arm A net -28.05%
 - 2026-12-21T11:16:55 COLONY arm A net +30.05%
 - 2026-12-21T11:02:47 POPCAT arm A net -18.56%
-- 2026-12-21T10:45:23 NETCOIN arm B net -7.54%
-- 2026-12-21T08:46:24 MIRIN arm A net +173.42%
-- 2026-12-21T08:33:17 Pickles arm A net -24.81%
 
 ## Trend
 
