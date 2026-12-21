@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-21T10:41:34Z UTC.
+Generated 2026-12-21T10:44:26Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $35.77 from $80.00 (-55.29%). Closed 127 (wins 7, losses 120), open 1. Realized PnL $-45.97. Fees $5.89.
+Combined equity $35.63 from $80.00 (-55.46%). Closed 128 (wins 7, losses 121), open 1. Realized PnL $-46.11. Fees $5.94.
 
 Last run started 2026-12-21T07:05:27Z, ended n/a.
 
@@ -17,7 +17,7 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/507
 | Book | Start | Equity | Net | Closed | Wins | Losses | Open |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | dec12 | $40.00 | $1.30 | -96.76% | 93 | 4 | 89 | 0 |
-| nov5 | $40.00 | $34.47 | -13.83% | 34 | 3 | 31 | 1 |
+| nov5 | $40.00 | $34.33 | -14.17% | 35 | 3 | 32 | 1 |
 
 Open paper positions:
 
@@ -25,6 +25,7 @@ Open paper positions:
 
 Recent closes:
 
+- 2026-12-21T10:25:05Z nov5 BANTHROPIC / SOL pnl $-0.15 (-11.67%) stop -6% hit (-9.8%)
 - 2026-12-21T07:46:45Z nov5 SPEPE / SOL pnl $0.12 (+9.73%) trailing stop (peak 28.6%, now 11.7%)
 - 2026-12-21T06:24:36Z nov5 SOLC / SOL pnl $-0.26 (-20.90%) stop -6% hit (-19.0%)
 - 2026-12-21T02:04:44Z nov5 Dariowa / SOL pnl $-0.16 (-12.84%) stop -6% hit (-11.0%)
@@ -32,7 +33,6 @@ Recent closes:
 - 2026-12-20T13:39:29Z nov5 OS / SOL pnl $-0.11 (-8.94%) stop -6% hit (-7.0%)
 - 2026-12-20T12:20:30Z nov5 e/opt / SOL pnl $-0.16 (-12.09%) stop -6% hit (-10.2%)
 - 2026-12-20T03:29:54Z nov5 Claudn't / SOL pnl $-0.29 (-22.39%) stop -6% hit (-20.5%)
-- 2026-12-19T23:06:39Z nov5 SixM / SOL pnl $-0.21 (-15.85%) stop -6% hit (-14.0%)
 
 ## Memecoin graduation
 

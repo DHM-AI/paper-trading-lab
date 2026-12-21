@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-21T10:41:34Z",
+  "generated_at": "2026-12-21T10:44:26Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 35.7666,
-    "net_pct": -55.2917,
-    "closed_trades": 127,
+    "equity_usd": 35.63,
+    "net_pct": -55.4625,
+    "closed_trades": 128,
     "wins": 7,
-    "losses": 120,
+    "losses": 121,
     "open_trades": 1,
-    "realized_pnl_usd": -45.9673,
-    "fees_usd": 5.8888,
+    "realized_pnl_usd": -46.1133,
+    "fees_usd": 5.9358,
     "last_run_started": "2026-12-21T07:05:27Z",
     "last_run_ended": null,
     "books": {
@@ -25,20 +25,20 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-21T10:13:03Z"
+        "equity_ts": "2026-12-21T10:44:15Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 34.4692,
-        "net_pct": -13.827,
-        "closed_trades": 34,
+        "equity_usd": 34.3326,
+        "net_pct": -14.1685,
+        "closed_trades": 35,
         "wins": 3,
-        "losses": 31,
+        "losses": 32,
         "open_trades": 1,
-        "realized_pnl_usd": -7.2647,
-        "fees_usd": 1.5859,
-        "equity_ts": "2026-12-21T10:13:03Z"
+        "realized_pnl_usd": -7.4107,
+        "fees_usd": 1.6329,
+        "equity_ts": "2026-12-21T10:44:15Z"
       }
     },
     "open_positions": [
@@ -51,6 +51,14 @@
       }
     ],
     "recent_closes": [
+      {
+        "book": "nov5",
+        "name": "BANTHROPIC / SOL",
+        "exit_ts": "2026-12-21T10:25:05Z",
+        "pnl_usd": -0.14601514965636275,
+        "pnl_pct": -11.671276798875292,
+        "exit_reason": "stop -6% hit (-9.8%)"
+      },
       {
         "book": "nov5",
         "name": "SPEPE / SOL",
@@ -106,14 +114,6 @@
         "pnl_usd": -0.29078786893397873,
         "pnl_pct": -22.389695894623173,
         "exit_reason": "stop -6% hit (-20.5%)"
-      },
-      {
-        "book": "nov5",
-        "name": "SixM / SOL",
-        "exit_ts": "2026-12-19T23:06:39Z",
-        "pnl_usd": -0.2071860955520985,
-        "pnl_pct": -15.85148899620434,
-        "exit_reason": "stop -6% hit (-14.0%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50748111947"
