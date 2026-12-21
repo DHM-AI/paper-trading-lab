@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:03:45Z",
+  "generated_at": "2026-12-21T00:09:12Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,57 +121,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-20T22:07:31",
     "last_run_ended": "2026-12-20T22:05:49",
-    "seen": 2695,
-    "open_trades": 0,
+    "seen": 2701,
+    "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 643,
-        "wins": 250,
-        "losses": 393,
-        "mean_net_pct": -4.2837,
-        "equity_usd": 54.3733,
-        "net_pct": -45.6267,
+        "trades": 646,
+        "wins": 251,
+        "losses": 395,
+        "mean_net_pct": -4.3892,
+        "equity_usd": 53.4895,
+        "net_pct": -46.5105,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 77,
-        "wins": 36,
+        "trades": 78,
+        "wins": 37,
         "losses": 41,
-        "mean_net_pct": 21.5214,
-        "equity_usd": 136.6569,
-        "net_pct": 36.6569,
+        "mean_net_pct": 21.6237,
+        "equity_usd": 137.4631,
+        "net_pct": 37.4631,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "CHEF",
-        "logged_at": "2026-12-20T23:03:25",
-        "net": -0.863,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
-      {
-        "symbol": "Ethch",
-        "logged_at": "2026-12-20T23:04:27",
-        "net": 0.6382,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 313
-      },
-      {
-        "symbol": "EIM1",
-        "logged_at": "2026-12-20T23:14:01",
-        "net": 1.0552,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 314
-      },
       {
         "symbol": "Musk-rat",
         "logged_at": "2026-12-20T23:15:04",
@@ -211,6 +187,30 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 313
+      },
+      {
+        "symbol": "brrrrrr",
+        "logged_at": "2026-12-20T23:45:44",
+        "net": -0.2007,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 312
+      },
+      {
+        "symbol": "CARDONE",
+        "logged_at": "2026-12-21T00:00:00",
+        "net": -0.9041,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 312
+      },
+      {
+        "symbol": "Pumpai",
+        "logged_at": "2026-12-21T00:03:49",
+        "net": 0.295,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 312
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50683490388"
