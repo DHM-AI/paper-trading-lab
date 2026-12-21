@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:25:22Z",
+  "generated_at": "2026-12-21T01:40:21Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-20T22:07:31",
     "last_run_ended": "2026-12-20T22:05:49",
-    "seen": 2711,
-    "open_trades": 1,
+    "seen": 2716,
+    "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 652,
-        "wins": 254,
-        "losses": 398,
-        "mean_net_pct": -4.3508,
-        "equity_usd": 53.4648,
-        "net_pct": -46.5352,
+        "trades": 657,
+        "wins": 256,
+        "losses": 401,
+        "mean_net_pct": -4.4844,
+        "equity_usd": 52.297,
+        "net_pct": -47.703,
         "late_exits": 0
       },
       "B": {
@@ -148,46 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "CARDONE",
-        "logged_at": "2026-12-21T00:00:00",
-        "net": -0.9041,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 312
-      },
-      {
-        "symbol": "Pumpai",
-        "logged_at": "2026-12-21T00:03:49",
-        "net": 0.295,
-        "armB": true,
-        "late_exit": false,
-        "hold_s": 312
-      },
-      {
-        "symbol": "Monchy",
-        "logged_at": "2026-12-21T00:13:45",
-        "net": -0.1,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 303
-      },
-      {
-        "symbol": "SOLC",
-        "logged_at": "2026-12-21T00:33:53",
-        "net": 0.466,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
-      {
-        "symbol": "DAUGHTER",
-        "logged_at": "2026-12-21T00:35:37",
-        "net": 0.1528,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
       {
         "symbol": "Edenfall",
         "logged_at": "2026-12-21T00:42:00",
@@ -208,6 +168,46 @@
         "symbol": "DOOMCAT",
         "logged_at": "2026-12-21T01:02:30",
         "net": 0.3029,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "Tree",
+        "logged_at": "2026-12-21T01:13:25",
+        "net": -0.736,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 301
+      },
+      {
+        "symbol": "PROBE",
+        "logged_at": "2026-12-21T01:21:24",
+        "net": -0.1503,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 312
+      },
+      {
+        "symbol": "OPENFACE",
+        "logged_at": "2026-12-21T01:25:13",
+        "net": -0.5231,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "HIBIDI",
+        "logged_at": "2026-12-21T01:27:39",
+        "net": 0.2442,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 313
+      },
+      {
+        "symbol": "BEACH",
+        "logged_at": "2026-12-21T01:32:10",
+        "net": 0.0701,
         "armB": false,
         "late_exit": false,
         "hold_s": 313
