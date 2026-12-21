@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-21T00:54:18Z",
+  "generated_at": "2026-12-21T01:06:19Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 36.1604,
-    "net_pct": -54.7995,
-    "closed_trades": 123,
+    "equity_usd": 35.8219,
+    "net_pct": -55.2226,
+    "closed_trades": 124,
     "wins": 6,
-    "losses": 117,
+    "losses": 118,
     "open_trades": 1,
-    "realized_pnl_usd": -45.3358,
-    "fees_usd": 5.6978,
+    "realized_pnl_usd": -45.6637,
+    "fees_usd": 5.7454,
     "last_run_started": "2026-12-20T19:21:55Z",
     "last_run_ended": null,
     "books": {
@@ -25,20 +25,20 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-21T00:34:47Z"
+        "equity_ts": "2026-12-21T01:06:08Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 34.863,
-        "net_pct": -12.8425,
-        "closed_trades": 30,
+        "equity_usd": 34.5245,
+        "net_pct": -13.6887,
+        "closed_trades": 31,
         "wins": 2,
-        "losses": 28,
+        "losses": 29,
         "open_trades": 1,
-        "realized_pnl_usd": -6.6332,
-        "fees_usd": 1.3949,
-        "equity_ts": "2026-12-21T00:34:47Z"
+        "realized_pnl_usd": -6.9611,
+        "fees_usd": 1.4425,
+        "equity_ts": "2026-12-21T01:06:08Z"
       }
     },
     "open_positions": [
@@ -51,6 +51,14 @@
       }
     ],
     "recent_closes": [
+      {
+        "book": "nov5",
+        "name": "SCLAUDE / SOL",
+        "exit_ts": "2026-12-21T01:01:19Z",
+        "pnl_usd": -0.3279111792498609,
+        "pnl_pct": -25.691871108022358,
+        "exit_reason": "stop -6% hit (-23.8%)"
+      },
       {
         "book": "nov5",
         "name": "OS / SOL",
@@ -106,14 +114,6 @@
         "pnl_usd": -0.1307400390537008,
         "pnl_pct": -9.866788646423789,
         "exit_reason": "stop -6% hit (-8.0%)"
-      },
-      {
-        "book": "nov5",
-        "name": "RATTLE / SOL",
-        "exit_ts": "2026-12-19T13:43:27Z",
-        "pnl_usd": -0.1817449892513993,
-        "pnl_pct": -13.641227391766472,
-        "exit_reason": "stop -6% hit (-11.8%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50668886406"
