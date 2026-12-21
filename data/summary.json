@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:58:14Z",
+  "generated_at": "2026-12-21T03:11:34Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-20T22:07:31",
     "last_run_ended": "2026-12-20T22:05:49",
-    "seen": 2724,
+    "seen": 2727,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 663,
+        "trades": 664,
         "wins": 259,
-        "losses": 404,
-        "mean_net_pct": -4.4784,
-        "equity_usd": 52.0503,
-        "net_pct": -47.9497,
+        "losses": 405,
+        "mean_net_pct": -4.5319,
+        "equity_usd": 51.634,
+        "net_pct": -48.366,
         "late_exits": 0
       },
       "B": {
@@ -148,14 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "HIBIDI",
-        "logged_at": "2026-12-21T01:27:39",
-        "net": 0.2442,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 313
-      },
       {
         "symbol": "BEACH",
         "logged_at": "2026-12-21T01:32:10",
@@ -211,6 +203,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 313
+      },
+      {
+        "symbol": "Orbit",
+        "logged_at": "2026-12-21T02:49:35",
+        "net": -0.3999,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 312
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50683490388"
