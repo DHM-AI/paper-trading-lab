@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-21T01:56:16Z UTC.
+Generated 2026-12-21T02:10:48Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-20T22:07:31, ended 2026-12-20T22:05:49. Seen mints 2716. Open holds 0.
+Last run started 2026-12-20T22:07:31, ended 2026-12-20T22:05:49. Seen mints 2720. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50683490388
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 657 | 256 | 401 | -4.48% | $52.30 | -47.70% | 0 |
-| B | 78 | 37 | 41 | +21.62% | $137.46 | +37.46% | 0 |
+| A | 661 | 258 | 403 | -4.42% | $52.56 | -47.44% | 0 |
+| B | 79 | 37 | 42 | +21.32% | $137.39 | +37.39% | 0 |
 
 Recent exits:
 
+- 2026-12-21T02:09:55 SATOSHI arm A net +2.72%
+- 2026-12-21T01:59:09 SLOP arm A net +56.44%
+- 2026-12-21T01:54:17 ETCHED arm B net -2.62%
+- 2026-12-21T01:51:50 hibidi arm A net -31.51%
 - 2026-12-21T01:32:10 BEACH arm A net +7.01%
 - 2026-12-21T01:27:39 HIBIDI arm A net +24.42%
 - 2026-12-21T01:25:13 OPENFACE arm A net -52.31%
 - 2026-12-21T01:21:24 PROBE arm A net -15.03%
-- 2026-12-21T01:13:25 Tree arm A net -73.60%
-- 2026-12-21T01:02:30 DOOMCAT arm A net +30.29%
-- 2026-12-21T00:50:41 YIELDER arm A net -1.32%
-- 2026-12-21T00:42:00 Edenfall arm A net -82.14%
 
 ## Trend
 
