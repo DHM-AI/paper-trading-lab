@@ -272,5 +272,30 @@ class SyncGuardWiringTest(unittest.TestCase):
         self.assertLess(guard_at, commit_at)
 
 
+class CapAndStopWorkflowTest(unittest.TestCase):
+    def test_workflow_cancels_paused_runs_then_caps_data(self):
+        path = os.path.join(ROOT, ".github", "workflows", "cap-and-stop-paused.yml")
+        with open(path, encoding="utf-8") as fh:
+            text = fh.read()
+        self.assertIn("workflow_dispatch:", text)
+        self.assertIn("branches: [main]", text)
+        self.assertIn(".github/workflows/cap-and-stop-paused.yml", text)
+        self.assertIn("actions: write", text)
+        self.assertIn("contents: write", text)
+        self.assertIn("corki.yml", text)
+        self.assertIn("memecoin.yml", text)
+        self.assertIn("cap_data_files.py cap-and-guard", text)
+        self.assertIn("pull --rebase origin data", text)
+        for name in (
+            "stocks-paper.yml",
+            "options-paper.yml",
+            "trend.yml",
+            "carry.yml",
+            "predmarket.yml",
+            "tests.yml",
+        ):
+            self.assertNotIn(name, text)
+
+
 if __name__ == "__main__":
     unittest.main()
