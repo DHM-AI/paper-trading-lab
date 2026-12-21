@@ -2,13 +2,13 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-21T14:43:20Z UTC.
+Generated 2026-12-21T14:44:30Z UTC.
 
 ## Corki
 
 Two books share one SQLite file. Equity is cash plus the last marked value of open paper positions. Net % is equity versus that book's starting cash. When the timer ends, open positions stay in the database and the next run continues them.
 
-Combined equity $35.73 from $80.00 (-55.34%). Closed 128 (wins 7, losses 121), open 1. Realized PnL $-46.11. Fees $5.94.
+Combined equity $35.72 from $80.00 (-55.34%). Closed 128 (wins 7, losses 121), open 1. Realized PnL $-46.11. Fees $5.94.
 
 Last run started 2026-12-21T12:57:21Z, ended n/a.
 
