@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:42:43Z",
+  "generated_at": "2026-12-21T07:56:54Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -128,18 +128,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-21T03:54:02",
     "last_run_ended": "2026-12-21T03:52:43",
-    "seen": 2754,
+    "seen": 2758,
     "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 676,
-        "wins": 263,
+        "trades": 677,
+        "wins": 264,
         "losses": 413,
-        "mean_net_pct": -4.4804,
-        "equity_usd": 51.3678,
-        "net_pct": -48.6322,
+        "mean_net_pct": -4.4101,
+        "equity_usd": 51.8109,
+        "net_pct": -48.1891,
         "late_exits": 0
       },
       "B": {
@@ -155,14 +155,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "OFFICENOUN",
-        "logged_at": "2026-12-21T04:57:00",
-        "net": 2.2571,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 321
-      },
       {
         "symbol": "neuron",
         "logged_at": "2026-12-21T05:48:34",
@@ -218,6 +210,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 310
+      },
+      {
+        "symbol": "Timoth\u00e9e",
+        "logged_at": "2026-12-21T07:27:25",
+        "net": 0.4313,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 301
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50724174284"

@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-21T07:42:43Z UTC.
+Generated 2026-12-21T07:56:54Z UTC.
 
 ## Corki
 
@@ -39,17 +39,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-21T03:54:02, ended 2026-12-21T03:52:43. Seen mints 2754. Open holds 1.
+Last run started 2026-12-21T03:54:02, ended 2026-12-21T03:52:43. Seen mints 2758. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50724174284
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 676 | 263 | 413 | -4.48% | $51.37 | -48.63% | 0 |
+| A | 677 | 264 | 413 | -4.41% | $51.81 | -48.19% | 0 |
 | B | 80 | 38 | 42 | +21.12% | $137.55 | +37.55% | 0 |
 
 Recent exits:
 
+- 2026-12-21T07:27:25 Timothée arm A net +43.13%
 - 2026-12-21T07:12:45 Timothée arm A net -83.51%
 - 2026-12-21T07:07:56 $SLAB arm A net -28.95%
 - 2026-12-21T07:00:19 Quant arm A net +8.57%
@@ -57,7 +58,6 @@ Recent exits:
 - 2026-12-21T06:24:32 DARKPOOL arm A net -35.03%
 - 2026-12-21T05:54:27 BETKOIN arm A net -12.26%
 - 2026-12-21T05:48:34 neuron arm A net -14.55%
-- 2026-12-21T04:57:00 OFFICENOUN arm A net +225.71%
 
 ## Trend
 
