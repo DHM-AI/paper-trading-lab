@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:29:22Z",
+  "generated_at": "2026-12-21T13:43:02Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-21T09:40:55",
     "last_run_ended": "2026-12-21T09:39:05",
-    "seen": 2781,
+    "seen": 2782,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 691,
+        "trades": 692,
         "wins": 269,
-        "losses": 422,
-        "mean_net_pct": -4.1566,
-        "equity_usd": 52.9335,
-        "net_pct": -47.0665,
+        "losses": 423,
+        "mean_net_pct": -4.2015,
+        "equity_usd": 52.5611,
+        "net_pct": -47.4389,
         "late_exits": 0
       },
       "B": {
@@ -148,14 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "POPCAT",
-        "logged_at": "2026-12-21T11:02:47",
-        "net": -0.1856,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 307
-      },
       {
         "symbol": "COLONY",
         "logged_at": "2026-12-21T11:16:55",
@@ -208,6 +200,14 @@
         "symbol": "ROBODATA",
         "logged_at": "2026-12-21T13:04:52",
         "net": -1.0,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 307
+      },
+      {
+        "symbol": "MTRA",
+        "logged_at": "2026-12-21T13:24:30",
+        "net": -0.3518,
         "armB": false,
         "late_exit": false,
         "hold_s": 307
