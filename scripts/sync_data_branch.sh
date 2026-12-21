@@ -101,6 +101,7 @@ overlay() {
     if [ -f "$ROOT/bots/corki/data/paper.db" ]; then
       backup_sqlite "$ROOT/bots/corki/data/paper.db" "$WT/data/corki/paper.db"
       # GitHub rejects the push once this file passes 100MB. Trim the copy only.
+      # cap_data_files.py later enforces a strict <50MB cap on every published file.
       python3 "$ROOT/scripts/shrink_corki_db.py" "$WT/data/corki/paper.db"
     fi
     copy_file "$ROOT/bots/corki/data/bot.log" "$WT/data/corki/bot.log"
@@ -210,7 +211,9 @@ cmd_commit() {
     prepare_worktree create
     overlay "$bot"
     write_summary "$bot"
+    python3 "$ROOT/scripts/cap_data_files.py" cap-and-guard "$WT/data"
     git -C "$WT" add -A
+    python3 "$ROOT/scripts/cap_data_files.py" guard "$WT/data"
     if git -C "$WT" diff --cached --quiet; then
       echo "no state changes"
       return 0

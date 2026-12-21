@@ -20,7 +20,7 @@ Key test-set results (mean net per trade, win rate, n):
 - Best rule on train: buy/sell volume ratio over the prior 5 min > 1.5, exit at 5 min. Train +5.4% (n=230); **test +9.6% mean, median -1.1%, 49.2% win, n=183**; stress +8.0%; bankroll at 2% per trade +40% on the test set. This is 1 hit out of 49 filter/exit combinations, the mean is driven by a few big winners (the median is negative), and price data comes from the Jupiter API at 20 s sampling. Fills in a crashing pool can be much worse. Treat it as a hypothesis, not an edge.
 - 1-hour holds and every take-profit rule lost on both train and test for every filter. 15-minute results were mixed (negative on train, some positive on test).
 
-Live paper forward test: `live_paper.py` runs on GitHub Actions for about 5h45m every 6 hours and appends to `live_paper_log.jsonl` on the `data` branch.
+Live paper forward test: `live_paper.py` can run on GitHub Actions for about 5h45m and appends to `live_paper_log.jsonl` on the `data` branch. The workflow is paused and starts only from a manual `workflow_dispatch`.
 
 - Arm A = every graduation the feed showed.
 - Arm B = 5-minute buy volume / sell volume > 1.5.

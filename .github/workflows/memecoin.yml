@@ -1,15 +1,17 @@
 name: Memecoin graduation paper
 
 on:
-  schedule:
-    # Every 6 hours. Scanning stops around 5h45m so in-flight 5-minute holds
-    # can exit and the job stays under the 6-hour limit.
-    # Minute 17, not 0. GitHub drops some schedules that fire at the top of the hour.
-    - cron: "17 */6 * * *"
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/memecoin.yml"
+  # Paused: unproven paper book. Cron, push auto-start, and self-requeue are off.
+  # Manual workflow_dispatch remains available.
+  # schedule:
+  #   # Every 6 hours. Scanning stops around 5h45m so in-flight 5-minute holds
+  #   # can exit and the job stays under the 6-hour limit.
+  #   # Minute 17, not 0. GitHub drops some schedules that fire at the top of the hour.
+  #   - cron: "17 */6 * * *"
+  # push:
+  #   branches: [main]
+  #   paths:
+  #     - ".github/workflows/memecoin.yml"
   workflow_dispatch:
     inputs:
       minutes:
@@ -19,7 +21,6 @@ on:
 
 permissions:
   contents: write
-  actions: write
 
 concurrency:
   group: memecoin-paper
@@ -71,27 +72,3 @@ jobs:
           bash scripts/sync_data_branch.sh commit memecoin
           git fetch origin data
           git log -1 --format='%H %s' origin/data
-
-      # GITHUB_TOKEN pushes do not start on.push workflows. Dispatch does.
-      # Concurrency keeps the queued run from overlapping this one.
-      - name: Queue the next run
-        if: always() && (steps.paper.outcome == 'success' || steps.paper.outcome == 'failure')
-        env:
-          GH_TOKEN: ${{ github.token }}
-          PAPER_OUTCOME: ${{ steps.paper.outcome }}
-        run: |
-          set -euo pipefail
-          elapsed=0
-          if started=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" --jq .run_started_at); then
-            elapsed=$(( $(date +%s) - $(date -d "$started" +%s) ))
-          fi
-          if [ "$PAPER_OUTCOME" != "success" ] && [ "$elapsed" -lt 1800 ]; then
-            echo "not chaining: outcome=${PAPER_OUTCOME} elapsed=${elapsed}s"
-            exit 0
-          fi
-          printf '%s\n' '{"ref":"main","inputs":{"minutes":"345"}}' \
-            | gh api --method POST \
-              -H "Accept: application/vnd.github+json" \
-              "/repos/${GITHUB_REPOSITORY}/actions/workflows/memecoin.yml/dispatches" \
-              --input -
-          echo "queued next memecoin run"
