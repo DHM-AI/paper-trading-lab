@@ -2671,3 +2671,12 @@ pushed origin data (corki)
 2026-12-21T01:33:34Z heartbeat {'dec12': 1.3, 'nov5': 31.58} open {'dec12': 0, 'nov5': 1}
 2026-12-21T01:40:46Z heartbeat {'dec12': 1.3, 'nov5': 31.58} open {'dec12': 0, 'nov5': 1}
 2026-12-21T01:45:34Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db
+2026-12-21T01:45:44Z checkpoint hook 0
+2026-12-21T01:47:51Z heartbeat {'dec12': 1.3, 'nov5': 31.58} open {'dec12': 0, 'nov5': 1}
+2026-12-21T01:49:03Z [nov5] BUY Dariowa / SOL USD 1.26 score=74.3 info={'decimals': 6, 'roundtrip_pct': -1.9, 'real_top10_pct': 3.6, 'insider_pct': 0, 'dev_pct': 0.0, 'creator_history': 'none -> half size', 'chase_pct': -27.09, 'impact_pct': 0.83, 'ages_s': {'1_authority': 2.4, '2_sell_sim': 1.2, '3_liquidity': 0.9, '4_holders': 0.9, '5_creator': 0.9, '6_impact_chase': 0.0}}
+2026-12-21T01:55:06Z heartbeat {'dec12': 1.3, 'nov5': 30.29} open {'dec12': 0, 'nov5': 2}
+2026-12-21T02:02:14Z heartbeat {'dec12': 1.3, 'nov5': 30.29} open {'dec12': 0, 'nov5': 2}
+2026-12-21T02:04:44Z [nov5] SELL Dariowa / SOL pnl USD -0.16 (-12.8%) stop -6% hit (-11.0%) bal=31.42
+2026-12-21T02:09:26Z heartbeat {'dec12': 1.3, 'nov5': 31.42} open {'dec12': 0, 'nov5': 1}
+2026-12-21T02:16:38Z heartbeat {'dec12': 1.3, 'nov5': 31.42} open {'dec12': 0, 'nov5': 1}
+2026-12-21T02:16:38Z checkpoint snapshot /home/runner/work/paper-trading-lab/paper-trading-lab/bots/corki/data/paper.snapshot.db

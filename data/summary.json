@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-21T02:13:56Z",
+  "generated_at": "2026-12-21T02:16:44Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 35.8496,
-    "net_pct": -55.188,
-    "closed_trades": 124,
+    "equity_usd": 35.7106,
+    "net_pct": -55.3617,
+    "closed_trades": 125,
     "wins": 6,
-    "losses": 118,
+    "losses": 119,
     "open_trades": 1,
-    "realized_pnl_usd": -45.6637,
-    "fees_usd": 5.7454,
+    "realized_pnl_usd": -45.8259,
+    "fees_usd": 5.7931,
     "last_run_started": "2026-12-21T01:14:07Z",
     "last_run_ended": null,
     "books": {
@@ -25,20 +25,20 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-21T01:45:34Z"
+        "equity_ts": "2026-12-21T02:16:38Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 34.5522,
-        "net_pct": -13.6195,
-        "closed_trades": 31,
+        "equity_usd": 34.4132,
+        "net_pct": -13.967,
+        "closed_trades": 32,
         "wins": 2,
-        "losses": 29,
+        "losses": 30,
         "open_trades": 1,
-        "realized_pnl_usd": -6.9611,
-        "fees_usd": 1.4425,
-        "equity_ts": "2026-12-21T01:45:34Z"
+        "realized_pnl_usd": -7.1233,
+        "fees_usd": 1.4902,
+        "equity_ts": "2026-12-21T02:16:38Z"
       }
     },
     "open_positions": [
@@ -51,6 +51,14 @@
       }
     ],
     "recent_closes": [
+      {
+        "book": "nov5",
+        "name": "Dariowa / SOL",
+        "exit_ts": "2026-12-21T02:04:44Z",
+        "pnl_usd": -0.1621566539184999,
+        "pnl_pct": -12.836910475401778,
+        "exit_reason": "stop -6% hit (-11.0%)"
+      },
       {
         "book": "nov5",
         "name": "SCLAUDE / SOL",
@@ -106,14 +114,6 @@
         "pnl_usd": -0.17657310227182424,
         "pnl_pct": -13.378554448001163,
         "exit_reason": "stop -6% hit (-11.5%)"
-      },
-      {
-        "book": "nov5",
-        "name": "BAWK / SOL",
-        "exit_ts": "2026-12-19T20:02:16Z",
-        "pnl_usd": -0.1307400390537008,
-        "pnl_pct": -9.866788646423789,
-        "exit_reason": "stop -6% hit (-8.0%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50705969775"
