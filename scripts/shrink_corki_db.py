@@ -1,23 +1,32 @@
 #!/usr/bin/env python3
 """Shrink a published Corki paper.db so GitHub will accept the push.
 
-GitHub rejects files over 100MB. Corki's sqlite file is mostly scout noise:
-pool snapshots and KILL/SKIP decisions. Those grow about half a megabyte an
-hour. Trades, equity, runs, and buy/reject rows are the paper account, so
-they stay. Tokens that still have a trade stay too.
+GitHub rejects files over 100MB. Published paper files are kept strictly
+under 50MB. Corki's sqlite file is mostly scout noise: pool snapshots and
+KILL/SKIP decisions. Those grow about half a megabyte an hour. Trades,
+equity, runs, and buy/reject rows are the paper account, so they stay.
+Tokens that still have a trade stay too.
 
 The live desk is not modified. scripts/sync_data_branch.sh runs this on the
-copy that gets committed.
+copy that gets committed, then cap_data_files.py enforces the 50MB cap on
+every file in the data snapshot.
 """
+import os
 import sqlite3
 import sys
 from datetime import datetime, timedelta, timezone
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)
+
+from scripts.cap_data_files import HARD_CAP_BYTES, TARGET_BYTES, cap_sqlite_file
+
 KEEP_DAYS = 2
 
 
-def shrink(path, now=None, keep_days=KEEP_DAYS):
-    """Drop scout rows older than keep_days and vacuum the file."""
+def shrink(path, now=None, keep_days=KEEP_DAYS, target_bytes=TARGET_BYTES, hard_cap_bytes=HARD_CAP_BYTES):
+    """Drop scout rows older than keep_days, then prune until under the size cap."""
     moment = now or datetime.now(timezone.utc)
     if moment.tzinfo is None:
         moment = moment.replace(tzinfo=timezone.utc)
@@ -41,6 +50,7 @@ def shrink(path, now=None, keep_days=KEEP_DAYS):
         conn.execute("vacuum")
     finally:
         conn.close()
+    cap_sqlite_file(path, target_bytes=target_bytes, hard_cap_bytes=hard_cap_bytes)
     return cutoff
 
 

@@ -4,6 +4,8 @@ Seven paper books run on GitHub Actions. They do not place orders, hold a wallet
 
 The machines these bots used to run on would sleep, which froze the paper books and made the results useless. Here each bot is a workflow that runs for just under six hours, writes its state to the `data` branch, and the next run picks that state up. GitHub's job limit is six hours, so a run stops itself around 5h50m (Corki) or 5h45m plus the last 5-minute holds (memecoin graduation) and the following cron starts the next one. There is a gap of about ten minutes between runs, plus whatever delay GitHub adds to the schedule.
 
+Corki and memecoin graduation are paused: their workflows no longer run on a cron, on a push, or by chaining the next `workflow_dispatch`. They can still be started by hand from the Actions tab.
+
 ## Where the results are
 
 State is committed to the **`data` branch**, not `main`. `main` only has the code.
@@ -24,6 +26,8 @@ After the first run, read:
 - `data/options/options_state.json`, `data/options/options_log.jsonl`, and `data/options/options_equity.csv` for the $100,000 SPY debit-spread book
 
 `SUMMARY.md` is rewritten at every checkpoint (about every 30 minutes for the long jobs, and at the end of every short job) and again when the job exits.
+
+Every file published to `data` is kept strictly under 50 MB (target 45 MB). SQLite copies are pruned and vacuumed, logs/JSONL/CSV are tail-truncated on line boundaries, and `scripts/sync_data_branch.sh` refuses to commit a snapshot that still has a file at or above 50 MB.
 
 ### Corki equity
 
@@ -70,17 +74,17 @@ Exits more than 90 seconds late are flagged `late_exit`. That happens when a job
 
 | Workflow | Backup cron (UTC) | Default length | Concurrency group |
 | --- | --- | --- | --- |
-| [Corki paper](.github/workflows/corki.yml) | minute 17, every 6 hours | 350 min | `corki-paper` |
-| [Memecoin graduation paper](.github/workflows/memecoin.yml) | minute 17, every 6 hours | 345 min scan, then up to 5 min to finish holds | `memecoin-paper` |
+| [Corki paper](.github/workflows/corki.yml) | paused (manual `workflow_dispatch` only) | 350 min | `corki-paper` |
+| [Memecoin graduation paper](.github/workflows/memecoin.yml) | paused (manual `workflow_dispatch` only) | 345 min scan, then up to 5 min to finish holds | `memecoin-paper` |
 | [Trend paper](.github/workflows/trend.yml) | minute 17, every hour | one daily decision, a few minutes | `trend-paper` |
 | [Carry paper](.github/workflows/carry.yml) | minute 17, every hour | one funding pass, a few minutes | `carry-paper` |
 | [Prediction market paper](.github/workflows/predmarket.yml) | minute 17, every 6 hours | 345 min | `predmarket-paper` |
 | [Stocks paper](.github/workflows/stocks-paper.yml) | 21:40 and 23:40 UTC, weekdays | one daily decision, a few minutes | `stocks-paper` |
 | [Options paper](.github/workflows/options-paper.yml) | 15:05, 17:05, 19:05, and 21:35 UTC, weekdays | one chain pass, a few minutes | `options-paper` |
 
-The cron is only a backup for the three long jobs. GitHub created no `schedule` runs for the first copy of the Corki and memecoin workflows. Those two, and the prediction-market logger, ask GitHub to queue the next run when the paper step finishes a normal session, or any session that lasted at least 30 minutes. That request uses the job's `GITHUB_TOKEN` (`actions: write`). A commit made with that token, including every commit on the `data` branch, does not start `on.push` workflows, so the paper books cannot loop by saving state. The concurrency group holds the queued run until the current one exits. Trend, carry, stocks, and options are short jobs. They do not queue a follow-up, because a dispatch at the end would start the next pass immediately.
+The cron is only a backup for the long prediction-market job. That logger asks GitHub to queue the next run when the paper step finishes a normal session, or any session that lasted at least 30 minutes. That request uses the job's `GITHUB_TOKEN` (`actions: write`). A commit made with that token, including every commit on the `data` branch, does not start `on.push` workflows, so the paper books cannot loop by saving state. The concurrency group holds the queued run until the current one exits. Trend, carry, stocks, and options are short jobs. They do not queue a follow-up, because a dispatch at the end would start the next pass immediately. Corki and memecoin graduation stay paused until someone starts them with `workflow_dispatch`.
 
-Pushing a change to a workflow file on `main` also starts that bot. The Actions button can start one too. The minutes field on the long jobs is capped so a manual run stays under the 6-hour job limit. `cancel-in-progress` is false.
+Pushing a change to an active workflow file on `main` also starts that bot. The Actions button can start one too. The minutes field on the long jobs is capped so a manual run stays under the 6-hour job limit. `cancel-in-progress` is false.
 
 The jobs request `contents: write` and push checkpoints to `data` with the built-in `GITHUB_TOKEN`.
 
