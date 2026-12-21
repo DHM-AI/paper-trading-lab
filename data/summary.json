@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:27:25Z",
+  "generated_at": "2026-12-21T12:42:40Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,49 +121,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-21T09:40:55",
     "last_run_ended": "2026-12-21T09:39:05",
-    "seen": 2776,
+    "seen": 2778,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 686,
-        "wins": 267,
-        "losses": 419,
-        "mean_net_pct": -4.0009,
-        "equity_usd": 54.3164,
-        "net_pct": -45.6836,
+        "trades": 688,
+        "wins": 268,
+        "losses": 420,
+        "mean_net_pct": -4.0284,
+        "equity_usd": 54.0214,
+        "net_pct": -45.9786,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 81,
-        "wins": 38,
+        "trades": 82,
+        "wins": 39,
         "losses": 43,
-        "mean_net_pct": 20.7674,
-        "equity_usd": 137.3395,
-        "net_pct": 37.3395,
+        "mean_net_pct": 20.7871,
+        "equity_usd": 137.9542,
+        "net_pct": 37.9542,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "SO",
-        "logged_at": "2026-12-21T08:12:05",
-        "net": -0.0618,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
-      {
-        "symbol": "EIM1",
-        "logged_at": "2026-12-21T08:16:55",
-        "net": -0.0711,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 311
-      },
       {
         "symbol": "Pickles",
         "logged_at": "2026-12-21T08:33:17",
@@ -209,6 +193,22 @@
         "logged_at": "2026-12-21T12:09:21",
         "net": -0.2805,
         "armB": false,
+        "late_exit": false,
+        "hold_s": 307
+      },
+      {
+        "symbol": "ASSEMBLY",
+        "logged_at": "2026-12-21T12:36:43",
+        "net": -0.4931,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 307
+      },
+      {
+        "symbol": "Pochi",
+        "logged_at": "2026-12-21T12:42:31",
+        "net": 0.2238,
+        "armB": true,
         "late_exit": false,
         "hold_s": 307
       }
