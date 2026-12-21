@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-21T05:07:37Z",
+  "generated_at": "2026-12-21T05:24:37Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 35.7877,
-    "net_pct": -55.2654,
+    "equity_usd": 35.7132,
+    "net_pct": -55.3585,
     "closed_trades": 125,
     "wins": 6,
     "losses": 119,
-    "open_trades": 1,
+    "open_trades": 2,
     "realized_pnl_usd": -45.8259,
     "fees_usd": 5.7931,
     "last_run_started": "2026-12-21T01:14:07Z",
@@ -25,20 +25,20 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-21T04:53:22Z"
+        "equity_ts": "2026-12-21T05:24:31Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 34.4903,
-        "net_pct": -13.7743,
+        "equity_usd": 34.4158,
+        "net_pct": -13.9605,
         "closed_trades": 32,
         "wins": 2,
         "losses": 30,
-        "open_trades": 1,
+        "open_trades": 2,
         "realized_pnl_usd": -7.1233,
         "fees_usd": 1.4902,
-        "equity_ts": "2026-12-21T04:53:22Z"
+        "equity_ts": "2026-12-21T05:24:31Z"
       }
     },
     "open_positions": [
@@ -48,6 +48,13 @@
         "mint": "d5uta73dmjDdqSkjXKtToxDhXNA1Vnvs5N1uyyZpump",
         "entry_ts": "2026-12-18T16:02:27Z",
         "size_usd": 1.4359688900023746
+      },
+      {
+        "book": "nov5",
+        "name": "SOLC / SOL",
+        "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+        "entry_ts": "2026-12-21T05:24:28Z",
+        "size_usd": 1.256719972051637
       }
     ],
     "recent_closes": [
