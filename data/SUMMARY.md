@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-21T01:06:19Z UTC.
+Generated 2026-12-21T01:09:55Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-20T22:07:31, ended 2026-12-20T22:05:49. Seen mints 2705. Open holds 1.
+Last run started 2026-12-20T22:07:31, ended 2026-12-20T22:05:49. Seen mints 2711. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50683490388
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 649 | 253 | 396 | -4.29% | $54.04 | -45.96% | 0 |
+| A | 652 | 254 | 398 | -4.35% | $53.46 | -46.54% | 0 |
 | B | 78 | 37 | 41 | +21.62% | $137.46 | +37.46% | 0 |
 
 Recent exits:
 
+- 2026-12-21T01:02:30 DOOMCAT arm A net +30.29%
+- 2026-12-21T00:50:41 YIELDER arm A net -1.32%
+- 2026-12-21T00:42:00 Edenfall arm A net -82.14%
 - 2026-12-21T00:35:37 DAUGHTER arm A net +15.28%
 - 2026-12-21T00:33:53 SOLC arm A net +46.60%
 - 2026-12-21T00:13:45 Monchy arm A net -10.00%
 - 2026-12-21T00:03:49 Pumpai arm B net +29.50%
 - 2026-12-21T00:00:00 CARDONE arm A net -90.41%
-- 2026-12-20T23:45:44 brrrrrr arm A net -20.07%
-- 2026-12-20T23:34:33 GARY arm A net +20.96%
-- 2026-12-20T23:32:49 daughter arm A net -12.07%
 
 ## Trend
 
