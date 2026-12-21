@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-21T07:56:54Z",
+  "generated_at": "2026-12-21T08:08:30Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 35.6064,
-    "net_pct": -55.492,
-    "closed_trades": 126,
-    "wins": 6,
+    "equity_usd": 35.7653,
+    "net_pct": -55.2934,
+    "closed_trades": 127,
+    "wins": 7,
     "losses": 120,
-    "open_trades": 2,
-    "realized_pnl_usd": -46.0885,
-    "fees_usd": 5.841,
+    "open_trades": 1,
+    "realized_pnl_usd": -45.9673,
+    "fees_usd": 5.8888,
     "last_run_started": "2026-12-21T07:05:27Z",
     "last_run_ended": null,
     "books": {
@@ -25,20 +25,20 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-21T07:37:09Z"
+        "equity_ts": "2026-12-21T08:08:20Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 34.309,
-        "net_pct": -14.2275,
-        "closed_trades": 33,
-        "wins": 2,
+        "equity_usd": 34.4679,
+        "net_pct": -13.8302,
+        "closed_trades": 34,
+        "wins": 3,
         "losses": 31,
-        "open_trades": 2,
-        "realized_pnl_usd": -7.3859,
-        "fees_usd": 1.5381,
-        "equity_ts": "2026-12-21T07:37:09Z"
+        "open_trades": 1,
+        "realized_pnl_usd": -7.2647,
+        "fees_usd": 1.5859,
+        "equity_ts": "2026-12-21T08:08:20Z"
       }
     },
     "open_positions": [
@@ -48,16 +48,17 @@
         "mint": "d5uta73dmjDdqSkjXKtToxDhXNA1Vnvs5N1uyyZpump",
         "entry_ts": "2026-12-18T16:02:27Z",
         "size_usd": 1.4359688900023746
-      },
-      {
-        "book": "nov5",
-        "name": "SPEPE / SOL",
-        "mint": "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump",
-        "entry_ts": "2026-12-21T07:26:23Z",
-        "size_usd": 1.246213970785004
       }
     ],
     "recent_closes": [
+      {
+        "book": "nov5",
+        "name": "SPEPE / SOL",
+        "exit_ts": "2026-12-21T07:46:45Z",
+        "pnl_usd": 0.12125229089002273,
+        "pnl_pct": 9.72965267061198,
+        "exit_reason": "trailing stop (peak 28.6%, now 11.7%)"
+      },
       {
         "book": "nov5",
         "name": "SOLC / SOL",
@@ -113,14 +114,6 @@
         "pnl_usd": -0.2071860955520985,
         "pnl_pct": -15.85148899620434,
         "exit_reason": "stop -6% hit (-14.0%)"
-      },
-      {
-        "book": "nov5",
-        "name": "INSTAR / SOL",
-        "exit_ts": "2026-12-19T21:22:09Z",
-        "pnl_usd": -0.1428512195782143,
-        "pnl_pct": -10.881754643833098,
-        "exit_reason": "stop -6% hit (-9.0%)"
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50748111947"
