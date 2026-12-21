@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-21T04:22:04Z UTC.
+Generated 2026-12-21T04:24:40Z UTC.
 
 ## Corki
 
@@ -38,17 +38,18 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-21T03:54:02, ended 2026-12-21T03:52:43. Seen mints 2731. Open holds 0.
+Last run started 2026-12-21T03:54:02, ended 2026-12-21T03:52:43. Seen mints 2736. Open holds 0.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50724174284
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 667 | 260 | 407 | -4.55% | $51.35 | -48.65% | 0 |
+| A | 668 | 260 | 408 | -4.63% | $50.76 | -49.24% | 0 |
 | B | 79 | 37 | 42 | +21.32% | $137.39 | +37.39% | 0 |
 
 Recent exits:
 
+- 2026-12-21T04:15:35 neuron arm A net -57.30%
 - 2026-12-21T03:31:02 Swan arm A net +1.84%
 - 2026-12-21T03:24:26 Pawse arm A net -20.98%
 - 2026-12-21T03:23:23 AGI arm A net -8.76%
@@ -56,7 +57,6 @@ Recent exits:
 - 2026-12-21T02:29:36 Electrician arm A net +1.78%
 - 2026-12-21T02:28:33 Cyborg arm A net -49.79%
 - 2026-12-21T02:09:55 SATOSHI arm A net +2.72%
-- 2026-12-21T01:59:09 SLOP arm A net +56.44%
 
 ## Trend
 

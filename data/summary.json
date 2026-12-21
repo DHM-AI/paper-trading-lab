@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T04:22:04Z",
+  "generated_at": "2026-12-21T04:24:40Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,18 +121,18 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-21T03:54:02",
     "last_run_ended": "2026-12-21T03:52:43",
-    "seen": 2731,
+    "seen": 2736,
     "open_trades": 0,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 667,
+        "trades": 668,
         "wins": 260,
-        "losses": 407,
-        "mean_net_pct": -4.5534,
-        "equity_usd": 51.3461,
-        "net_pct": -48.6539,
+        "losses": 408,
+        "mean_net_pct": -4.6323,
+        "equity_usd": 50.7577,
+        "net_pct": -49.2423,
         "late_exits": 0
       },
       "B": {
@@ -148,14 +148,6 @@
       }
     },
     "recent_exits": [
-      {
-        "symbol": "SLOP",
-        "logged_at": "2026-12-21T01:59:09",
-        "net": 0.5644,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 312
-      },
       {
         "symbol": "SATOSHI",
         "logged_at": "2026-12-21T02:09:55",
@@ -211,6 +203,14 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 312
+      },
+      {
+        "symbol": "neuron",
+        "logged_at": "2026-12-21T04:15:35",
+        "net": -0.573,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 310
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50724174284"
