@@ -1,0 +1,130 @@
+name: Cap data and stop paused paper runs
+
+# One-shot maintenance. Merge this file to cancel leftover Corki and
+# memecoin sessions that started before the pause, then shrink every
+# published data-branch file under 50 MB. Other paper workflows stay
+# untouched. Manual workflow_dispatch can run the same cleanup again.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/cap-and-stop-paused.yml"
+
+permissions:
+  actions: write
+  contents: write
+
+jobs:
+  cap-and-stop:
+    name: cap-and-stop
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cancel leftover Corki and memecoin runs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          active() {
+            case "$1" in
+              in_progress|queued) return 0 ;;
+              *) return 1 ;;
+            esac
+          }
+          list_runs() {
+            local workflow="$1" status="$2"
+            gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/${workflow}/runs?status=${status}&per_page=50" \
+              --jq '.workflow_runs[].id'
+          }
+          cancel_paused() {
+            local workflow id status
+            for workflow in corki.yml memecoin.yml; do
+              for status in in_progress queued; do
+                for id in $(list_runs "$workflow" "$status"); do
+                  echo "cancelling ${workflow} run ${id} (${status})"
+                  gh api --method POST "/repos/${GITHUB_REPOSITORY}/actions/runs/${id}/cancel" || true
+                done
+              done
+            done
+          }
+          still_busy() {
+            local workflow status id
+            for workflow in corki.yml memecoin.yml; do
+              for status in in_progress queued; do
+                for id in $(list_runs "$workflow" "$status"); do
+                  echo "${workflow} run ${id} still ${status}"
+                  return 0
+                done
+              done
+            done
+            return 1
+          }
+          cancel_paused
+          for i in $(seq 1 12); do
+            if ! still_busy; then
+              echo "no corki or memecoin runs are in_progress or queued"
+              exit 0
+            fi
+            echo "poll ${i}: waiting for cancelled runs to finish"
+            sleep 5
+            cancel_paused
+          done
+          if still_busy; then
+            echo "corki or memecoin runs are still in_progress or queued after 60s" >&2
+            exit 1
+          fi
+
+      - name: Cap the data branch under 50 MB
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          set -euo pipefail
+          WT="${RUNNER_TEMP}/paper-data-wt"
+          git fetch origin data
+          rm -rf "$WT"
+          git worktree prune
+          git worktree add --force "$WT" origin/data
+          git -C "$WT" checkout -B data origin/data
+          python3 scripts/cap_data_files.py cap-and-guard "$WT/data"
+          echo "published file sizes after cap:"
+          find "$WT/data" -type f -printf '%s\t%p\n' | sort -n
+          if [ -f "$WT/data/corki/paper.db" ]; then
+            echo "paper.db $(wc -c < "$WT/data/corki/paper.db") bytes"
+          fi
+          git -C "$WT" add -A
+          python3 scripts/cap_data_files.py guard "$WT/data"
+          if git -C "$WT" diff --cached --quiet; then
+            echo "data branch already under the cap; nothing to commit"
+            exit 0
+          fi
+          git -C "$WT" commit -m "Cap published paper files under 50 MB" --no-gpg-sign
+          if git -C "$WT" push origin HEAD:data; then
+            echo "pushed capped data branch"
+            exit 0
+          fi
+          echo "push failed; retrying once after pull --rebase"
+          git -C "$WT" pull --rebase origin data
+          python3 scripts/cap_data_files.py cap-and-guard "$WT/data"
+          git -C "$WT" add -A
+          python3 scripts/cap_data_files.py guard "$WT/data"
+          if ! git -C "$WT" diff --cached --quiet; then
+            git -C "$WT" commit -m "Cap published paper files under 50 MB" --no-gpg-sign
+          fi
+          git -C "$WT" push origin HEAD:data
+          echo "pushed capped data branch after rebase"
