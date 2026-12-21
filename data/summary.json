@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-21T07:26:20Z",
+  "generated_at": "2026-12-21T07:37:15Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
-    "equity_usd": 33.8887,
-    "net_pct": -57.6391,
+    "equity_usd": 35.6064,
+    "net_pct": -55.492,
     "closed_trades": 126,
     "wins": 6,
     "losses": 120,
-    "open_trades": 1,
+    "open_trades": 2,
     "realized_pnl_usd": -46.0885,
     "fees_usd": 5.841,
     "last_run_started": "2026-12-21T07:05:27Z",
@@ -25,20 +25,20 @@
         "open_trades": 0,
         "realized_pnl_usd": -38.7026,
         "fees_usd": 4.3029,
-        "equity_ts": "2026-12-21T07:05:28Z"
+        "equity_ts": "2026-12-21T07:37:09Z"
       },
       "nov5": {
         "desc": "Nov 5 'full prompt': pairs 30m-72h, mcap $300k-$20M, 8 kill rules, score >= 70, 8% size, -6% stop, trail after +12%",
         "start_usd": 40.0,
-        "equity_usd": 32.5913,
-        "net_pct": -18.5218,
+        "equity_usd": 34.309,
+        "net_pct": -14.2275,
         "closed_trades": 33,
         "wins": 2,
         "losses": 31,
-        "open_trades": 1,
+        "open_trades": 2,
         "realized_pnl_usd": -7.3859,
         "fees_usd": 1.5381,
-        "equity_ts": "2026-12-21T07:05:28Z"
+        "equity_ts": "2026-12-21T07:37:09Z"
       }
     },
     "open_positions": [
@@ -48,6 +48,13 @@
         "mint": "d5uta73dmjDdqSkjXKtToxDhXNA1Vnvs5N1uyyZpump",
         "entry_ts": "2026-12-18T16:02:27Z",
         "size_usd": 1.4359688900023746
+      },
+      {
+        "book": "nov5",
+        "name": "SPEPE / SOL",
+        "mint": "2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump",
+        "entry_ts": "2026-12-21T07:26:23Z",
+        "size_usd": 1.246213970785004
       }
     ],
     "recent_closes": [
