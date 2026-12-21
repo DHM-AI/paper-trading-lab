@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-21T10:54:25Z UTC.
+Generated 2026-12-21T11:11:46Z UTC.
 
 ## Corki
 
@@ -38,25 +38,25 @@ Recent closes:
 
 Arm A is every graduation the Jupiter lists showed. Arm B keeps only those with 5-minute buy volume / sell volume above 1.5. Each arm is its own $100 paper book, and each closed trade risks 2% of that book's equity (the backtest fraction). Mean net is the average logged return after the 1.5% round-trip cost. `late_exit` means the 5-minute timer elapsed while this process was not running, so that fill is not a clean 5-minute test.
 
-Last run started 2026-12-21T09:40:55, ended 2026-12-21T09:39:05. Seen mints 2770. Open holds 1.
+Last run started 2026-12-21T09:40:55, ended 2026-12-21T09:39:05. Seen mints 2774. Open holds 1.
 
 Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/50772058211
 
 | Arm | Trades | Wins | Losses | Mean net | Equity | Net | Late exits |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | 682 | 266 | 416 | -3.99% | $54.58 | -45.42% | 0 |
-| B | 80 | 38 | 42 | +21.12% | $137.55 | +37.55% | 0 |
+| A | 684 | 266 | 418 | -4.02% | $54.30 | -45.70% | 0 |
+| B | 81 | 38 | 43 | +20.77% | $137.34 | +37.34% | 0 |
 
 Recent exits:
 
+- 2026-12-21T11:02:47 POPCAT arm A net -18.56%
+- 2026-12-21T10:45:23 NETCOIN arm B net -7.54%
 - 2026-12-21T08:46:24 MIRIN arm A net +173.42%
 - 2026-12-21T08:33:17 Pickles arm A net -24.81%
 - 2026-12-21T08:16:55 EIM1 arm A net -7.11%
 - 2026-12-21T08:12:05 SO arm A net -6.18%
 - 2026-12-21T07:59:20 updog arm A net +129.78%
 - 2026-12-21T07:27:25 Timothée arm A net +43.13%
-- 2026-12-21T07:12:45 Timothée arm A net -83.51%
-- 2026-12-21T07:07:56 $SLAB arm A net -28.95%
 
 ## Trend
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:54:25Z",
+  "generated_at": "2026-12-21T11:11:46Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -121,49 +121,33 @@
   "memecoin_graduation": {
     "last_run_started": "2026-12-21T09:40:55",
     "last_run_ended": "2026-12-21T09:39:05",
-    "seen": 2770,
+    "seen": 2774,
     "open_trades": 1,
     "arms": {
       "A": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 682,
+        "trades": 684,
         "wins": 266,
-        "losses": 416,
-        "mean_net_pct": -3.989,
-        "equity_usd": 54.5811,
-        "net_pct": -45.4189,
+        "losses": 418,
+        "mean_net_pct": -4.0155,
+        "equity_usd": 54.2965,
+        "net_pct": -45.7035,
         "late_exits": 0
       },
       "B": {
         "start_usd": 100.0,
         "notional": "2% of equity per trade, sequential, same fraction as the backtest",
-        "trades": 80,
+        "trades": 81,
         "wins": 38,
-        "losses": 42,
-        "mean_net_pct": 21.1212,
-        "equity_usd": 137.5469,
-        "net_pct": 37.5469,
+        "losses": 43,
+        "mean_net_pct": 20.7674,
+        "equity_usd": 137.3395,
+        "net_pct": 37.3395,
         "late_exits": 0
       }
     },
     "recent_exits": [
-      {
-        "symbol": "$SLAB",
-        "logged_at": "2026-12-21T07:07:56",
-        "net": -0.2895,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 312
-      },
-      {
-        "symbol": "Timoth\u00e9e",
-        "logged_at": "2026-12-21T07:12:45",
-        "net": -0.8351,
-        "armB": false,
-        "late_exit": false,
-        "hold_s": 310
-      },
       {
         "symbol": "Timoth\u00e9e",
         "logged_at": "2026-12-21T07:27:25",
@@ -211,6 +195,22 @@
         "armB": false,
         "late_exit": false,
         "hold_s": 311
+      },
+      {
+        "symbol": "NETCOIN",
+        "logged_at": "2026-12-21T10:45:23",
+        "net": -0.0754,
+        "armB": true,
+        "late_exit": false,
+        "hold_s": 316
+      },
+      {
+        "symbol": "POPCAT",
+        "logged_at": "2026-12-21T11:02:47",
+        "net": -0.1856,
+        "armB": false,
+        "late_exit": false,
+        "hold_s": 307
       }
     ],
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50772058211"
