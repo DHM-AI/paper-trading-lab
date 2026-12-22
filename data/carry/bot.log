@@ -232,3 +232,11 @@ source okx events 881 2026-09-15T08:00:00Z -> 2026-12-22T00:00:00Z equity $299.8
   ETH latest 0.036511 7d 0.02897 in_position False equity $100.0 trades 0
   SOL latest 0.057148 7d 0.057506 in_position False equity $100.0 trades 0
 2026-12-22T06:40:46Z checkpoint 0
+carry paper 2026-12-22T14:59:20Z
+carry okx BTC events 295 new 1 complete True
+carry okx ETH events 295 new 1 complete True
+carry okx SOL events 294 new 1 complete True
+source okx events 884 2026-09-15T08:00:00Z -> 2026-12-22T08:00:00Z equity $299.8734 pnl $-0.1266 funding $0.2734 fees $0.4 trades 2
+  BTC latest 0.012337 7d 0.04384 in_position False equity $99.8734 trades 2
+  ETH latest 0.032157 7d 0.032958 in_position False equity $100.0 trades 0
+  SOL latest 0.093083 7d 0.064452 in_position False equity $100.0 trades 0
