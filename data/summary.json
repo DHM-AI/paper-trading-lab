@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:15:45Z",
+  "generated_at": "2026-12-22T01:31:08Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -228,8 +228,8 @@
       "start_usd": 100.0,
       "sleeve_usd": 33.333333,
       "start": "2022-01-01",
-      "end": "2026-12-21",
-      "priced_through": "2026-12-20",
+      "end": "2026-12-22",
+      "priced_through": "2026-12-21",
       "marked_to_market": true,
       "exit_fee_charged_only_when_sold": true,
       "rules": {
@@ -238,13 +238,13 @@
       },
       "arms": {
         "A": {
-          "cagr": 0.139118,
-          "cagr_pct": 13.9118,
+          "cagr": 0.139036,
+          "cagr_pct": 13.9036,
           "max_drawdown": -0.410088,
           "max_drawdown_pct": -41.0088,
           "end_equity_usd": 191.0299,
           "start_equity_usd": 100.0,
-          "days": 1815,
+          "days": 1816,
           "trades": 108,
           "fees_usd": 37.7299,
           "positions": {
@@ -253,13 +253,13 @@
             "SOL": "cash"
           },
           "buy_and_hold": {
-            "cagr": -0.101501,
-            "cagr_pct": -10.1501,
+            "cagr": -0.107018,
+            "cagr_pct": -10.7018,
             "max_drawdown": -0.771397,
             "max_drawdown_pct": -77.1397,
             "trades": 3,
             "fees_usd": 0.6,
-            "end_equity_usd": 58.7515,
+            "end_equity_usd": 56.9632,
             "positions": {
               "BTC": "long",
               "ETH": "long",
@@ -268,13 +268,13 @@
           }
         },
         "B": {
-          "cagr": 0.207184,
-          "cagr_pct": 20.7184,
+          "cagr": 0.207059,
+          "cagr_pct": 20.7059,
           "max_drawdown": -0.453083,
           "max_drawdown_pct": -45.3083,
           "end_equity_usd": 254.8878,
           "start_equity_usd": 100.0,
-          "days": 1815,
+          "days": 1816,
           "trades": 166,
           "fees_usd": 60.6152,
           "positions": {
@@ -283,13 +283,13 @@
             "SOL": "cash"
           },
           "buy_and_hold": {
-            "cagr": -0.101501,
-            "cagr_pct": -10.1501,
+            "cagr": -0.107018,
+            "cagr_pct": -10.7018,
             "max_drawdown": -0.771397,
             "max_drawdown_pct": -77.1397,
             "trades": 3,
             "fees_usd": 0.6,
-            "end_equity_usd": 58.7515,
+            "end_equity_usd": 56.9632,
             "positions": {
               "BTC": "long",
               "ETH": "long",
@@ -299,20 +299,20 @@
         }
       },
       "last_prices": {
-        "BTC": 46402.85,
-        "ETH": 1540.26,
-        "SOL": 59.46
+        "BTC": 44995.99,
+        "ETH": 1485.79,
+        "SOL": 57.98
       },
-      "generated_at": "2026-12-21T02:13:40Z"
+      "generated_at": "2026-12-22T01:30:58Z"
     },
     "live": {
-      "last_decision_date": "2026-12-21",
-      "last_run_at": "2026-12-21T19:04:52Z",
-      "last_close_date": "2026-12-20",
+      "last_decision_date": "2026-12-22",
+      "last_run_at": "2026-12-22T01:31:01Z",
+      "last_close_date": "2026-12-21",
       "equity_usd": {
         "A": 100.0,
         "B": 100.0,
-        "buy_and_hold": 107.693
+        "buy_and_hold": 104.4362
       },
       "positions": {
         "A": {
@@ -342,17 +342,17 @@
         "buy_and_hold": 0.6
       },
       "prices": {
-        "BTC": 46402.85,
-        "ETH": 1540.26,
-        "SOL": 59.46
+        "BTC": 44995.99,
+        "ETH": 1485.79,
+        "SOL": 57.98
       },
       "spot_usd": {
-        "BTC": 44700.91,
-        "ETH": 1473.76,
-        "SOL": 57.2
+        "BTC": 44805.64,
+        "ETH": 1476.91,
+        "SOL": 57.42
       }
     },
-    "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50876043396"
+    "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/50945081572"
   },
   "carry": {
     "paper_only": true,
