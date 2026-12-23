@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-23T23:18:08Z UTC.
+Generated 2026-12-23T23:41:55Z UTC.
 
 ## Corki
 
@@ -144,12 +144,12 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/512
 
 One $100,000 paper book, `debit_rsi2`. The signal is Connors RSI(2) on the official SPY daily close: enter when RSI(2) is below 10 and the close is above the 200-day average, exit when the close is above the 5-day average. A post-close signal is queued and filled on the next run inside 9:45–15:45 America/New_York. The spread buys the SPY call nearest 0.50 delta and sells a higher-strike call nearest 0.30 delta, 20–45 DTE nearest 30. Fills pay the full quoted bid/ask plus $0.65 per contract per leg. Size is 5% of equity, or one contract if that debit is at most 10% of equity. Outside the window the job only marks, evaluates the close, and logs a preview.
 
-Last run 2026-12-23T21:55:06Z using the close of 2026-12-23. Equity $100,000.00 from $100,000.00 (+0.00%). Cash $100,000.00. Trades 0 (wins 0, losses 0). Fees $0.00.
+Last run 2026-12-23T23:41:51Z using the close of 2026-12-23. Equity $100,000.00 from $100,000.00 (+0.00%). Cash $100,000.00. Trades 0 (wins 0, losses 0). Fees $0.00.
 
 No open spread.
 
 Preview 2027-01-22 (30 DTE) 737.0/750.0 debit 6.379999999999999 at spot 734.4400024414062.
 
-Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/51446922778
+Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/51465627057
 
 Files on this branch: `data/corki/paper.db`, `data/corki/bot.log`, `data/memecoin/live_paper_log.jsonl`, `data/memecoin/seen.json`, `data/memecoin/bot.log`, `data/trend/backtest.json`, `data/trend/state.json`, `data/carry/result.json`, `data/predmarket/snapshots.jsonl`, `data/predmarket/rules.json`, `data/stocks/stocks_state.json`, `data/stocks/stocks_log.jsonl`, `data/stocks/stocks_equity.csv`, `data/options/options_state.json`, `data/options/options_log.jsonl`, `data/options/options_equity.csv`.
