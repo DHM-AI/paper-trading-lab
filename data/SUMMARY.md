@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-24T03:31:58Z UTC.
+Generated 2026-12-24T03:43:27Z UTC.
 
 ## Corki
 
@@ -124,21 +124,21 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/514
 
 Three $10,000 paper books on public Yahoo Finance daily bars. `rsi2_spy` buys SPY at the close when Wilder RSI(2) is below 10 and the close is above the 200-day average, and sells at the close when the close is above the 5-day average. `rsi2_3etf` runs the same rule on SPY, QQQ, and IWM, one third of equity per sleeve. `spy_bh` buys SPY once and holds. Indicators use split-adjusted Close. Marks use dividend-adjusted Adj Close. Each fill pays 5 bps. Idle cash earns the ^IRX T-bill yield. A completed daily bar is acted on once.
 
-Last run 2026-12-24T01:49:11Z using the close of 2026-12-22. ^IRX 4.329999923706055.
+Last run 2026-12-24T03:43:19Z using the close of 2026-12-23. ^IRX 4.335000038146973.
 
 | Arm | Start | Equity | Net | Trades | Wins | Losses | Fees | Positions |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| rsi2_spy | $10,000.00 | $10,005.78 | +0.06% | 0 | 0 | 0 | $0.00 | {'SPY': 'cash'} |
-| rsi2_3etf | $10,000.00 | $10,005.78 | +0.06% | 0 | 0 | 0 | $0.00 | {'SPY': 'cash', 'QQQ': 'cash', 'IWM': 'cash'} |
-| spy_bh | $10,000.00 | $10,014.15 | +0.14% | 1 | 0 | 0 | $5.00 | {'SPY': 'long'} |
+| rsi2_spy | $10,000.00 | $10,006.94 | +0.07% | 0 | 0 | 0 | $0.00 | {'SPY': 'cash'} |
+| rsi2_3etf | $10,000.00 | $10,006.94 | +0.07% | 0 | 0 | 0 | $0.00 | {'SPY': 'cash', 'QQQ': 'cash', 'IWM': 'cash'} |
+| spy_bh | $10,000.00 | $10,093.03 | +0.93% | 1 | 0 | 0 | $5.00 | {'SPY': 'long'} |
 
 Latest RSI(2) readings:
 
-- SPY close 728.7000122070312 RSI(2) 69.57 SMA200 736.4321994018554 SMA5 720.5720092773438 enter False exit True
-- QQQ close 669.1900024414062 RSI(2) 43.51 SMA200 687.839450378418 SMA5 666.2820068359375 enter False exit True
-- IWM close 265.5799865722656 RSI(2) 44.54 SMA200 280.23690124511717 SMA5 264.68800048828126 enter False exit True
+- SPY close 734.4400024414062 RSI(2) 85.29 SMA200 736.7184994506836 SMA5 728.2300048828125 enter False exit True
+- QQQ close 677.260009765625 RSI(2) 71.64 SMA200 688.1869003295899 SMA5 673.9460083007813 enter False exit True
+- IWM close 266.7699890136719 RSI(2) 65.19 SMA200 280.3039511871338 SMA5 266.33399658203126 enter False exit True
 
-Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/51485650335
+Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/51502614267
 
 ## Options
 
