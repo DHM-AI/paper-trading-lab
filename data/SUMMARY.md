@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-25T02:08:35Z UTC.
+Generated 2026-12-25T02:33:04Z UTC.
 
 ## Corki
 
@@ -79,15 +79,15 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/516
 
 Delta-neutral paper carry on BTC, ETH, and SOL. $100 notional per coin, long spot and short the perpetual, when the trailing 7-day realized funding annualized is above 10%. Flat again when it falls below 3%. Positive funding is credited to the short. Each entry and each exit pays 0.1% on the spot leg and 0.1% on the perp leg. The figure below replays every settlement the public history returned.
 
-Source okx. History 2026-09-15T08:00:00Z to 2026-12-24T16:00:00Z (905 settlements). Equity $299.87 from $300.00 (pnl $-0.13). Funding $0.27. Fees $0.40. Trades 2.
+Source okx. History 2026-09-15T08:00:00Z to 2026-12-25T00:00:00Z (908 settlements). Equity $299.87 from $300.00 (pnl $-0.13). Funding $0.27. Fees $0.40. Trades 2.
 
 | Coin | Settled ann. | Predicted ann. | 7-day ann. | In position | Equity | Funding | Fees | Trades |
 | --- | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: |
-| BTC | +10.95% | -3.69% | +5.40% | no | $99.87 | $0.27 | $0.40 | 2 |
-| ETH | +8.13% | +0.12% | +4.48% | no | $100.00 | $0.00 | $0.00 | 0 |
-| SOL | +6.62% | +1.37% | +7.50% | no | $100.00 | $0.00 | $0.00 | 0 |
+| BTC | +2.30% | +2.82% | +5.20% | no | $99.87 | $0.27 | $0.40 | 2 |
+| ETH | +2.05% | +2.67% | +4.06% | no | $100.00 | $0.00 | $0.00 | 0 |
+| SOL | -0.88% | +2.44% | +7.06% | no | $100.00 | $0.00 | $0.00 | 0 |
 
-Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/51674428935
+Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/51709941209
 
 ## Prediction markets
 
