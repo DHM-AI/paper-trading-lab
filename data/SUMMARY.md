@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-27T20:30:54Z UTC.
+Generated 2026-12-27T20:50:12Z UTC.
 
 ## Corki
 
@@ -73,7 +73,7 @@ Live book decided 2026-12-27 using the close of 2026-12-26. Equity A $100.00, B 
 
 Positions A {'BTC': 'cash', 'ETH': 'cash', 'SOL': 'cash'}. Positions B {'BTC': 'cash', 'ETH': 'cash', 'SOL': 'cash'}.
 
-Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/52136244430
+Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/52169295182
 
 ## Carry
 
