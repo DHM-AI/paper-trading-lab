@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-27T23:42:34Z UTC.
+Generated 2026-12-27T23:49:57Z UTC.
 
 ## Corki
 
@@ -83,11 +83,11 @@ Source okx. History 2026-09-15T08:00:00Z to 2026-12-27T16:00:00Z (932 settlement
 
 | Coin | Settled ann. | Predicted ann. | 7-day ann. | In position | Equity | Funding | Fees | Trades |
 | --- | ---: | ---: | ---: | --- | ---: | ---: | ---: | ---: |
-| BTC | -3.27% | +4.35% | +4.01% | no | $99.87 | $0.27 | $0.40 | 2 |
-| ETH | +0.22% | +4.87% | +2.88% | no | $100.00 | $0.00 | $0.00 | 0 |
-| SOL | +0.01% | +10.79% | +3.79% | no | $100.00 | $0.00 | $0.00 | 0 |
+| BTC | -3.27% | +2.80% | +4.01% | no | $99.87 | $0.27 | $0.40 | 2 |
+| ETH | +0.22% | +1.06% | +2.88% | no | $100.00 | $0.00 | $0.00 | 0 |
+| SOL | +0.01% | +8.01% | +3.79% | no | $100.00 | $0.00 | $0.00 | 0 |
 
-Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/52161417506
+Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/52190395970
 
 ## Prediction markets
 
