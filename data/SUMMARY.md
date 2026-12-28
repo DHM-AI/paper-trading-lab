@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-28T01:15:39Z UTC.
+Generated 2026-12-28T01:15:54Z UTC.
 
 ## Corki
 
@@ -62,18 +62,18 @@ Recent exits:
 
 BTC, ETH, and SOL, each a third of a $100 paper book. Arm A holds a coin when the last completed Coinbase daily close is above its 200-day average, and holds cash otherwise. It decides once a day after 00:05 UTC. Arm B decides on Mondays and holds a coin when the 28-day return is above 0. Fills pay 0.6% per side. Equity is marked at the last completed close. An open coin has not paid the exit fee yet. The buy-and-hold book buys each coin once and does not sell.
 
-Backtest 2022-01-01 to 2026-12-27, prices through 2026-12-26.
+Backtest 2022-01-01 to 2026-12-28, prices through 2026-12-27.
 
 | Arm | CAGR | Max drawdown | Trades | End equity | Fees | B&H CAGR | B&H max drawdown | B&H end equity | B&H trades |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A | +13.86% | -41.01% | 108 | $191.03 | $37.73 | -9.36% | -77.14% | $61.26 | 3 |
-| B | +20.64% | -45.31% | 166 | $254.89 | $60.62 | -9.36% | -77.14% | $61.26 | 3 |
+| A | +13.85% | -41.01% | 108 | $191.03 | $37.73 | -9.38% | -77.14% | $61.19 | 3 |
+| B | +20.63% | -45.31% | 166 | $254.89 | $60.62 | -9.38% | -77.14% | $61.19 | 3 |
 
-Live book decided 2026-12-27 using the close of 2026-12-26. Equity A $100.00, B $100.00, buy-and-hold $111.05. Trades A 0, B 0.
+Live book decided 2026-12-28 using the close of 2026-12-27. Equity A $100.00, B $100.00, buy-and-hold $110.91. Trades A 0, B 0.
 
 Positions A {'BTC': 'cash', 'ETH': 'cash', 'SOL': 'cash'}. Positions B {'BTC': 'cash', 'ETH': 'cash', 'SOL': 'cash'}.
 
-Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/52169295182
+Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/52200691618
 
 ## Carry
 

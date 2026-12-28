@@ -433,3 +433,12 @@ trend paper 2026-12-27T20:50:05Z decision due through 2026-12-27
 decision 2026-12-27 changed False equity A 100.0 B 100.0 buy_and_hold 111.0534 positions A {'BTC': 'cash', 'ETH': 'cash', 'SOL': 'cash'}
 already decided this session
 2026-12-27T20:50:14Z checkpoint 0
+fetching Coinbase daily candles for a backtest through 2026-12-28
+  BTC candles 2067 last 1798329600
+  ETH candles 2067 last 1798329600
+  SOL candles 2020 last 1798329600
+arm A cagr 13.8548% max_dd -41.0088% trades 108 end $191.0299 | buy-and-hold cagr -9.3779% max_dd -77.1397% end $61.1882
+arm B cagr 20.6311% max_dd -45.3083% trades 166 end $254.8878 | buy-and-hold cagr -9.3779% max_dd -77.1397% end $61.1882
+wrote bots/trend/data/backtest.json
+trend paper 2026-12-28T01:15:47Z decision due through 2026-12-28
+decision 2026-12-28 changed True equity A 100.0 B 100.0 buy_and_hold 110.9054 positions A {'BTC': 'cash', 'ETH': 'cash', 'SOL': 'cash'}
