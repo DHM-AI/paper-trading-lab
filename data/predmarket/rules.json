@@ -9,24 +9,24 @@
   },
   "rules": {
     "favorite_2m": {
-      "sample_size": 1143,
-      "signals": 1143,
+      "sample_size": 1144,
+      "signals": 1144,
       "unresolved": 0,
-      "wins": 1106,
+      "wins": 1107,
       "losses": 37,
-      "hit_rate": 0.967629,
-      "hit_rate_pct": 96.7629,
-      "avg_pnl_per_usd": -0.008386
+      "hit_rate": 0.967657,
+      "hit_rate_pct": 96.7657,
+      "avg_pnl_per_usd": -0.008378
     },
     "spot_momentum": {
-      "sample_size": 1918,
-      "signals": 1927,
-      "unresolved": 9,
-      "wins": 940,
-      "losses": 978,
-      "hit_rate": 0.490094,
-      "hit_rate_pct": 49.0094,
-      "avg_pnl_per_usd": -0.045408
+      "sample_size": 1925,
+      "signals": 1933,
+      "unresolved": 8,
+      "wins": 943,
+      "losses": 982,
+      "hit_rate": 0.48987,
+      "hit_rate_pct": 48.987,
+      "avg_pnl_per_usd": -0.045817
     }
   },
   "trades": {
@@ -20604,6 +20604,24 @@
         "winner": "Up",
         "won": true,
         "pnl_per_usd": 0.000991
+      },
+      {
+        "market_id": "btc-updown-15m-1798533900",
+        "venue": "polymarket",
+        "asset": "BTC",
+        "window": "15m",
+        "question": "Bitcoin Up or Down - December 29, 3:45AM-4:00AM ET",
+        "ts": 1798534713,
+        "logged_at": "2026-12-29T08:58:33Z",
+        "side": "Down",
+        "ask": 0.999,
+        "fee_rate": 0.05,
+        "fee_exponent": 1.0,
+        "seconds_to_close": 86.0,
+        "spot": 48619.49,
+        "winner": "Down",
+        "won": true,
+        "pnl_per_usd": 0.000951
       }
     ],
     "spot_momentum": [
@@ -54965,9 +54983,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 7166.1,
         "spot": 48869.84,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "eth-updown-15m-1798528500",
@@ -55001,9 +55019,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 7166.1,
         "spot": 1569.59,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "btc-updown-15m-1798529400",
@@ -55199,9 +55217,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1766.1,
         "spot": 48400.73,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": true,
+        "pnl_per_usd": 0.913894
       },
       {
         "market_id": "eth-updown-15m-1798533000",
@@ -55235,9 +55253,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1766.1,
         "spot": 48589.97,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "eth-updown-15m-1798533900",
@@ -55253,9 +55271,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1766.1,
         "spot": 1557.04,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Down",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "btc-updown-15m-1798534800",
@@ -55271,9 +55289,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1766.0,
         "spot": 48782.18,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": true,
+        "pnl_per_usd": 0.95122
       },
       {
         "market_id": "eth-updown-15m-1798534800",
@@ -55289,15 +55307,123 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1766.0,
         "spot": 1563.62,
+        "winner": "Up",
+        "won": true,
+        "pnl_per_usd": 1.030461
+      },
+      {
+        "market_id": "btc-updown-15m-1798535700",
+        "venue": "polymarket",
+        "asset": "BTC",
+        "window": "15m",
+        "question": "Bitcoin Up or Down - December 29, 4:15AM-4:30AM ET",
+        "ts": 1798534833,
+        "logged_at": "2026-12-29T09:00:33Z",
+        "side": "Up",
+        "ask": 0.51,
+        "fee_rate": 0.05,
+        "fee_exponent": 1.0,
+        "seconds_to_close": 1766.0,
+        "spot": 48636.77,
+        "winner": null,
+        "won": null,
+        "pnl_per_usd": null
+      },
+      {
+        "market_id": "btc-updown-1h-1798538400",
+        "venue": "polymarket",
+        "asset": "BTC",
+        "window": "1h",
+        "question": "Bitcoin Up or Down - December 29, 5:00AM-6:00AM ET",
+        "ts": 1798534833,
+        "logged_at": "2026-12-29T09:00:33Z",
+        "side": "Up",
+        "ask": 0.51,
+        "fee_rate": 0.01,
+        "fee_exponent": 1.0,
+        "seconds_to_close": 7166.0,
+        "spot": 48636.77,
+        "winner": null,
+        "won": null,
+        "pnl_per_usd": null
+      },
+      {
+        "market_id": "eth-updown-15m-1798535700",
+        "venue": "polymarket",
+        "asset": "ETH",
+        "window": "15m",
+        "question": "Ethereum Up or Down - December 29, 4:15AM-4:30AM ET",
+        "ts": 1798534833,
+        "logged_at": "2026-12-29T09:00:33Z",
+        "side": "Down",
+        "ask": 0.51,
+        "fee_rate": 0.01,
+        "fee_exponent": 1.0,
+        "seconds_to_close": 1766.0,
+        "spot": 1558.53,
+        "winner": null,
+        "won": null,
+        "pnl_per_usd": null
+      },
+      {
+        "market_id": "eth-updown-1h-1798538400",
+        "venue": "polymarket",
+        "asset": "ETH",
+        "window": "1h",
+        "question": "Ethereum Up or Down - December 29, 5:00AM-6:00AM ET",
+        "ts": 1798534833,
+        "logged_at": "2026-12-29T09:00:33Z",
+        "side": "Down",
+        "ask": 0.5,
+        "fee_rate": 0.01,
+        "fee_exponent": 1.0,
+        "seconds_to_close": 7166.0,
+        "spot": 1558.53,
+        "winner": null,
+        "won": null,
+        "pnl_per_usd": null
+      },
+      {
+        "market_id": "btc-updown-15m-1798536600",
+        "venue": "polymarket",
+        "asset": "BTC",
+        "window": "15m",
+        "question": "Bitcoin Up or Down - December 29, 4:30AM-4:45AM ET",
+        "ts": 1798535733,
+        "logged_at": "2026-12-29T09:15:33Z",
+        "side": "Up",
+        "ask": 0.5,
+        "fee_rate": 0.05,
+        "fee_exponent": 1.0,
+        "seconds_to_close": 1766.0,
+        "spot": 48750.07,
+        "winner": null,
+        "won": null,
+        "pnl_per_usd": null
+      },
+      {
+        "market_id": "eth-updown-15m-1798536600",
+        "venue": "polymarket",
+        "asset": "ETH",
+        "window": "15m",
+        "question": "Ethereum Up or Down - December 29, 4:30AM-4:45AM ET",
+        "ts": 1798535733,
+        "logged_at": "2026-12-29T09:15:33Z",
+        "side": "Up",
+        "ask": 0.49,
+        "fee_rate": 0.01,
+        "fee_exponent": 1.0,
+        "seconds_to_close": 1766.0,
+        "spot": 1560.74,
         "winner": null,
         "won": null,
         "pnl_per_usd": null
       }
     ]
   },
-  "generated_at": "2026-12-29T08:45:44Z",
-  "snapshots": 182347,
-  "markets_found": 5484,
+  "generated_at": "2026-12-29T09:16:44Z",
+  "snapshots": 182657,
+  "markets_found": 5494,
   "markets": [
     {
       "market_id": "btc-updown-15m-1797432300",
@@ -109797,7 +109923,7 @@
       "question": "Bitcoin Up or Down - December 29, 3:00AM-4:00AM ET",
       "end_ts": 1798534800.0,
       "first_seen": "2026-12-29T07:00:35Z",
-      "last_seen": "2026-12-29T08:45:35Z"
+      "last_seen": "2026-12-29T09:16:34Z"
     },
     {
       "market_id": "eth-updown-15m-1798528500",
@@ -109817,7 +109943,7 @@
       "question": "Ethereum Up or Down - December 29, 3:00AM-4:00AM ET",
       "end_ts": 1798534800.0,
       "first_seen": "2026-12-29T07:00:36Z",
-      "last_seen": "2026-12-29T08:45:35Z"
+      "last_seen": "2026-12-29T09:16:35Z"
     },
     {
       "market_id": "KXBTC15M-26DEC290215-15",
@@ -109977,7 +110103,7 @@
       "question": "Bitcoin Up or Down - December 29, 4:00AM-5:00AM ET",
       "end_ts": 1798538400.0,
       "first_seen": "2026-12-29T08:00:35Z",
-      "last_seen": "2026-12-29T08:45:35Z"
+      "last_seen": "2026-12-29T09:16:34Z"
     },
     {
       "market_id": "eth-updown-15m-1798532100",
@@ -109997,7 +110123,7 @@
       "question": "Ethereum Up or Down - December 29, 4:00AM-5:00AM ET",
       "end_ts": 1798538400.0,
       "first_seen": "2026-12-29T08:00:36Z",
-      "last_seen": "2026-12-29T08:45:36Z"
+      "last_seen": "2026-12-29T09:16:35Z"
     },
     {
       "market_id": "KXBTC15M-26DEC290315-15",
@@ -110027,7 +110153,7 @@
       "question": "Bitcoin Up or Down - December 29, 3:30AM-3:45AM ET",
       "end_ts": 1798533900.0,
       "first_seen": "2026-12-29T08:15:34Z",
-      "last_seen": "2026-12-29T08:45:34Z"
+      "last_seen": "2026-12-29T08:59:34Z"
     },
     {
       "market_id": "eth-updown-15m-1798533000",
@@ -110037,7 +110163,7 @@
       "question": "Ethereum Up or Down - December 29, 3:30AM-3:45AM ET",
       "end_ts": 1798533900.0,
       "first_seen": "2026-12-29T08:15:35Z",
-      "last_seen": "2026-12-29T08:45:35Z"
+      "last_seen": "2026-12-29T08:59:35Z"
     },
     {
       "market_id": "KXBTC15M-26DEC290330-30",
@@ -110067,7 +110193,7 @@
       "question": "Bitcoin Up or Down - December 29, 3:45AM-4:00AM ET",
       "end_ts": 1798534800.0,
       "first_seen": "2026-12-29T08:30:34Z",
-      "last_seen": "2026-12-29T08:45:34Z"
+      "last_seen": "2026-12-29T09:14:34Z"
     },
     {
       "market_id": "eth-updown-15m-1798533900",
@@ -110077,7 +110203,7 @@
       "question": "Ethereum Up or Down - December 29, 3:45AM-4:00AM ET",
       "end_ts": 1798534800.0,
       "first_seen": "2026-12-29T08:30:35Z",
-      "last_seen": "2026-12-29T08:45:35Z"
+      "last_seen": "2026-12-29T09:14:35Z"
     },
     {
       "market_id": "KXBTC15M-26DEC290345-45",
@@ -110107,7 +110233,7 @@
       "question": "Bitcoin Up or Down - December 29, 4:00AM-4:15AM ET",
       "end_ts": 1798535700.0,
       "first_seen": "2026-12-29T08:45:34Z",
-      "last_seen": "2026-12-29T08:45:34Z"
+      "last_seen": "2026-12-29T09:16:34Z"
     },
     {
       "market_id": "eth-updown-15m-1798534800",
@@ -110117,7 +110243,7 @@
       "question": "Ethereum Up or Down - December 29, 4:00AM-4:15AM ET",
       "end_ts": 1798535700.0,
       "first_seen": "2026-12-29T08:45:35Z",
-      "last_seen": "2026-12-29T08:45:35Z"
+      "last_seen": "2026-12-29T09:16:35Z"
     },
     {
       "market_id": "KXBTC15M-26DEC290400-00",
@@ -110127,7 +110253,7 @@
       "question": "BTC price up in next 15 mins?",
       "end_ts": 1798534800.0,
       "first_seen": "2026-12-29T08:45:36Z",
-      "last_seen": "2026-12-29T08:45:36Z"
+      "last_seen": "2026-12-29T09:00:36Z"
     },
     {
       "market_id": "KXETH15M-26DEC290400-00",
@@ -110137,7 +110263,107 @@
       "question": "ETH price up in next 15 mins?",
       "end_ts": 1798534800.0,
       "first_seen": "2026-12-29T08:45:36Z",
-      "last_seen": "2026-12-29T08:45:36Z"
+      "last_seen": "2026-12-29T09:00:36Z"
+    },
+    {
+      "market_id": "btc-updown-15m-1798535700",
+      "venue": "polymarket",
+      "asset": "BTC",
+      "window": "15m",
+      "question": "Bitcoin Up or Down - December 29, 4:15AM-4:30AM ET",
+      "end_ts": 1798536600.0,
+      "first_seen": "2026-12-29T09:00:34Z",
+      "last_seen": "2026-12-29T09:16:34Z"
+    },
+    {
+      "market_id": "btc-updown-1h-1798538400",
+      "venue": "polymarket",
+      "asset": "BTC",
+      "window": "1h",
+      "question": "Bitcoin Up or Down - December 29, 5:00AM-6:00AM ET",
+      "end_ts": 1798542000.0,
+      "first_seen": "2026-12-29T09:00:35Z",
+      "last_seen": "2026-12-29T09:16:35Z"
+    },
+    {
+      "market_id": "eth-updown-15m-1798535700",
+      "venue": "polymarket",
+      "asset": "ETH",
+      "window": "15m",
+      "question": "Ethereum Up or Down - December 29, 4:15AM-4:30AM ET",
+      "end_ts": 1798536600.0,
+      "first_seen": "2026-12-29T09:00:35Z",
+      "last_seen": "2026-12-29T09:16:35Z"
+    },
+    {
+      "market_id": "eth-updown-1h-1798538400",
+      "venue": "polymarket",
+      "asset": "ETH",
+      "window": "1h",
+      "question": "Ethereum Up or Down - December 29, 5:00AM-6:00AM ET",
+      "end_ts": 1798542000.0,
+      "first_seen": "2026-12-29T09:00:36Z",
+      "last_seen": "2026-12-29T09:16:36Z"
+    },
+    {
+      "market_id": "KXBTC15M-26DEC290415-15",
+      "venue": "kalshi",
+      "asset": "BTC",
+      "window": "15m",
+      "question": "BTC price up in next 15 mins?",
+      "end_ts": 1798535700.0,
+      "first_seen": "2026-12-29T09:00:36Z",
+      "last_seen": "2026-12-29T09:14:36Z"
+    },
+    {
+      "market_id": "KXETH15M-26DEC290415-15",
+      "venue": "kalshi",
+      "asset": "ETH",
+      "window": "15m",
+      "question": "ETH price up in next 15 mins?",
+      "end_ts": 1798535700.0,
+      "first_seen": "2026-12-29T09:00:36Z",
+      "last_seen": "2026-12-29T09:14:36Z"
+    },
+    {
+      "market_id": "btc-updown-15m-1798536600",
+      "venue": "polymarket",
+      "asset": "BTC",
+      "window": "15m",
+      "question": "Bitcoin Up or Down - December 29, 4:30AM-4:45AM ET",
+      "end_ts": 1798537500.0,
+      "first_seen": "2026-12-29T09:15:35Z",
+      "last_seen": "2026-12-29T09:16:34Z"
+    },
+    {
+      "market_id": "eth-updown-15m-1798536600",
+      "venue": "polymarket",
+      "asset": "ETH",
+      "window": "15m",
+      "question": "Ethereum Up or Down - December 29, 4:30AM-4:45AM ET",
+      "end_ts": 1798537500.0,
+      "first_seen": "2026-12-29T09:15:36Z",
+      "last_seen": "2026-12-29T09:16:35Z"
+    },
+    {
+      "market_id": "KXBTC15M-26DEC290430-30",
+      "venue": "kalshi",
+      "asset": "BTC",
+      "window": "15m",
+      "question": "BTC price up in next 15 mins?",
+      "end_ts": 1798536600.0,
+      "first_seen": "2026-12-29T09:15:36Z",
+      "last_seen": "2026-12-29T09:16:36Z"
+    },
+    {
+      "market_id": "KXETH15M-26DEC290430-30",
+      "venue": "kalshi",
+      "asset": "ETH",
+      "window": "15m",
+      "question": "ETH price up in next 15 mins?",
+      "end_ts": 1798536600.0,
+      "first_seen": "2026-12-29T09:15:36Z",
+      "last_seen": "2026-12-29T09:16:36Z"
     }
   ],
   "kalshi_errors": []
