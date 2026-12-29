@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-29T04:37:47Z UTC.
+Generated 2026-12-29T04:57:32Z UTC.
 
 ## Corki
 
@@ -124,7 +124,7 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/524
 
 Three $10,000 paper books on public Yahoo Finance daily bars. `rsi2_spy` buys SPY at the close when Wilder RSI(2) is below 10 and the close is above the 200-day average, and sells at the close when the close is above the 5-day average. `rsi2_3etf` runs the same rule on SPY, QQQ, and IWM, one third of equity per sleeve. `spy_bh` buys SPY once and holds. Indicators use split-adjusted Close. Marks use dividend-adjusted Adj Close. Each fill pays 5 bps. Idle cash earns the ^IRX T-bill yield. A completed daily bar is acted on once.
 
-Last run 2026-12-29T03:59:39Z using the close of 2026-12-28. ^IRX 4.309999942779541.
+Last run 2026-12-29T04:57:28Z using the close of 2026-12-28. ^IRX 4.309999942779541.
 
 | Arm | Start | Equity | Net | Trades | Wins | Losses | Fees | Positions |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
@@ -138,7 +138,7 @@ Latest RSI(2) readings:
 - QQQ close 678.6699829101562 RSI(2) 58.57 SMA200 688.9597003173828 SMA5 676.7900024414063 enter False exit True
 - IWM close 267.2099914550781 RSI(2) 50.71 SMA200 280.47905113220213 SMA5 267.043994140625 enter False exit True
 
-Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/52444941373
+Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/52452439902
 
 ## Options
 
