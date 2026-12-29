@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2026-12-29T09:20:57Z UTC.
+Generated 2026-12-29T09:22:45Z UTC.
 
 ## Corki
 
@@ -93,7 +93,7 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/524
 
 Read-only log of active BTC and ETH up/down markets on Polymarket (15-minute and 1-hour) and on Kalshi when the public API answers. Each minute records the best bid, ask, and mid, the time left, and the Coinbase spot. Two paper rules are scored after resolution on Polymarket, filled at the ask. The taker fee is shares times the market's feeSchedule rate times price times (1 minus price). Kalshi rows are logged and not scored.
 
-Snapshots 182687. Markets found 5494.
+Snapshots 182697. Markets found 5494.
 
 Markets:
 
@@ -113,12 +113,12 @@ Markets:
 
 | Rule | Sample | Unresolved | Hit rate | Avg PnL per $1 |
 | --- | ---: | ---: | ---: | ---: |
-| Favorite, under 2 min, price above 0.85 | 1144 | 0 | +96.77% | -0.008378 |
-| 5-min spot momentum, price below 0.60 | 1925 | 8 | +48.99% | -0.045817 |
+| Favorite, under 2 min, price above 0.85 | 1103 | 0 | +97.01% | -0.006004 |
+| 5-min spot momentum, price below 0.60 | 1867 | 8 | +49.22% | -0.041426 |
 
 Rate and exponent come from each Polymarket market's feeSchedule. BTC 15-minute markets were rate 0.05 on 2026-12-16 (1.25c per share at 50c). Other crypto up/down markets were rate 0.01. An older crypto schedule used rate 0.07, which is 1.75c per share at 50c. Kalshi quotes are logged and not scored.
 
-Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/52400433493
+Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/52471601817
 
 ## Stocks
 
