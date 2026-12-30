@@ -2,15 +2,15 @@
   "paper_only": true,
   "start_usd": 10000.0,
   "fee_per_side": 0.0005,
-  "last_bar_date": "2026-12-28",
-  "last_run_at": "2026-12-30T02:11:10Z",
+  "last_bar_date": "2026-12-29",
+  "last_run_at": "2026-12-30T03:45:04Z",
   "irx_pct": 4.324999809265137,
   "arms": {
     "rsi2_spy": {
       "start_usd": 10000.0,
       "sleeves": {
         "SPY": {
-          "cash": 10012.731317287358,
+          "cash": 10013.892884497365,
           "shares": 0.0,
           "in_position": false,
           "entry_date": null,
@@ -22,7 +22,7 @@
           "realized_pnl_usd": 0.0
         }
       },
-      "equity_usd": 10012.7313,
+      "equity_usd": 10013.8929,
       "trades": 0,
       "fees_usd": 0.0,
       "wins": 0,
@@ -30,13 +30,13 @@
       "positions": {
         "SPY": "cash"
       },
-      "net_pct": 0.1273
+      "net_pct": 0.1389
     },
     "rsi2_3etf": {
       "start_usd": 10000.0,
       "sleeves": {
         "SPY": {
-          "cash": 3337.5771057624524,
+          "cash": 3337.964294832455,
           "shares": 0.0,
           "in_position": false,
           "entry_date": null,
@@ -48,7 +48,7 @@
           "realized_pnl_usd": 0.0
         },
         "QQQ": {
-          "cash": 3337.5771057624524,
+          "cash": 3337.964294832455,
           "shares": 0.0,
           "in_position": false,
           "entry_date": null,
@@ -60,7 +60,7 @@
           "realized_pnl_usd": 0.0
         },
         "IWM": {
-          "cash": 3337.5771057624524,
+          "cash": 3337.964294832455,
           "shares": 0.0,
           "in_position": false,
           "entry_date": null,
@@ -72,7 +72,7 @@
           "realized_pnl_usd": 0.0
         }
       },
-      "equity_usd": 10012.7313,
+      "equity_usd": 10013.8929,
       "trades": 0,
       "fees_usd": 0.0,
       "wins": 0,
@@ -82,7 +82,7 @@
         "QQQ": "cash",
         "IWM": "cash"
       },
-      "net_pct": 0.1273
+      "net_pct": 0.1389
     },
     "spy_bh": {
       "start_usd": 10000.0,
@@ -100,7 +100,7 @@
           "realized_pnl_usd": 0.0
         }
       },
-      "equity_usd": 10149.9288,
+      "equity_usd": 10118.1837,
       "trades": 1,
       "fees_usd": 5.0006,
       "bought": true,
@@ -109,37 +109,37 @@
       "positions": {
         "SPY": "long"
       },
-      "net_pct": 1.4993
+      "net_pct": 1.1818
     }
   },
   "signals": {
     "SPY": {
-      "close": 738.5800170898438,
-      "adj_close": 738.5800170898438,
-      "rsi2": 71.88795541243584,
-      "sma200": 737.4005993652344,
-      "sma5": 734.6859985351563,
+      "close": 736.27001953125,
+      "adj_close": 736.27001953125,
+      "rsi2": 44.078346757262324,
+      "sma200": 737.7704995727539,
+      "sma5": 735.6440063476563,
       "enter": false,
       "exit": true
     },
     "QQQ": {
-      "close": 678.6699829101562,
-      "adj_close": 678.6699829101562,
-      "rsi2": 58.570966322320245,
-      "sma200": 688.9597003173828,
-      "sma5": 676.7900024414063,
+      "close": 674.719970703125,
+      "adj_close": 674.719970703125,
+      "rsi2": 29.49141359834563,
+      "sma200": 689.3647003173828,
+      "sma5": 676.1359985351562,
       "enter": false,
-      "exit": true
+      "exit": false
     },
     "IWM": {
-      "close": 267.2099914550781,
-      "adj_close": 267.2099914550781,
-      "rsi2": 50.70937194453801,
-      "sma200": 280.47905113220213,
-      "sma5": 267.043994140625,
+      "close": 266.5799865722656,
+      "adj_close": 266.5799865722656,
+      "rsi2": 32.80705899906259,
+      "sma200": 280.579001083374,
+      "sma5": 266.8419921875,
       "enter": false,
-      "exit": true
+      "exit": false
     }
   },
-  "latest_bar": "2026-12-28"
+  "latest_bar": "2026-12-29"
 }
