@@ -536,3 +536,11 @@ wrote bots/trend/data/backtest.json
 trend paper 2026-12-31T02:48:44Z decision due through 2026-12-31
 decision 2026-12-31 changed True equity A 100.0 B 100.0 buy_and_hold 112.1823 positions A {'BTC': 'cash', 'ETH': 'cash', 'SOL': 'cash'}
 2026-12-31T02:48:51Z checkpoint 0
+fetching Coinbase daily candles for a backtest through 2026-12-31
+  BTC candles 2070 last 1798588800
+  ETH candles 2070 last 1798588800
+  SOL candles 2023 last 1798588800
+backtest unchanged, keeping bots/trend/data/backtest.json
+trend paper 2026-12-31T11:06:39Z decision due through 2026-12-31
+decision 2026-12-31 changed False equity A 100.0 B 100.0 buy_and_hold 112.1823 positions A {'BTC': 'cash', 'ETH': 'cash', 'SOL': 'cash'}
+already decided this session
