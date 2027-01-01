@@ -2,7 +2,7 @@
 
 Paper only. These numbers are simulated fills from public prices. No order was sent, no wallet was used, and nothing here is a recommendation to trade.
 
-Generated 2027-01-01T00:53:44Z UTC.
+Generated 2027-01-01T00:57:40Z UTC.
 
 ## Corki
 
@@ -93,7 +93,7 @@ Latest Actions run: https://github.com/DHM-AI/paper-trading-lab/actions/runs/530
 
 Read-only log of active BTC and ETH up/down markets on Polymarket (15-minute and 1-hour) and on Kalshi when the public API answers. Each minute records the best bid, ask, and mid, the time left, and the Coinbase spot. Two paper rules are scored after resolution on Polymarket, filled at the ask. The taker fee is shares times the market's feeSchedule rate times price times (1 minus price). Kalshi rows are logged and not scored.
 
-Snapshots 220471. Markets found 6620.
+Snapshots 220501. Markets found 6620.
 
 Markets:
 
