@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:45:15Z",
+  "generated_at": "2027-01-01T06:47:12Z",
   "paper_only": true,
   "corki": {
     "start_usd": 80.0,
@@ -443,9 +443,9 @@
     "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/53084223237"
   },
   "predmarket": {
-    "generated_at": "2027-01-01T06:45:01Z",
-    "snapshots": 223951,
-    "markets_found": 6724,
+    "generated_at": "2027-01-01T06:47:02Z",
+    "snapshots": 223961,
+    "markets_found": 6728,
     "markets": [
       {
         "market_id": "btc-updown-15m-1797432300",
@@ -67385,7 +67385,7 @@
         "question": "Bitcoin Up or Down - January 1, 1:00AM-2:00AM ET",
         "end_ts": 1798786800.0,
         "first_seen": "2027-01-01T05:00:55Z",
-        "last_seen": "2027-01-01T06:43:55Z"
+        "last_seen": "2027-01-01T06:46:57Z"
       },
       {
         "market_id": "eth-updown-15m-1798780500",
@@ -67405,7 +67405,7 @@
         "question": "Ethereum Up or Down - January 1, 1:00AM-2:00AM ET",
         "end_ts": 1798786800.0,
         "first_seen": "2027-01-01T05:00:57Z",
-        "last_seen": "2027-01-01T06:43:56Z"
+        "last_seen": "2027-01-01T06:46:59Z"
       },
       {
         "market_id": "KXBTC15M-27JAN010015-15",
@@ -67565,7 +67565,7 @@
         "question": "Bitcoin Up or Down - January 1, 2:00AM-3:00AM ET",
         "end_ts": 1798790400.0,
         "first_seen": "2027-01-01T06:00:55Z",
-        "last_seen": "2027-01-01T06:43:56Z"
+        "last_seen": "2027-01-01T06:46:58Z"
       },
       {
         "market_id": "eth-updown-15m-1798784100",
@@ -67585,7 +67585,7 @@
         "question": "Ethereum Up or Down - January 1, 2:00AM-3:00AM ET",
         "end_ts": 1798790400.0,
         "first_seen": "2027-01-01T06:00:56Z",
-        "last_seen": "2027-01-01T06:43:57Z"
+        "last_seen": "2027-01-01T06:46:59Z"
       },
       {
         "market_id": "KXBTC15M-27JAN010115-15",
@@ -67615,7 +67615,7 @@
         "question": "Bitcoin Up or Down - January 1, 1:30AM-1:45AM ET",
         "end_ts": 1798785900.0,
         "first_seen": "2027-01-01T06:15:55Z",
-        "last_seen": "2027-01-01T06:43:55Z"
+        "last_seen": "2027-01-01T06:46:57Z"
       },
       {
         "market_id": "eth-updown-15m-1798785000",
@@ -67625,7 +67625,7 @@
         "question": "Ethereum Up or Down - January 1, 1:30AM-1:45AM ET",
         "end_ts": 1798785900.0,
         "first_seen": "2027-01-01T06:15:56Z",
-        "last_seen": "2027-01-01T06:43:56Z"
+        "last_seen": "2027-01-01T06:46:58Z"
       },
       {
         "market_id": "KXBTC15M-27JAN010130-30",
@@ -67655,7 +67655,7 @@
         "question": "Bitcoin Up or Down - January 1, 1:45AM-2:00AM ET",
         "end_ts": 1798786800.0,
         "first_seen": "2027-01-01T06:30:55Z",
-        "last_seen": "2027-01-01T06:43:55Z"
+        "last_seen": "2027-01-01T06:46:57Z"
       },
       {
         "market_id": "eth-updown-15m-1798785900",
@@ -67665,7 +67665,7 @@
         "question": "Ethereum Up or Down - January 1, 1:45AM-2:00AM ET",
         "end_ts": 1798786800.0,
         "first_seen": "2027-01-01T06:30:56Z",
-        "last_seen": "2027-01-01T06:43:56Z"
+        "last_seen": "2027-01-01T06:46:58Z"
       },
       {
         "market_id": "KXBTC15M-27JAN010145-45",
@@ -67686,33 +67686,73 @@
         "end_ts": 1798785900.0,
         "first_seen": "2027-01-01T06:30:57Z",
         "last_seen": "2027-01-01T06:43:57Z"
+      },
+      {
+        "market_id": "btc-updown-15m-1798786800",
+        "venue": "polymarket",
+        "asset": "BTC",
+        "window": "15m",
+        "question": "Bitcoin Up or Down - January 1, 2:00AM-2:15AM ET",
+        "end_ts": 1798787700.0,
+        "first_seen": "2027-01-01T06:46:57Z",
+        "last_seen": "2027-01-01T06:46:57Z"
+      },
+      {
+        "market_id": "eth-updown-15m-1798786800",
+        "venue": "polymarket",
+        "asset": "ETH",
+        "window": "15m",
+        "question": "Ethereum Up or Down - January 1, 2:00AM-2:15AM ET",
+        "end_ts": 1798787700.0,
+        "first_seen": "2027-01-01T06:46:58Z",
+        "last_seen": "2027-01-01T06:46:58Z"
+      },
+      {
+        "market_id": "KXBTC15M-27JAN010200-00",
+        "venue": "kalshi",
+        "asset": "BTC",
+        "window": "15m",
+        "question": "BTC price up in next 15 mins?",
+        "end_ts": 1798786800.0,
+        "first_seen": "2027-01-01T06:46:59Z",
+        "last_seen": "2027-01-01T06:46:59Z"
+      },
+      {
+        "market_id": "KXETH15M-27JAN010200-00",
+        "venue": "kalshi",
+        "asset": "ETH",
+        "window": "15m",
+        "question": "ETH price up in next 15 mins?",
+        "end_ts": 1798786800.0,
+        "first_seen": "2027-01-01T06:46:59Z",
+        "last_seen": "2027-01-01T06:46:59Z"
       }
     ],
     "rules": {
       "favorite_2m": {
-        "sample_size": 1087,
-        "signals": 1087,
+        "sample_size": 1059,
+        "signals": 1059,
         "unresolved": 0,
-        "wins": 1049,
-        "losses": 38,
-        "hit_rate": 0.965041,
-        "hit_rate_pct": 96.5041,
-        "avg_pnl_per_usd": -0.012396
+        "wins": 1022,
+        "losses": 37,
+        "hit_rate": 0.965061,
+        "hit_rate_pct": 96.5061,
+        "avg_pnl_per_usd": -0.012933
       },
       "spot_momentum": {
-        "sample_size": 1928,
-        "signals": 1936,
-        "unresolved": 8,
-        "wins": 983,
-        "losses": 945,
-        "hit_rate": 0.509855,
-        "hit_rate_pct": 50.9855,
-        "avg_pnl_per_usd": -0.005256
+        "sample_size": 1870,
+        "signals": 1877,
+        "unresolved": 7,
+        "wins": 954,
+        "losses": 916,
+        "hit_rate": 0.51016,
+        "hit_rate_pct": 51.016,
+        "avg_pnl_per_usd": -0.003883
       }
     },
     "fee_note": "Rate and exponent come from each Polymarket market's feeSchedule. BTC 15-minute markets were rate 0.05 on 2026-12-16 (1.25c per share at 50c). Other crypto up/down markets were rate 0.01. An older crypto schedule used rate 0.07, which is 1.75c per share at 50c. Kalshi quotes are logged and not scored.",
     "kalshi_errors": [],
-    "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/53029134884"
+    "actions_run_url": "https://github.com/DHM-AI/paper-trading-lab/actions/runs/53102466848"
   },
   "stocks": {
     "last_run_at": "2027-01-01T04:01:52Z",
