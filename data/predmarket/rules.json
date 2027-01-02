@@ -9,24 +9,24 @@
   },
   "rules": {
     "favorite_2m": {
-      "sample_size": 1103,
+      "sample_size": 1104,
       "signals": 1104,
-      "unresolved": 1,
-      "wins": 1064,
+      "unresolved": 0,
+      "wins": 1065,
       "losses": 39,
-      "hit_rate": 0.964642,
-      "hit_rate_pct": 96.4642,
-      "avg_pnl_per_usd": -0.013574
+      "hit_rate": 0.964674,
+      "hit_rate_pct": 96.4674,
+      "avg_pnl_per_usd": -0.013522
     },
     "spot_momentum": {
-      "sample_size": 1927,
+      "sample_size": 1928,
       "signals": 1936,
-      "unresolved": 9,
+      "unresolved": 8,
       "wins": 960,
-      "losses": 967,
-      "hit_rate": 0.498184,
-      "hit_rate_pct": 49.8184,
-      "avg_pnl_per_usd": -0.027798
+      "losses": 968,
+      "hit_rate": 0.497925,
+      "hit_rate_pct": 49.7925,
+      "avg_pnl_per_usd": -0.028302
     }
   },
   "trades": {
@@ -19899,9 +19899,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 117.9,
         "spot": 1549.07,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": true,
+        "pnl_per_usd": 0.044483
       }
     ],
     "spot_momentum": [
@@ -54641,9 +54641,9 @@
         "fee_exponent": 1.0,
         "seconds_to_close": 1797.9,
         "spot": 1543.35,
-        "winner": null,
-        "won": null,
-        "pnl_per_usd": null
+        "winner": "Up",
+        "won": false,
+        "pnl_per_usd": -1.0
       },
       {
         "market_id": "btc-updown-15m-1798848000",
@@ -54755,8 +54755,8 @@
       }
     ]
   },
-  "generated_at": "2027-01-02T00:02:12Z",
-  "snapshots": 234322,
+  "generated_at": "2027-01-02T00:06:08Z",
+  "snapshots": 234352,
   "markets_found": 7040,
   "markets": [
     {
@@ -124757,7 +124757,7 @@
       "question": "Bitcoin Up or Down - January 1, 6:00PM-7:00PM ET",
       "end_ts": 1798848000.0,
       "first_seen": "2027-01-01T22:00:04Z",
-      "last_seen": "2027-01-02T00:02:02Z"
+      "last_seen": "2027-01-02T00:05:03Z"
     },
     {
       "market_id": "eth-updown-15m-1798841700",
@@ -124777,7 +124777,7 @@
       "question": "Ethereum Up or Down - January 1, 6:00PM-7:00PM ET",
       "end_ts": 1798848000.0,
       "first_seen": "2027-01-01T22:00:05Z",
-      "last_seen": "2027-01-02T00:02:03Z"
+      "last_seen": "2027-01-02T00:05:04Z"
     },
     {
       "market_id": "KXBTC15M-27JAN011715-15",
@@ -124937,7 +124937,7 @@
       "question": "Bitcoin Up or Down - January 1, 7:00PM-8:00PM ET",
       "end_ts": 1798851600.0,
       "first_seen": "2027-01-01T23:00:05Z",
-      "last_seen": "2027-01-02T00:02:02Z"
+      "last_seen": "2027-01-02T00:05:03Z"
     },
     {
       "market_id": "eth-updown-15m-1798845300",
@@ -124957,7 +124957,7 @@
       "question": "Ethereum Up or Down - January 1, 7:00PM-8:00PM ET",
       "end_ts": 1798851600.0,
       "first_seen": "2027-01-01T23:00:06Z",
-      "last_seen": "2027-01-02T00:02:03Z"
+      "last_seen": "2027-01-02T00:05:04Z"
     },
     {
       "market_id": "KXBTC15M-27JAN011815-15",
@@ -125027,7 +125027,7 @@
       "question": "Bitcoin Up or Down - January 1, 6:45PM-7:00PM ET",
       "end_ts": 1798848000.0,
       "first_seen": "2027-01-01T23:30:03Z",
-      "last_seen": "2027-01-02T00:02:02Z"
+      "last_seen": "2027-01-02T00:05:02Z"
     },
     {
       "market_id": "eth-updown-15m-1798847100",
@@ -125037,7 +125037,7 @@
       "question": "Ethereum Up or Down - January 1, 6:45PM-7:00PM ET",
       "end_ts": 1798848000.0,
       "first_seen": "2027-01-01T23:30:04Z",
-      "last_seen": "2027-01-02T00:02:03Z"
+      "last_seen": "2027-01-02T00:05:03Z"
     },
     {
       "market_id": "KXBTC15M-27JAN011845-45",
@@ -125067,7 +125067,7 @@
       "question": "Bitcoin Up or Down - January 1, 7:00PM-7:15PM ET",
       "end_ts": 1798848900.0,
       "first_seen": "2027-01-01T23:45:03Z",
-      "last_seen": "2027-01-02T00:02:02Z"
+      "last_seen": "2027-01-02T00:05:02Z"
     },
     {
       "market_id": "eth-updown-15m-1798848000",
@@ -125077,7 +125077,7 @@
       "question": "Ethereum Up or Down - January 1, 7:00PM-7:15PM ET",
       "end_ts": 1798848900.0,
       "first_seen": "2027-01-01T23:45:04Z",
-      "last_seen": "2027-01-02T00:02:03Z"
+      "last_seen": "2027-01-02T00:05:03Z"
     },
     {
       "market_id": "KXBTC15M-27JAN011900-00",
@@ -125107,7 +125107,7 @@
       "question": "Bitcoin Up or Down - January 1, 7:15PM-7:30PM ET",
       "end_ts": 1798849800.0,
       "first_seen": "2027-01-02T00:00:03Z",
-      "last_seen": "2027-01-02T00:02:02Z"
+      "last_seen": "2027-01-02T00:05:02Z"
     },
     {
       "market_id": "btc-updown-1h-1798851600",
@@ -125117,7 +125117,7 @@
       "question": "Bitcoin Up or Down - January 1, 8:00PM-9:00PM ET",
       "end_ts": 1798855200.0,
       "first_seen": "2027-01-02T00:00:04Z",
-      "last_seen": "2027-01-02T00:02:03Z"
+      "last_seen": "2027-01-02T00:05:03Z"
     },
     {
       "market_id": "eth-updown-15m-1798848900",
@@ -125127,7 +125127,7 @@
       "question": "Ethereum Up or Down - January 1, 7:15PM-7:30PM ET",
       "end_ts": 1798849800.0,
       "first_seen": "2027-01-02T00:00:05Z",
-      "last_seen": "2027-01-02T00:02:03Z"
+      "last_seen": "2027-01-02T00:05:03Z"
     },
     {
       "market_id": "eth-updown-1h-1798851600",
@@ -125137,7 +125137,7 @@
       "question": "Ethereum Up or Down - January 1, 8:00PM-9:00PM ET",
       "end_ts": 1798855200.0,
       "first_seen": "2027-01-02T00:00:05Z",
-      "last_seen": "2027-01-02T00:02:04Z"
+      "last_seen": "2027-01-02T00:05:04Z"
     },
     {
       "market_id": "KXBTC15M-27JAN011915-15",
@@ -125147,7 +125147,7 @@
       "question": "BTC price up in next 15 mins?",
       "end_ts": 1798848900.0,
       "first_seen": "2027-01-02T00:00:06Z",
-      "last_seen": "2027-01-02T00:02:04Z"
+      "last_seen": "2027-01-02T00:05:04Z"
     },
     {
       "market_id": "KXETH15M-27JAN011915-15",
@@ -125157,7 +125157,7 @@
       "question": "ETH price up in next 15 mins?",
       "end_ts": 1798848900.0,
       "first_seen": "2027-01-02T00:01:04Z",
-      "last_seen": "2027-01-02T00:02:04Z"
+      "last_seen": "2027-01-02T00:05:04Z"
     }
   ],
   "kalshi_errors": []
