@@ -2,18 +2,18 @@
   "paper_only": true,
   "fee_per_side": 0.006,
   "start_usd": 100.0,
-  "last_decision_date": "2027-01-01",
-  "last_run_at": "2027-01-01T23:47:04Z",
-  "last_close_date": "2026-12-31",
+  "last_decision_date": "2027-01-02",
+  "last_run_at": "2027-01-02T06:34:05Z",
+  "last_close_date": "2027-01-01",
   "prices": {
-    "BTC": 49315.76,
-    "ETH": 1597.38,
-    "SOL": 59.72
+    "BTC": 47320.01,
+    "ETH": 1548.18,
+    "SOL": 58.56
   },
   "spot_usd": {
-    "BTC": 47217.22,
-    "ETH": 1544.55,
-    "SOL": 58.43
+    "BTC": 46884.1,
+    "ETH": 1525.12,
+    "SOL": 57.5
   },
   "arm_b_target": {
     "BTC": false,
@@ -178,6 +178,12 @@
       "A": 100.0,
       "B": 100.0,
       "buy_and_hold": 111.4042
+    },
+    {
+      "date": "2027-01-02",
+      "A": 100.0,
+      "B": 100.0,
+      "buy_and_hold": 108.0264
     }
   ],
   "positions": {
@@ -210,6 +216,6 @@
   "equity_usd": {
     "A": 100.0,
     "B": 100.0,
-    "buy_and_hold": 111.4042
+    "buy_and_hold": 108.0264
   }
 }
